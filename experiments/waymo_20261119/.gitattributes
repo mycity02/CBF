@@ -1,0 +1,2 @@
+# Preserve archived JSON bytes so the embedded SHA-256 provenance remains usable.
+*.json -text

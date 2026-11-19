@@ -1,0 +1,636 @@
+{
+  "source": {
+    "dataset": "Waymo Open Motion Dataset",
+    "version": "v1.2",
+    "split": "validation",
+    "shard": "uncompressed_scenario_validation_validation.tfrecord-00000-of-00150",
+    "sha256": "b137390216e3a62640a8a950c5299ce085e08eebb01f989ba47f79836ef1dbad",
+    "unique_records": 287
+  },
+  "training_scenarios_checked": 500,
+  "source_overlap_with_training": 0,
+  "selected_overlap_with_training": 0,
+  "excluded_validation_manifests": [
+    {
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_validation_20\\selection_manifest.json",
+      "sha256": "2ce311523db54947c65fd7a7c0979a3c3075a2393b12fc6154e2ef01383eed5e",
+      "scenarios": 20
+    }
+  ],
+  "selected_overlap_with_excluded_validation": 0,
+  "sampling": {
+    "seed": 0,
+    "count": 100,
+    "rule": "random.Random(seed).sample of sorted unique IDs after exclusions",
+    "uses_route_length_or_model_results": false
+  },
+  "verification": {
+    "scenarionet_readbacks_passed": 100,
+    "metadrive_check_deferred_to_evaluation": true,
+    "metadrive_resets_passed": 0,
+    "metadrive_zero_action_steps_passed": 0,
+    "short_reference_routes_below_2_m": null
+  },
+  "scenarios": [
+    {
+      "scenario_id": "ba0ab71d86896e7e",
+      "source_record_index": 28,
+      "file": "sd_waymo_v1.2_ba0ab71d86896e7e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "cb481a607e0df310",
+      "source_record_index": 4,
+      "file": "sd_waymo_v1.2_cb481a607e0df310.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "27384099b57a800b",
+      "source_record_index": 23,
+      "file": "sd_waymo_v1.2_27384099b57a800b.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "8edb57faeed21ec0",
+      "source_record_index": 268,
+      "file": "sd_waymo_v1.2_8edb57faeed21ec0.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "f7e0c30c417f3ba3",
+      "source_record_index": 216,
+      "file": "sd_waymo_v1.2_f7e0c30c417f3ba3.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "edb67086c0f4b51f",
+      "source_record_index": 148,
+      "file": "sd_waymo_v1.2_edb67086c0f4b51f.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "c496f211b25122b1",
+      "source_record_index": 181,
+      "file": "sd_waymo_v1.2_c496f211b25122b1.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "9f71faace5b5e5ab",
+      "source_record_index": 97,
+      "file": "sd_waymo_v1.2_9f71faace5b5e5ab.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ebb489f4159661e0",
+      "source_record_index": 159,
+      "file": "sd_waymo_v1.2_ebb489f4159661e0.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ae2d90015ba4aec4",
+      "source_record_index": 264,
+      "file": "sd_waymo_v1.2_ae2d90015ba4aec4.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "734c57bbbf191450",
+      "source_record_index": 101,
+      "file": "sd_waymo_v1.2_734c57bbbf191450.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "49bb44f39545bda4",
+      "source_record_index": 109,
+      "file": "sd_waymo_v1.2_49bb44f39545bda4.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "49e19b98f45db9c7",
+      "source_record_index": 49,
+      "file": "sd_waymo_v1.2_49e19b98f45db9c7.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "31d18fac4011375c",
+      "source_record_index": 36,
+      "file": "sd_waymo_v1.2_31d18fac4011375c.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "b6c121ee6748be2e",
+      "source_record_index": 94,
+      "file": "sd_waymo_v1.2_b6c121ee6748be2e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "2baf77fa47457d69",
+      "source_record_index": 153,
+      "file": "sd_waymo_v1.2_2baf77fa47457d69.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "a08831cad77d40a9",
+      "source_record_index": 115,
+      "file": "sd_waymo_v1.2_a08831cad77d40a9.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "c14b3f82c97a509b",
+      "source_record_index": 124,
+      "file": "sd_waymo_v1.2_c14b3f82c97a509b.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "46c8d639049c390",
+      "source_record_index": 198,
+      "file": "sd_waymo_v1.2_46c8d639049c390.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "dff38e4f1d8a7c42",
+      "source_record_index": 59,
+      "file": "sd_waymo_v1.2_dff38e4f1d8a7c42.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "8f4a79615794f2d6",
+      "source_record_index": 54,
+      "file": "sd_waymo_v1.2_8f4a79615794f2d6.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "acdd3387d634ddd0",
+      "source_record_index": 155,
+      "file": "sd_waymo_v1.2_acdd3387d634ddd0.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "f67b61fa876e88fb",
+      "source_record_index": 180,
+      "file": "sd_waymo_v1.2_f67b61fa876e88fb.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "9eb14e859f08636e",
+      "source_record_index": 74,
+      "file": "sd_waymo_v1.2_9eb14e859f08636e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "d9b4c97449084110",
+      "source_record_index": 246,
+      "file": "sd_waymo_v1.2_d9b4c97449084110.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "324e5c0ebbe95958",
+      "source_record_index": 20,
+      "file": "sd_waymo_v1.2_324e5c0ebbe95958.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "4bbffbf50306bdf6",
+      "source_record_index": 232,
+      "file": "sd_waymo_v1.2_4bbffbf50306bdf6.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "2c5702a36704c1ba",
+      "source_record_index": 240,
+      "file": "sd_waymo_v1.2_2c5702a36704c1ba.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "b26ba622ddc9d7d8",
+      "source_record_index": 86,
+      "file": "sd_waymo_v1.2_b26ba622ddc9d7d8.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "238786b3cccc4a0e",
+      "source_record_index": 158,
+      "file": "sd_waymo_v1.2_238786b3cccc4a0e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "e9b95352cc566fa2",
+      "source_record_index": 269,
+      "file": "sd_waymo_v1.2_e9b95352cc566fa2.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ccceaf6b62c82e86",
+      "source_record_index": 76,
+      "file": "sd_waymo_v1.2_ccceaf6b62c82e86.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "a8e30be9dafe6a02",
+      "source_record_index": 81,
+      "file": "sd_waymo_v1.2_a8e30be9dafe6a02.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "51e4565bf904c792",
+      "source_record_index": 212,
+      "file": "sd_waymo_v1.2_51e4565bf904c792.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "7df2e662694de515",
+      "source_record_index": 256,
+      "file": "sd_waymo_v1.2_7df2e662694de515.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "921c53384403a50f",
+      "source_record_index": 151,
+      "file": "sd_waymo_v1.2_921c53384403a50f.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "e84c4d812eac149f",
+      "source_record_index": 138,
+      "file": "sd_waymo_v1.2_e84c4d812eac149f.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "56ddb7d510247344",
+      "source_record_index": 128,
+      "file": "sd_waymo_v1.2_56ddb7d510247344.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "f3423644c33320eb",
+      "source_record_index": 3,
+      "file": "sd_waymo_v1.2_f3423644c33320eb.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "4c0b7872b6205498",
+      "source_record_index": 174,
+      "file": "sd_waymo_v1.2_4c0b7872b6205498.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "9f9a41d01da4c8df",
+      "source_record_index": 242,
+      "file": "sd_waymo_v1.2_9f9a41d01da4c8df.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "a200040e65ba224c",
+      "source_record_index": 114,
+      "file": "sd_waymo_v1.2_a200040e65ba224c.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "3e985875540c596c",
+      "source_record_index": 24,
+      "file": "sd_waymo_v1.2_3e985875540c596c.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "91a64f96f1ebd76d",
+      "source_record_index": 253,
+      "file": "sd_waymo_v1.2_91a64f96f1ebd76d.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "7fcb65089a2bb672",
+      "source_record_index": 103,
+      "file": "sd_waymo_v1.2_7fcb65089a2bb672.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "76b3f3dad2e3a73f",
+      "source_record_index": 188,
+      "file": "sd_waymo_v1.2_76b3f3dad2e3a73f.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "8edd4e4117b0f78c",
+      "source_record_index": 186,
+      "file": "sd_waymo_v1.2_8edd4e4117b0f78c.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "470b118a975f7398",
+      "source_record_index": 163,
+      "file": "sd_waymo_v1.2_470b118a975f7398.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "214dfc443104674a",
+      "source_record_index": 1,
+      "file": "sd_waymo_v1.2_214dfc443104674a.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "c37fa6a0a21345f3",
+      "source_record_index": 10,
+      "file": "sd_waymo_v1.2_c37fa6a0a21345f3.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "914f16ffef6529c5",
+      "source_record_index": 33,
+      "file": "sd_waymo_v1.2_914f16ffef6529c5.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "140117c81b4ef9fb",
+      "source_record_index": 91,
+      "file": "sd_waymo_v1.2_140117c81b4ef9fb.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "2af8a17d6cee3f8",
+      "source_record_index": 213,
+      "file": "sd_waymo_v1.2_2af8a17d6cee3f8.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ae321d8dadc53c30",
+      "source_record_index": 150,
+      "file": "sd_waymo_v1.2_ae321d8dadc53c30.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "675906df18cc419a",
+      "source_record_index": 134,
+      "file": "sd_waymo_v1.2_675906df18cc419a.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ad59cbd00cfdcc75",
+      "source_record_index": 165,
+      "file": "sd_waymo_v1.2_ad59cbd00cfdcc75.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "bbfd11305c9e9318",
+      "source_record_index": 197,
+      "file": "sd_waymo_v1.2_bbfd11305c9e9318.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "a7688d1f8f23c83e",
+      "source_record_index": 182,
+      "file": "sd_waymo_v1.2_a7688d1f8f23c83e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "a0cee4c1da0ab43",
+      "source_record_index": 280,
+      "file": "sd_waymo_v1.2_a0cee4c1da0ab43.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "11818a3a928aaefa",
+      "source_record_index": 228,
+      "file": "sd_waymo_v1.2_11818a3a928aaefa.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "d53adebfe1178441",
+      "source_record_index": 67,
+      "file": "sd_waymo_v1.2_d53adebfe1178441.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "851e351605bc2291",
+      "source_record_index": 107,
+      "file": "sd_waymo_v1.2_851e351605bc2291.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "5278b05f63b435d3",
+      "source_record_index": 278,
+      "file": "sd_waymo_v1.2_5278b05f63b435d3.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "45e4a8b8524eb71b",
+      "source_record_index": 263,
+      "file": "sd_waymo_v1.2_45e4a8b8524eb71b.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "e6992acc4551b1c1",
+      "source_record_index": 32,
+      "file": "sd_waymo_v1.2_e6992acc4551b1c1.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "50ddee410ccb016d",
+      "source_record_index": 131,
+      "file": "sd_waymo_v1.2_50ddee410ccb016d.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ebfa2a8e49e09a2b",
+      "source_record_index": 204,
+      "file": "sd_waymo_v1.2_ebfa2a8e49e09a2b.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "22bdbc45eca3e6e",
+      "source_record_index": 85,
+      "file": "sd_waymo_v1.2_22bdbc45eca3e6e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "3b12225fb619f180",
+      "source_record_index": 201,
+      "file": "sd_waymo_v1.2_3b12225fb619f180.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "93212f46657c851c",
+      "source_record_index": 274,
+      "file": "sd_waymo_v1.2_93212f46657c851c.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "41f633d89d641255",
+      "source_record_index": 51,
+      "file": "sd_waymo_v1.2_41f633d89d641255.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "45856054906e76f1",
+      "source_record_index": 65,
+      "file": "sd_waymo_v1.2_45856054906e76f1.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "32275d7231509117",
+      "source_record_index": 8,
+      "file": "sd_waymo_v1.2_32275d7231509117.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "9027a0714a95393",
+      "source_record_index": 173,
+      "file": "sd_waymo_v1.2_9027a0714a95393.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "787270ef14834c6a",
+      "source_record_index": 44,
+      "file": "sd_waymo_v1.2_787270ef14834c6a.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ca7b4a1d5db00144",
+      "source_record_index": 60,
+      "file": "sd_waymo_v1.2_ca7b4a1d5db00144.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "fdc2a8072263b1a2",
+      "source_record_index": 75,
+      "file": "sd_waymo_v1.2_fdc2a8072263b1a2.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "4f4bbc55ef30c3ea",
+      "source_record_index": 18,
+      "file": "sd_waymo_v1.2_4f4bbc55ef30c3ea.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "8d1a233b4b703728",
+      "source_record_index": 166,
+      "file": "sd_waymo_v1.2_8d1a233b4b703728.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "828d89f4cf179c39",
+      "source_record_index": 227,
+      "file": "sd_waymo_v1.2_828d89f4cf179c39.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "2cdef5a38212b115",
+      "source_record_index": 161,
+      "file": "sd_waymo_v1.2_2cdef5a38212b115.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "4b226bc6e3bd6216",
+      "source_record_index": 11,
+      "file": "sd_waymo_v1.2_4b226bc6e3bd6216.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "d4033db5f9f9b088",
+      "source_record_index": 217,
+      "file": "sd_waymo_v1.2_d4033db5f9f9b088.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "4a013cdb54b260bf",
+      "source_record_index": 127,
+      "file": "sd_waymo_v1.2_4a013cdb54b260bf.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "c70823329d25fe8e",
+      "source_record_index": 80,
+      "file": "sd_waymo_v1.2_c70823329d25fe8e.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "2e5f0ce509cc3e3d",
+      "source_record_index": 259,
+      "file": "sd_waymo_v1.2_2e5f0ce509cc3e3d.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ccafa412b50a4dd2",
+      "source_record_index": 284,
+      "file": "sd_waymo_v1.2_ccafa412b50a4dd2.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "ee263eb5a2a08617",
+      "source_record_index": 273,
+      "file": "sd_waymo_v1.2_ee263eb5a2a08617.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "8fa546cd99cdfcd5",
+      "source_record_index": 14,
+      "file": "sd_waymo_v1.2_8fa546cd99cdfcd5.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "d4253a4ef84cbc61",
+      "source_record_index": 171,
+      "file": "sd_waymo_v1.2_d4253a4ef84cbc61.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "eb2e689ca1fdb0cf",
+      "source_record_index": 57,
+      "file": "sd_waymo_v1.2_eb2e689ca1fdb0cf.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "adcea6e87c4558fa",
+      "source_record_index": 123,
+      "file": "sd_waymo_v1.2_adcea6e87c4558fa.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "99d7da4bd15d811b",
+      "source_record_index": 286,
+      "file": "sd_waymo_v1.2_99d7da4bd15d811b.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "49e97e6726cb9391",
+      "source_record_index": 169,
+      "file": "sd_waymo_v1.2_49e97e6726cb9391.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "d1af64337dd2cb69",
+      "source_record_index": 229,
+      "file": "sd_waymo_v1.2_d1af64337dd2cb69.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "b681cf9558065464",
+      "source_record_index": 210,
+      "file": "sd_waymo_v1.2_b681cf9558065464.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "9ceb8ef8c79b22a6",
+      "source_record_index": 233,
+      "file": "sd_waymo_v1.2_9ceb8ef8c79b22a6.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "63105b30d7866f9d",
+      "source_record_index": 218,
+      "file": "sd_waymo_v1.2_63105b30d7866f9d.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "b47e64494f5f15",
+      "source_record_index": 37,
+      "file": "sd_waymo_v1.2_b47e64494f5f15.pkl",
+      "frames": 91
+    },
+    {
+      "scenario_id": "948f6c80fa17139d",
+      "source_record_index": 193,
+      "file": "sd_waymo_v1.2_948f6c80fa17139d.pkl",
+      "frames": 91
+    }
+  ]
+}

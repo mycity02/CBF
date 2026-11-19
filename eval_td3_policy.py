@@ -17,7 +17,7 @@ from bmt.runtime_assurance.metrics import (
 )
 
 
-def build_eval_env(data_dir, horizon, start_index=0):
+def build_eval_env(data_dir, horizon, start_index=0, *, crash_vehicle_done=True):
     num_scenarios = get_number_of_scenarios(str(data_dir))
     if num_scenarios <= 0:
         raise RuntimeError(f"No scenarios found in {data_dir}")
@@ -37,7 +37,7 @@ def build_eval_env(data_dir, horizon, start_index=0):
             reactive_traffic=False,
             no_static_vehicles=True,
             no_light=True,
-            crash_vehicle_done=True,
+            crash_vehicle_done=crash_vehicle_done,
             out_of_route_done=False,
             crash_object_done=False,
             crash_human_done=False,
