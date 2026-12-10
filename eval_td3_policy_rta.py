@@ -27,7 +27,7 @@ from bmt.runtime_assurance.metrics import (
 )
 
 
-def build_rta_plugin(name: str, config_path: Optional[str]):
+def build_rta_plugin(name: str, config_path: Optional[str], *, adapter_config_path: Optional[str] = None):
     if name == "none":
         return None
 
@@ -37,6 +37,16 @@ def build_rta_plugin(name: str, config_path: Optional[str]):
         RearEscapeCBFPlugin,
     )
     from bmt.runtime_assurance.types import CBFConfig
+
+    if name == "rss_rta":
+        from bmt.runtime_assurance.rss import RSSParameters, RSSPlugin
+
+        cfgs = Path(__file__).resolve().parent / "cfgs"
+        with Path(config_path or cfgs / "rta_rss_baseline.json").open(encoding="utf-8") as stream:
+            rss = RSSParameters(**json.load(stream))
+        with Path(adapter_config_path or cfgs / "rta_fsm_hocbf_default.json").open(encoding="utf-8") as stream:
+            adapter = CBFConfig.from_mapping(json.load(stream))
+        return RSSPlugin(adapter, rss)
 
     if name == 'fsm_rear_physical_guard':
         from bmt.runtime_assurance.rear_guard import RearPhysicalGuardPlugin
@@ -53,6 +63,10 @@ def build_rta_plugin(name: str, config_path: Optional[str]):
         "fsm_rear_escape_cbf_qp": RearEscapeCBFPlugin,
         "predictive_escape_cbf2d": AdaptiveMetaDriveCBFPlugin,
     }
+    if name == "fsm_hocbf_qp_no_rear":
+        from bmt.runtime_assurance.rear_ablation import NoRearFSMHOCBFPlugin
+
+        plugin_types[name] = NoRearFSMHOCBFPlugin
     if name not in plugin_types:
         raise ValueError(f"Unknown runtime-assurance plugin: {name}")
 
@@ -348,10 +362,11 @@ def main():
     parser.add_argument("--stochastic", action="store_true")
     parser.add_argument(
         "--rta_plugin",
-        choices=["none", "fsm_hocbf_qp", "fsm_rear_escape_cbf_qp", "fsm_rear_physical_guard", "predictive_escape_cbf2d"],
+        choices=["none", "fsm_hocbf_qp", "fsm_hocbf_qp_no_rear", "rss_rta", "fsm_rear_escape_cbf_qp",
+                 "fsm_rear_physical_guard", "predictive_escape_cbf2d"],
         default="fsm_hocbf_qp",
     )
-    parser.add_argument("--rta_config", default=None, help="Optional JSON override for CBFConfig")
+    parser.add_argument("--rta_config", default=None, help="Optional JSON parameters for the selected plugin")
     parser.add_argument("--out", default=None, help="Optional JSON result path")
     args = parser.parse_args()
 

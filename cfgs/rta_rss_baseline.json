@@ -1,0 +1,13 @@
+{
+    "response_time": 0.3,
+    "longitudinal_acceleration": 3.0,
+    "follower_braking": 3.0,
+    "leader_braking": 6.0,
+    "lateral_acceleration": 0.5,
+    "lateral_braking": 1.0,
+    "lateral_margin": 0.25,
+    "longitudinal_margin": 0.75,
+    "lateral_shift": 2.0,
+    "avoidance_lateral_speed": 0.8,
+    "heading_gain": 1.5
+}

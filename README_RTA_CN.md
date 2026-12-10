@@ -656,3 +656,21 @@ python -m pytest tests/test_runtime_assurance_controlled_integration.py -q
 - `attack_fixed_*`：Adv-BMT 100 场清单、两组完整日志及配对汇总。下一步的新增追尾分析以 `attack_fixed_paired.json` 中 `any_vehicle_rear_collision` 的逐场配对为准。
 - `native_unfiltered_*`：未按结果换场的独立原生 100 场及其无 RTA 结果，单独保留，不混入固定集表格。
 - `challenge25_*`：独立专项候选的生成和复测记录。100 个来源生成 122 个候选，最终 25 场按无 RTA 实际追尾入选；RTA 尚未在这 25 场上测试，入选结果不是事故率。
+
+## 16. 四组配对：RSS-RTA 外部基线与后向保护消融
+
+从本仓库根目录运行。评估入口从已冻结的无 RTA 报告读取模型、场景清单和环境配置，重新跑四组。模型和数据文件均校验 SHA-256；不会修改训练脚本、MetaDrive 原生环境或已有报告。
+
+```powershell
+conda activate adv-bmt
+python -u scripts/compare_waymo_rta.py `
+  --baseline experiments/waymo_20261119/native_unfiltered_no_rta.json `
+  --output analysis_outputs/waymo_rta_compare_replay01.json
+```
+
+- `none`：原始 TD3，不加安全层。
+- `rss_rta`：采用 [RSS 纵横向安全距离](https://arxiv.org/abs/1708.06374) 的固定参数切换基线，参考[《通信学报》表 3 的纵横向 RSS 对照](https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.2025120/)。正常执行 TD3；正前方风险触发制动，侧向风险触发远离受威胁一侧的跟踪控制，目标方向不满足安全间距时制动。判断基于局部道路坐标，控制器和参数是 MetaDrive 连续动作适配，不是 RTA-AutoSafe 或完整 RSS 规范的复现；不包含主动规避同向正后方追车的机制。参数见 `cfgs/rta_rss_baseline.json`。
+- `fsm_hocbf_qp_no_rear`：沿用完整组配置，去掉同向后车的主动避让触发与当前横向重叠的后车 QP 约束；仍保留偏置车辆切入时的侧向约束及左右空间检查。
+- `fsm_hocbf_qp`：原有完整组，默认行为不变。
+
+所有组使用同一个物理车尾接触审计，逐场记一次；结果包含总碰撞、越界、到达、路线完成度、回合奖励及全控制步平均速度，并列出任意两组之间减少和新增的被追尾场景 ID。`--smoke-count` 只用于检查脚本，不能用作完整结果。若改用 `native_fixed_no_rta.json`，输出应与未按结果换场的原生场景分开报告。

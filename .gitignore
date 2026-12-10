@@ -37,6 +37,7 @@ td3_cl_rear_attack_topdown_test/
 td3_cl_scgen/
 td3_rear_attack_smoke/
 td3_waymo_native/
+training_runs/
 *.ckpt
 *.pth
 *.pt

@@ -1,8 +1,10 @@
 import argparse
+import json
 import os
 import random
 import time
 from collections import defaultdict
+from pathlib import Path
 from typing import List, Optional, Tuple, Union
 
 import gymnasium as gym
@@ -400,7 +402,16 @@ def create_env(config, need_monitor=False, closed_loop=False, closed_loop_genera
 
         env = ScenarioOnlineEnvWrapper(config=config, generator=generator, no_adaptive=no_adaptive)
     else:
-        env = ScenarioEnv(config=config)
+        # These two options belong to ScenarioOnlineEnvWrapper, not the
+        # unmodified native ScenarioEnv. Do not pass even their false defaults
+        # into MetaDrive's strict native configuration validator.
+        native_config = dict(config)
+        top_down = native_config.pop('render_training_top_down', False)
+        native_config.pop('render_training_top_down_interval', None)
+        if top_down:
+            raise ValueError('Training top-down rendering requires closed-loop mode; '
+                             'use --render_training for native 3D rendering')
+        env = ScenarioEnv(config=native_config)
 
     if need_monitor:
         env = Monitor(env)  # Pass the custom metrics
@@ -437,11 +448,47 @@ class WandbLoggingCallback(BaseCallback):
         return True
 
 
+class NativeTrainingStatusCallback(BaseCallback):
+    """Small local progress record; never changes actions or training updates."""
+
+    def __init__(self, save_path, target_timesteps, report_interval=1000):
+        super().__init__()
+        self.destination = Path(save_path) / 'training_status.json'
+        self.target_timesteps = target_timesteps
+        self.report_interval = report_interval
+        self.last_report = 0
+        self.started_at = time.time()
+
+    def write_status(self, phase, error=None):
+        payload = dict(phase=phase, pid=os.getpid(), target_timesteps=self.target_timesteps,
+                       num_timesteps=int(self.model.num_timesteps),
+                       n_updates=int(getattr(self.model, '_n_updates', 0)),
+                       elapsed_seconds=time.time()-self.started_at, updated_at_unix=time.time())
+        if error is not None:
+            payload['error'] = error
+        temporary = self.destination.with_suffix('.json.tmp')
+        temporary.write_text(json.dumps(payload, indent=2), encoding='utf-8')
+        os.replace(temporary, self.destination)
+
+    def _on_training_start(self):
+        self.write_status('running')
+
+    def _on_step(self):
+        step = self.model.num_timesteps
+        if step == 1 or step-self.last_report >= self.report_interval:
+            self.write_status('running')
+            self.last_report = step
+        return True
+
+
 def train(
         config_train, config_eval, load_model_path=None, seed=None, save_path="./td3", training_steps=None,
         lr=None, eval_freq=None, eval_ep=None, wandb_config=None, exp_name="td3", num_eval_envs=None):
     assert seed is not None
     assert num_eval_envs is not None
+    if training_steps is None or training_steps <= 0:
+        raise ValueError('training_steps must be a positive total timestep budget')
+    Path(save_path).mkdir(parents=True, exist_ok=True)
     set_seed(seed)
     train_env = DummyVecEnv([lambda: create_env(config_train, True)])  # use only one training environment
     save_prefix = f"seed_{seed}"
@@ -466,6 +513,8 @@ def train(
         callbacks.append(wandb_loss_callback)
 
     callbacks.append(checkpoint_callback)
+    status_callback = NativeTrainingStatusCallback(save_path, training_steps)
+    callbacks.append(status_callback)
     eval_env = None
     if eval_freq and eval_freq > 0 and num_eval_envs and num_eval_envs > 0 and eval_ep and eval_ep > 0:
         eval_env = create_eval_vec_env(config_eval, num_eval_envs)
@@ -487,13 +536,14 @@ def train(
         trained_steps = int(model.num_timesteps)
 
         remaining_steps = training_steps - trained_steps
+        if remaining_steps < 0:
+            train_env.close()
+            if eval_env is not None:
+                eval_env.close()
+            raise ValueError('Target training steps are below the loaded checkpoint timestep')
         print(f"Resuming from {trained_steps} steps; training for {remaining_steps} more steps.")
-
-        model.learn(
-            total_timesteps=remaining_steps,
-            reset_num_timesteps=False,  # Important: continue counting from previous steps
-            callback=callbacks,
-        )
+        model.tensorboard_log = str(Path(save_path) / 'tensorboard')
+        reset_num_timesteps = False
 
     else:
         model = CustomizedTD3("MlpPolicy",
@@ -509,18 +559,32 @@ def train(
                               device="cuda",
                               seed=seed,
                               verbose=2,
-                              tensorboard_log="TD3",
+                              tensorboard_log=str(Path(save_path) / 'tensorboard'),
                               )
         print("Starting new training...")
+        remaining_steps = training_steps
+        reset_num_timesteps = True
 
-    model.learn(
-        total_timesteps=training_steps,
-        callback=callbacks,
-    )
-
-    train_env.close()
-    if eval_env is not None:
-        eval_env.close()
+    try:
+        if remaining_steps:
+            # Exactly one learn call: the CLI target is a TOTAL budget, not
+            # another full budget after the resume branch has already run.
+            model.learn(total_timesteps=remaining_steps,
+                        reset_num_timesteps=reset_num_timesteps, callback=callbacks)
+        status_callback.model = model
+        status_callback.write_status('saving_final_artifacts')
+        model.save(str(Path(save_path) / f'{save_prefix}_final'))
+        # One final buffer instead of 20 accumulating full-sized buffer copies.
+        model.save_replay_buffer(str(Path(save_path) / f'{save_prefix}_final_replay_buffer.pkl'))
+        status_callback.write_status('completed')
+    except BaseException as error:
+        status_callback.model = model
+        status_callback.write_status('failed', error=f'{type(error).__name__}: {error}')
+        raise
+    finally:
+        train_env.close()
+        if eval_env is not None:
+            eval_env.close()
 
     clear_output()
 
@@ -758,26 +822,30 @@ if __name__ == "__main__":
         # relax_out_of_road_done=False,
     )
 
-    config_eval = dict(
-        store_map=False,
-        use_render=False,
-        manual_control=False,
-        show_interface=False,
-        data_directory=args.eval_data_dir,
-        agent_policy=EnvInputPolicy,
-        start_scenario_index=0,
-        num_scenarios=get_number_of_scenarios(args.eval_data_dir),
-        sequential_seed=True,
-        horizon=args.eval_horizon,
-        reactive_traffic=False,
-        no_static_vehicles=True,
-        no_light=True,
-        crash_vehicle_done=False,
-        out_of_route_done=False,
-        crash_object_done=False,
-        crash_human_done=False,
-        relax_out_of_road_done=False,
-    )
+    config_eval = None
+    if args.eval_freq and args.eval_freq > 0 and args.num_eval_envs and args.eval_ep:
+        if not args.eval_data_dir:
+            parser.error('Periodic evaluation requires --eval_data_dir')
+        config_eval = dict(
+            store_map=False,
+            use_render=False,
+            manual_control=False,
+            show_interface=False,
+            data_directory=args.eval_data_dir,
+            agent_policy=EnvInputPolicy,
+            start_scenario_index=0,
+            num_scenarios=get_number_of_scenarios(args.eval_data_dir),
+            sequential_seed=True,
+            horizon=args.eval_horizon,
+            reactive_traffic=False,
+            no_static_vehicles=True,
+            no_light=True,
+            crash_vehicle_done=False,
+            out_of_route_done=False,
+            crash_object_done=False,
+            crash_human_done=False,
+            relax_out_of_road_done=False,
+        )
 
     if args.closed_loop:
         config_train["total_timesteps"] = args.training_step
