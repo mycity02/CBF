@@ -1,6 +1,7 @@
-"""Run TD3, RSS-RTA, no-rear HOCBF, and full HOCBF on a frozen Waymo cohort."""
+"""Compare RTA baselines or rear escape selectors on a frozen Waymo cohort."""
 
 import argparse
+from dataclasses import replace
 from itertools import combinations
 import json
 import math
@@ -31,12 +32,29 @@ def main():
     parser.add_argument("--output", type=Path, required=True, help="New output JSON (never overwritten)")
     parser.add_argument("--full-config", type=Path, default=ROOT / "cfgs/rta_fsm_hocbf_default.json")
     parser.add_argument("--rss-config", type=Path, default=ROOT / "cfgs/rta_rss_baseline.json")
+    parser.add_argument("--geometric-config", type=Path,
+                        help="Run only the legacy/geometric FSM pair, changing the selector alone")
     parser.add_argument("--smoke-count", type=int, help="Run only the first N cases to check integration")
     args = parser.parse_args()
     baseline_path, full_config, rss_config = (p.resolve(strict=True) for p in
                                              (args.baseline, args.full_config, args.rss_config))
     if args.output.exists():
         raise FileExistsError(args.output)
+    fixed_paths = [baseline_path, full_config, rss_config]
+    run_specs = [(name, name, rss_config if name == "rss_rta" else full_config) for name in METHODS]
+    if args.geometric_config is not None:
+        from bmt.runtime_assurance.types import CBFConfig
+
+        geometric_config = args.geometric_config.resolve(strict=True)
+        legacy = CBFConfig.from_mapping(json.loads(full_config.read_text(encoding="utf-8")))
+        geometric = CBFConfig.from_mapping(json.loads(geometric_config.read_text(encoding="utf-8")))
+        if legacy.fsm_geometric_rear_escape or geometric != replace(legacy, fsm_geometric_rear_escape=True):
+            parser.error("--geometric-config must differ from --full-config only by enabling fsm_geometric_rear_escape")
+        fixed_paths.append(geometric_config)
+        run_specs = [
+            ("fsm_hocbf_qp", "fsm_hocbf_qp", full_config),
+            ("fsm_hocbf_qp_geometric", "fsm_hocbf_qp", geometric_config),
+        ]
 
     baseline = json.loads(baseline_path.read_text(encoding="utf-8"))
     if baseline["rta_enabled"] or not baseline["deterministic"] or baseline["device"] != "cpu":
@@ -67,7 +85,7 @@ def main():
                                  "scripts/evaluate_waymo_holdout.py", "scripts/summarize_native_dynamic_subset.py")
     ]
     source_hashes = {p: digest(p) for p in sources}
-    fixed_hashes = {p: digest(p) for p in (baseline_path, full_config, rss_config)}
+    fixed_hashes = {p: digest(p) for p in fixed_paths}
 
     def verify_inputs():
         for p, expected in (file_hashes | fixed_hashes | source_hashes).items():
@@ -82,9 +100,8 @@ def main():
     torch.set_num_threads(1)
     model = load_td3_model(checkpoint, "cpu")
     runs = {}
-    for name in METHODS:
-        config = rss_config if name == "rss_rta" else full_config
-        plugin = build_rta_plugin(name, str(config), adapter_config_path=str(full_config))
+    for name, plugin_name, config in run_specs:
+        plugin = build_rta_plugin(plugin_name, str(config), adapter_config_path=str(full_config))
         env, num_scenarios = build_eval_env(data, horizon=env_config["horizon"], start_index=0,
                                            crash_vehicle_done=False)
         checked = ContactAudit(env, ids)
@@ -124,6 +141,8 @@ def main():
                   rss_config_sha256=fixed_hashes[rss_config],
                   source_file_sha256={p.relative_to(ROOT).as_posix(): sha for p, sha in source_hashes.items()},
                   rear_contact_pairs=rear_pairs(runs), runs=runs)
+    if args.geometric_config is not None:
+        report["geometric_config_sha256"] = fixed_hashes[geometric_config]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x", encoding="utf-8") as stream:
         json.dump(report, stream, indent=2, allow_nan=False)

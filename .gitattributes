@@ -1,0 +1,2 @@
+# Keep the frozen report byte-for-byte so its SHA-256 can be checked.
+analysis_outputs/waymo_geometric_rear_compare.json -text

@@ -674,3 +674,20 @@ python -u scripts/compare_waymo_rta.py `
 - `fsm_hocbf_qp`：原有完整组，默认行为不变。
 
 所有组使用同一个物理车尾接触审计，逐场记一次；结果包含总碰撞、越界、到达、路线完成度、回合奖励及全控制步平均速度，并列出任意两组之间减少和新增的被追尾场景 ID。`--smoke-count` 只用于检查脚本，不能用作完整结果。若改用 `native_fixed_no_rta.json`，输出应与未按结果换场的原生场景分开报告。
+
+## 17. 后向几何选边（可选）
+
+`cfgs/rta_fsm_hocbf_geometric.json` 只在默认 FSM 配置上启用 `fsm_geometric_rear_escape`。后向威胁触发或一次后向避让尚未解除时，将两车轮廓投影到当前道路的横向轴。若后车相对自车的横向偏移为 `d`（向左为正），两车投影半宽及横向安全余量之和为 `w`，则向左和向右所需的最小横移分别为 `max(0, w + d)` 和 `max(0, w - d)`；多个后向威胁取同一方向所需横移的最大值。
+
+每侧可用净宽取道路边界与当前纵向投影邻接的侧方交通给出的较小值。净宽不足、边界未知的一侧不进入选边，剩余裕度用于方向排序。该判据不预测轨迹，也不保证车辆来得及完成避让。威胁阈值、FSM 状态切换、加速度与曲率参考及下层 QP 均沿用原版；不指定新配置时，仍使用原版选边。
+
+运行同一场景、模型和统计口径下的两组配对（依赖原冻结报告引用的本地模型和数据）：
+
+```powershell
+python -u scripts/compare_waymo_rta.py `
+  --baseline experiments/waymo_20261119/native_unfiltered_no_rta.json `
+  --geometric-config cfgs/rta_fsm_hocbf_geometric.json `
+  --output analysis_outputs/waymo_geometric_rear_compare_replay01.json
+```
+
+[100 场实验快照与第 47 场诊断](experiments/waymo_20261119/geometric_rear_escape_snapshot.md)已归档；复跑应指定新的输出文件。

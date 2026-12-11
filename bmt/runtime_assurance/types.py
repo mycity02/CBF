@@ -63,6 +63,7 @@ class CBFConfig:
     fsm_clear_steps: int = 3
     fsm_recovery_steps: int = 5
     fsm_lateral_target: float = 3.0
+    fsm_geometric_rear_escape: bool = False
     fsm_escape_heading_target: float = 0.18
     fsm_escape_heading_gain: float = 1.5
     fsm_min_side_margin: float = 0.0
@@ -118,6 +119,8 @@ class CBFConfig:
     rear_guard_correct_road_domain: bool = False
 
     def __post_init__(self):
+        if not isinstance(self.fsm_geometric_rear_escape, bool):
+            raise ValueError("fsm_geometric_rear_escape must be a boolean")
         positive = {
             "estimated_yaw_rate_limit": self.estimated_yaw_rate_limit,
             "rear_normal_bias": self.rear_normal_bias,

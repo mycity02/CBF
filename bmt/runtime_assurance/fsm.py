@@ -609,6 +609,10 @@ class FSMHOCBF(TwoDimensionalCBF):
         front_psi1 = float("inf")
         tangent = road.tangent
         nominal_array = nominal_control.as_array()
+        rear_blockers: List[VehicleState2D] = []
+        continuing_escape = self.supervisor.state in (
+            FSMState.ESCAPE_LEFT, FSMState.ESCAPE_RIGHT,
+        )
         for obstacle in active_obstacles:
             barrier = self._vehicle_barrier(ego, obstacle, road)
             diagnostic = barrier.diagnostic
@@ -635,19 +639,18 @@ class FSMHOCBF(TwoDimensionalCBF):
             else:
                 rear_threat = rear_threat or entering
                 rear_clear = rear_clear and clear
+                if self.config.fsm_geometric_rear_escape and (
+                    entering or (continuing_escape and not clear)
+                ):
+                    rear_blockers.append(obstacle)
 
-        left_margin = self._direction_margin(
-            1.0,
-            ego,
-            sensor_obstacles,
-            road,
-        )
-        right_margin = self._direction_margin(
-            -1.0,
-            ego,
-            sensor_obstacles,
-            road,
-        )
+        if rear_blockers:
+            left_margin, right_margin = self._geometric_rear_margins(
+                ego, rear_blockers, sensor_obstacles, road,
+            )
+        else:
+            left_margin = self._direction_margin(1.0, ego, sensor_obstacles, road)
+            right_margin = self._direction_margin(-1.0, ego, sensor_obstacles, road)
         return ThreatAssessment(
             front_threat=front_threat,
             rear_threat=rear_threat,
@@ -1049,6 +1052,60 @@ class FSMHOCBF(TwoDimensionalCBF):
                 effective_h=barrier.diagnostic.h + recovery_delta,
             ),
         )
+
+    def _geometric_rear_margins(
+        self,
+        ego: VehicleState2D,
+        rear_blockers: Sequence[VehicleState2D],
+        obstacles: Sequence[VehicleState2D],
+        road: RoadGeometry,
+    ) -> Tuple[float, float]:
+        """Local space surplus for lateral separation, not time feasibility.
+
+        Freeze the current road frame and footprint orientations. The shift
+        must put the ego footprint past every threatening rear footprint in
+        the chosen direction. Road edges and objects already alongside cap
+        the transverse space; this does not predict their future motion.
+        """
+        tangent, normal = road.tangent, road.left_normal
+        ego_long, ego_lat = _projected_half_extents(ego, tangent, normal)
+        available = [
+            float(clearance) - ego_lat - self.config.road_margin
+            if clearance is not None and np.isfinite(clearance) else None
+            for clearance in (road.left_clearance, road.right_clearance)
+        ]
+        required = [0.0, 0.0]
+        for rear in rear_blockers:
+            rear_lat = _projected_half_extents(rear, tangent, normal)[1]
+            offset = float((rear.position - ego.position) @ normal)
+            gap = ego_lat + rear_lat + self.config.lateral_margin
+            required[0] = max(required[0], gap + offset)
+            required[1] = max(required[1], gap - offset)
+
+        for obstacle in obstacles:
+            relative = obstacle.position - ego.position
+            offset = float(relative @ normal)
+            if offset == 0.0:
+                continue
+            side = 0 if offset > 0.0 else 1
+            if available[side] is None:
+                continue
+            other_long, other_lat = _projected_half_extents(obstacle, tangent, normal)
+            if abs(float(relative @ tangent)) > (
+                ego_long + other_long + self.config.longitudinal_margin
+            ):
+                continue
+            side_gap = abs(offset) - ego_lat - other_lat - self.config.lateral_margin
+            available[side] = min(available[side], side_gap)
+
+        def margin(side: int) -> float:
+            if available[side] is None:
+                # No observed boundary means unverified, not unbounded space.
+                # Keep the diagnostic finite for JSON replay reports.
+                return -1.0
+            return (available[side] - required[side]) / max(ego.width, 1.0)
+
+        return margin(0), margin(1)
 
     def _direction_margin(
         self,
