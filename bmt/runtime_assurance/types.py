@@ -64,6 +64,8 @@ class CBFConfig:
     fsm_recovery_steps: int = 5
     fsm_lateral_target: float = 3.0
     fsm_geometric_rear_escape: bool = False
+    fsm_prioritize_nonrear_safety: bool = False
+    fsm_nonrear_action_guard: bool = False
     fsm_escape_heading_target: float = 0.18
     fsm_escape_heading_gain: float = 1.5
     fsm_min_side_margin: float = 0.0
@@ -121,6 +123,12 @@ class CBFConfig:
     def __post_init__(self):
         if not isinstance(self.fsm_geometric_rear_escape, bool):
             raise ValueError("fsm_geometric_rear_escape must be a boolean")
+        if not isinstance(self.fsm_prioritize_nonrear_safety, bool):
+            raise ValueError("fsm_prioritize_nonrear_safety must be a boolean")
+        if not isinstance(self.fsm_nonrear_action_guard, bool):
+            raise ValueError("fsm_nonrear_action_guard must be a boolean")
+        if self.fsm_prioritize_nonrear_safety and self.fsm_nonrear_action_guard:
+            raise ValueError("strict nonrear priority and the nonrear action guard are alternative modes")
         positive = {
             "estimated_yaw_rate_limit": self.estimated_yaw_rate_limit,
             "rear_normal_bias": self.rear_normal_bias,
@@ -319,9 +327,13 @@ class BarrierDiagnostic:
     steering_coefficient: Optional[float] = None
     control_coefficients: Optional[List[float]] = None
     lower_bound: Optional[float] = None
+    priority_group: Optional[str] = None
 
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        payload = asdict(self)
+        if self.priority_group is None:
+            payload.pop("priority_group")
+        return payload
 
 
 @dataclass
@@ -348,6 +360,7 @@ class FilterResult:
     fsm_left_margin: Optional[float] = None
     fsm_right_margin: Optional[float] = None
     qp_solve_count: int = 0
+    action_guard_status: Optional[str] = None
 
     def to_telemetry(self) -> Dict[str, Any]:
         vehicle_h = [item.h for item in self.diagnostics if item.kind == "vehicle"]
@@ -358,7 +371,7 @@ class FilterResult:
             if item.kind == "road"
         ]
         reference = self.reference_control or self.nominal_control
-        return {
+        payload = {
             "rta_enabled": True,
             "rta_mode": self.mode,
             "rta_intervened": self.intervened,
@@ -391,6 +404,9 @@ class FilterResult:
             "rta_qp_solve_count": self.qp_solve_count,
             "rta_barriers": [item.to_dict() for item in self.diagnostics],
         }
+        if self.action_guard_status is not None:
+            payload["rta_action_guard_status"] = self.action_guard_status
+        return payload
 
 
 def _vector2(value: np.ndarray, name: str) -> np.ndarray:

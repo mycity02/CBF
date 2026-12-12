@@ -312,6 +312,7 @@ class FSMHOCBF(TwoDimensionalCBF):
             nominal_curvature=nominal_control.curvature,
         )
         self._prepare_maneuver(ego, sensor_obstacles, road, decision)
+        nonrear_first = self.config.fsm_prioritize_nonrear_safety
 
         # Road safety is independent of traffic-threat activation. Evaluate
         # the instantaneous road HOCBF constraints on every control step so a
@@ -321,20 +322,33 @@ class FSMHOCBF(TwoDimensionalCBF):
             obstacles=active_obstacles,
             road=road,
         )
+        if nonrear_first:
+            all_barriers = self._group_rear_only_barriers(
+                ego, active_obstacles, road, all_barriers,
+            )
+
+        def finish(result: FilterResult) -> FilterResult:
+            if not self.config.fsm_nonrear_action_guard:
+                return result
+            grouped = self._group_rear_only_barriers(ego, active_obstacles, road, all_barriers)
+            return self._guard_action(result, grouped)
+
         road_barriers = [
             item for item in all_barriers if item.diagnostic.kind == "road"
         ]
         vehicle_barriers = [
-            item for item in all_barriers if item.diagnostic.kind == "vehicle"
+            item for item in all_barriers
+            if item.diagnostic.kind == "vehicle"
+            and (not nonrear_first or item.constraint.kind != "rear")
         ]
         road_guard_active = any(
             item.diagnostic.h <= self.config.road_activation_h
             or item.diagnostic.psi1 <= self.config.road_activation_psi1
             for item in road_barriers
         )
-        if self.config.rear_use_native_dynamics:
-            # The physical profile must not let a vehicle-risk correction
-            # bypass road constraints simply because the current clearance is large.
+        if self.config.rear_use_native_dynamics or nonrear_first:
+            # Otherwise a vehicle-risk correction can bypass an inactive road
+            # constraint even when a road-respecting solution exists.
             road_guard_active = True
         road_recovery = self._road_recovery_reference(
             nominal_control,
@@ -350,7 +364,8 @@ class FSMHOCBF(TwoDimensionalCBF):
                 diagnostic_barriers.append(item)
                 continue
             if (
-                road_recovery.use_envelope
+                not nonrear_first
+                and road_recovery.use_envelope
                 and road_recovery.side is not None
                 and item.diagnostic.name.startswith(road_recovery.side)
             ):
@@ -374,13 +389,13 @@ class FSMHOCBF(TwoDimensionalCBF):
             and decision.state is FSMState.NOMINAL
             and (not road_guard_active or road_nominal_safe)
             and road_recovery.reference is None
-            and (not self.config.rear_use_native_dynamics or (
+            and (not (self.config.rear_use_native_dynamics or nonrear_first) or (
                 self.config.min_acceleration <= nominal_control.acceleration <= self.config.max_acceleration
                 and abs(nominal_control.curvature) <= self.config.max_curvature
             ))
         )
         if inactive_passthrough:
-            return FilterResult(
+            return finish(FilterResult(
                 control=nominal_control,
                 nominal_control=nominal_control,
                 mode=decision.state.value,
@@ -402,9 +417,9 @@ class FSMHOCBF(TwoDimensionalCBF):
                 fsm_left_margin=decision.left_margin,
                 fsm_right_margin=decision.right_margin,
                 qp_solve_count=0,
-            )
+            ))
 
-        if road_recovery.fallback_mode == "road_recovery_fail_stop":
+        if not nonrear_first and road_recovery.fallback_mode == "road_recovery_fail_stop":
             fail_stop = road_recovery.reference
             diagnostics = self._executed_diagnostics(
                 all_barriers,
@@ -416,7 +431,7 @@ class FSMHOCBF(TwoDimensionalCBF):
                 for item in active_constraints
             ]
             difference = fail_stop.as_array() - nominal_control.as_array()
-            return FilterResult(
+            return finish(FilterResult(
                 control=fail_stop,
                 nominal_control=nominal_control,
                 mode=decision.state.value,
@@ -445,7 +460,7 @@ class FSMHOCBF(TwoDimensionalCBF):
                 fsm_left_margin=decision.left_margin,
                 fsm_right_margin=decision.right_margin,
                 qp_solve_count=0,
-            )
+            ))
 
         constraints = [item.constraint for item in barriers]
         reference = (
@@ -460,7 +475,15 @@ class FSMHOCBF(TwoDimensionalCBF):
             )
         )
         recovery_fallback_mode = road_recovery.fallback_mode
-        vehicle_priority = recovery_fallback_mode == "road_recovery_conflict"
+        vehicle_priority = not nonrear_first and recovery_fallback_mode == "road_recovery_conflict"
+        if nonrear_first:
+            mandatory_kinds = ("road", "vehicle")
+            if recovery_fallback_mode in ("low_speed_road_recovery", "road_recovery_fail_stop"):
+                # Recovery may change the reference, but never widens the
+                # protected road set or bypasses/swaps the priority tiers.
+                recovery_fallback_mode = "road_recovery_reference"
+        else:
+            mandatory_kinds = ("vehicle",) if vehicle_priority else ("road",)
         solution = solve_prioritized_projection(
             reference=reference.as_array(),
             weights=np.asarray(
@@ -476,13 +499,14 @@ class FSMHOCBF(TwoDimensionalCBF):
                 [self.config.max_acceleration, self.config.max_curvature],
                 dtype=float,
             ),
-            mandatory_kinds=("vehicle",) if vehicle_priority else ("road",),
+            mandatory_kinds=mandatory_kinds,
             tolerance=self.config.constraint_tolerance,
             fallback_penalty=self.config.fallback_penalty,
             fallback_iterations=self.config.fallback_iterations,
             precondition=self.config.qp_preconditioned_fallback,
+            minimize_mandatory_violation=nonrear_first,
         )
-        if road_recovery.use_envelope and not solution.hard_feasible:
+        if not nonrear_first and road_recovery.use_envelope and not solution.hard_feasible:
             vehicle_priority = True
             recovery_fallback_mode = "road_recovery_conflict"
             solution = solve_prioritized_projection(
@@ -520,8 +544,14 @@ class FSMHOCBF(TwoDimensionalCBF):
         ]
         difference = safe_control.as_array() - nominal_control.as_array()
         decision_margin = self._selected_margin(decision)
+        solver_mode = self._solver_fallback_mode(solution.fallback_mode, vehicle_priority)
+        if nonrear_first:
+            solver_mode = {
+                "relaxed_vehicle": "relaxed_rear",
+                "mandatory_infeasible": "primary_infeasible",
+            }.get(solver_mode, solver_mode)
 
-        return FilterResult(
+        return finish(FilterResult(
             control=safe_control,
             nominal_control=nominal_control,
             mode=decision.state.value,
@@ -538,10 +568,7 @@ class FSMHOCBF(TwoDimensionalCBF):
             normalized_constraint_violation=solution.normalized_violation,
             fallback_mode=self._combined_fallback_mode(
                 recovery_fallback_mode,
-                self._solver_fallback_mode(
-                    solution.fallback_mode,
-                    vehicle_priority=vehicle_priority,
-                ),
+                solver_mode,
             ),
             mandatory_feasible=solution.mandatory_feasible,
             active_obstacle_count=len(active_obstacles),
@@ -555,12 +582,138 @@ class FSMHOCBF(TwoDimensionalCBF):
             fsm_left_margin=decision.left_margin,
             fsm_right_margin=decision.right_margin,
             qp_solve_count=1,
+        ))
+
+    def _guard_action(
+        self, legacy: FilterResult, raw_barriers: Sequence[_Barrier],
+    ) -> FilterResult:
+        """Validate the original candidate, including during road recovery."""
+        cfg = self.config
+        constraints = [item.constraint for item in raw_barriers]
+        primary = [row for row in constraints if row.kind != "rear"]
+        lower = np.asarray([cfg.min_acceleration, -cfg.max_curvature])
+        upper = np.asarray([cfg.max_acceleration, cfg.max_curvature])
+        weights = np.asarray([cfg.acceleration_weight, cfg.curvature_weight])
+        tol = cfg.constraint_tolerance
+
+        def satisfies(u, rows):
+            return all(row.residual(u) >= -tol for row in rows)
+
+        candidate = legacy.control.as_array()
+        control = np.clip(candidate, lower, upper)
+        status = "passed" if np.array_equal(control, candidate) else "corrected"
+        extra_solves = 0
+        if not satisfies(control, primary):
+            # Only a feasibility projection here: do not run the old penalty
+            # fallback or the strict profile's slack search on an empty set.
+            projection = solve_weighted_projection(
+                reference=candidate, weights=weights, constraints=primary,
+                lower_bounds=lower, upper_bounds=upper, tolerance=tol,
+                fallback_iterations=0,
+            )
+            extra_solves += 1
+            feasible_control = np.clip(projection.control, lower, upper)
+            if projection.hard_feasible and satisfies(feasible_control, primary):
+                control = feasible_control
+                status = "corrected"
+                if not satisfies(control, constraints):
+                    solution = solve_prioritized_projection(
+                        reference=candidate, weights=weights, constraints=constraints,
+                        lower_bounds=lower, upper_bounds=upper, tolerance=tol,
+                        mandatory_kinds=tuple(sorted({row.kind for row in primary})),
+                        fallback_penalty=cfg.fallback_penalty,
+                        fallback_iterations=cfg.fallback_iterations,
+                        precondition=cfg.qp_preconditioned_fallback,
+                    )
+                    extra_solves += 1
+                    trial = np.clip(solution.control, lower, upper)
+                    if solution.mandatory_feasible and satisfies(trial, primary):
+                        control = trial
+            else:
+                # No certified primary solution: keep the bounded legacy
+                # emergency action, but do not report it as feasible.
+                status = "primary_infeasible"
+
+        command = Control2D.from_array(control)
+        primary_feasible = status != "primary_infeasible"
+        hard_feasible = primary_feasible and satisfies(control, constraints)
+        fallback_mode = legacy.fallback_mode
+        if status == "corrected":
+            fallback_mode = "action_guard" if hard_feasible else "action_guard+relaxed_rear"
+        elif not primary_feasible:
+            fallback_mode = self._combined_fallback_mode("action_guard_primary_infeasible", fallback_mode)
+        return replace(
+            legacy,
+            control=command,
+            intervened=bool(np.linalg.norm(control - legacy.nominal_control.as_array()) > cfg.intervention_tolerance),
+            hard_feasible=hard_feasible,
+            mandatory_feasible=primary_feasible,
+            max_constraint_violation=max((max(0.0, -row.residual(control)) for row in constraints), default=0.0),
+            normalized_constraint_violation=self._normalized_constraint_violation(constraints, command),
+            diagnostics=self._executed_diagnostics(raw_barriers, command, show_priority=True),
+            fallback_mode=fallback_mode,
+            qp_solve_count=legacy.qp_solve_count + extra_solves,
+            action_guard_status=status,
         )
 
     def _prepare_maneuver(self, ego, obstacles, road, decision) -> None:
         """Optional extension point; the legacy filter changes no state here."""
 
     def _allow_inactive_passthrough(self) -> bool:
+        return True
+
+    def _group_rear_only_barriers(
+        self,
+        ego: VehicleState2D,
+        obstacles: Sequence[VehicleState2D],
+        road: RoadGeometry,
+        barriers: Sequence[_Barrier],
+    ) -> List[_Barrier]:
+        """Relabel the solver rows only; vehicle barrier geometry is unchanged."""
+        rear_names = {
+            f"vehicle:{item.name}" for item in obstacles
+            if self._is_rear_only_threat(ego, item, road)
+        }
+        return [
+            replace(barrier, constraint=replace(barrier.constraint, kind="rear"))
+            if barrier.constraint.kind == "vehicle" and barrier.diagnostic.name in rear_names
+            else barrier
+            for barrier in barriers
+        ]
+
+    def _is_rear_only_threat(
+        self, ego: VehicleState2D, obstacle: VehicleState2D, road: RoadGeometry,
+    ) -> bool:
+        """Only definitely following vehicles may enter the relaxable tier.
+
+        Test both the road and ego axes. Require the follower to be behind
+        the ego footprint and centered behind it, not merely aft of the
+        ego center. Ambiguous side/cut-in, overlapping and VRU cases stay
+        protected. This is a current-state classification, not reachability.
+        """
+        if obstacle.kind != "vehicle":
+            return False
+        tangent, left_normal = road.tangent, road.left_normal
+        heading, other_heading = ego.heading_vector, obstacle.heading_vector
+        aligned = 2.0 ** -0.5
+        if min(heading @ tangent, other_heading @ tangent, other_heading @ heading) < aligned:
+            return False
+
+        separation = obstacle.position - ego.position
+        relative_velocity = obstacle.velocity - ego.velocity
+        closing = float(relative_velocity @ tangent)
+        if closing <= self.config.fsm_closing_speed_epsilon or (
+            abs(float(relative_velocity @ left_normal)) >= closing
+        ):
+            return False
+
+        ego_left = np.asarray([-heading[1], heading[0]])
+        for axis, normal in ((tangent, left_normal), (heading, ego_left)):
+            ego_long, ego_lat = _projected_half_extents(ego, axis, normal)
+            other_long, other_lat = _projected_half_extents(obstacle, axis, normal)
+            if (float(separation @ axis) >= -(ego_long + other_long)
+                    or abs(float(separation @ normal)) > min(ego_lat, other_lat)):
+                return False
         return True
 
     def _current_active_obstacles(
@@ -1295,6 +1448,8 @@ class FSMHOCBF(TwoDimensionalCBF):
         self,
         barriers: Sequence[_Barrier],
         control: Control2D,
+        *,
+        show_priority: bool = False,
     ) -> List[BarrierDiagnostic]:
         diagnostics: List[BarrierDiagnostic] = []
         control_array = control.as_array()
@@ -1328,6 +1483,10 @@ class FSMHOCBF(TwoDimensionalCBF):
                     effective_residual=residual,
                     control_coefficients=item.constraint.coefficients.tolist(),
                     lower_bound=float(item.constraint.lower),
+                    priority_group=(
+                        ("rear" if item.constraint.kind == "rear" else "primary")
+                        if show_priority or self.config.fsm_prioritize_nonrear_safety else None
+                    ),
                 )
             )
         return diagnostics

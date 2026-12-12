@@ -1,4 +1,4 @@
-"""Compare RTA baselines or rear escape selectors on a frozen Waymo cohort."""
+"""Compare RTA baselines, selectors, QP priorities, or action guards on a frozen cohort."""
 
 import argparse
 from dataclasses import replace
@@ -32,8 +32,13 @@ def main():
     parser.add_argument("--output", type=Path, required=True, help="New output JSON (never overwritten)")
     parser.add_argument("--full-config", type=Path, default=ROOT / "cfgs/rta_fsm_hocbf_default.json")
     parser.add_argument("--rss-config", type=Path, default=ROOT / "cfgs/rta_rss_baseline.json")
-    parser.add_argument("--geometric-config", type=Path,
-                        help="Run only the legacy/geometric FSM pair, changing the selector alone")
+    paired = parser.add_mutually_exclusive_group()
+    paired.add_argument("--geometric-config", type=Path,
+                        help="Run a pair that changes only the rear escape selector")
+    paired.add_argument("--priority-config", type=Path,
+                        help="Run a pair that changes only the QP priority policy")
+    paired.add_argument("--action-guard-config", type=Path,
+                        help="Run a pair that changes only the post-decision action guard")
     parser.add_argument("--smoke-count", type=int, help="Run only the first N cases to check integration")
     args = parser.parse_args()
     baseline_path, full_config, rss_config = (p.resolve(strict=True) for p in
@@ -42,18 +47,30 @@ def main():
         raise FileExistsError(args.output)
     fixed_paths = [baseline_path, full_config, rss_config]
     run_specs = [(name, name, rss_config if name == "rss_rta" else full_config) for name in METHODS]
-    if args.geometric_config is not None:
+    pair_option = args.geometric_config or args.priority_config or args.action_guard_config
+    if pair_option is not None:
         from bmt.runtime_assurance.types import CBFConfig
 
-        geometric_config = args.geometric_config.resolve(strict=True)
-        legacy = CBFConfig.from_mapping(json.loads(full_config.read_text(encoding="utf-8")))
-        geometric = CBFConfig.from_mapping(json.loads(geometric_config.read_text(encoding="utf-8")))
-        if legacy.fsm_geometric_rear_escape or geometric != replace(legacy, fsm_geometric_rear_escape=True):
-            parser.error("--geometric-config must differ from --full-config only by enabling fsm_geometric_rear_escape")
-        fixed_paths.append(geometric_config)
+        pair_path = pair_option.resolve(strict=True)
+        control_config = CBFConfig.from_mapping(json.loads(full_config.read_text(encoding="utf-8")))
+        treatment_config = CBFConfig.from_mapping(json.loads(pair_path.read_text(encoding="utf-8")))
+        option_name = next(
+            name for name in ("geometric", "priority", "action_guard")
+            if getattr(args, f"{name}_config") is not None
+        )
+        flag, treatment_name = {
+            "geometric": ("fsm_geometric_rear_escape", "fsm_hocbf_qp_geometric"),
+            "priority": ("fsm_prioritize_nonrear_safety", "fsm_hocbf_qp_prioritized"),
+            "action_guard": ("fsm_nonrear_action_guard", "fsm_hocbf_qp_action_guard"),
+        }[option_name]
+        if getattr(control_config, flag) or treatment_config != replace(control_config, **{flag: True}):
+            option = option_name.replace("_", "-")
+            parser.error(f"--{option}-config must differ from --full-config only by enabling {flag}")
+        fixed_paths.append(pair_path)
+        control_name = "fsm_hocbf_qp_geometric" if control_config.fsm_geometric_rear_escape else "fsm_hocbf_qp"
         run_specs = [
-            ("fsm_hocbf_qp", "fsm_hocbf_qp", full_config),
-            ("fsm_hocbf_qp_geometric", "fsm_hocbf_qp", geometric_config),
+            (control_name, "fsm_hocbf_qp", full_config),
+            (treatment_name, "fsm_hocbf_qp", pair_path),
         ]
 
     baseline = json.loads(baseline_path.read_text(encoding="utf-8"))
@@ -141,8 +158,8 @@ def main():
                   rss_config_sha256=fixed_hashes[rss_config],
                   source_file_sha256={p.relative_to(ROOT).as_posix(): sha for p, sha in source_hashes.items()},
                   rear_contact_pairs=rear_pairs(runs), runs=runs)
-    if args.geometric_config is not None:
-        report["geometric_config_sha256"] = fixed_hashes[geometric_config]
+    if pair_option is not None:
+        report[f"{option_name}_config_sha256"] = fixed_hashes[pair_path]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x", encoding="utf-8") as stream:
         json.dump(report, stream, indent=2, allow_nan=False)

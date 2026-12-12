@@ -691,3 +691,42 @@ python -u scripts/compare_waymo_rta.py `
 ```
 
 [100 场实验快照与第 47 场诊断](experiments/waymo_20261119/geometric_rear_escape_snapshot.md)已归档；复跑应指定新的输出文件。
+
+## 18. QP 约束优先级（可选）
+
+`cfgs/rta_fsm_hocbf_geometric_priority.json` 在几何选边配置上只启用 `fsm_prioritize_nonrear_safety`，不改 FSM 状态转换及选边逻辑。正常求解仍尝试满足全部约束。只有在不可行时：
+
+1. 可行的前向、侧向和道路约束必须满足。只把车身纵向投影完全在自车后方、横向中心对齐、同向且主要沿纵向逼近的已激活车辆列为后向，允许放松其约束。偏置侧车、切入、交叉行驶和弱势道路使用者保持在优先组。
+2. 优先组本身若不可行，在物理动作边界内先最小化优先组最大的归一化违反量，再选接近参考的动作，不计后向违反量。道路恢复可改变动作参考，但不放宽原始道路约束、交换优先级或跳过这次求解。
+
+逐步遥测以 `priority_group` 区分 `primary` 和 `rear`，`relaxed_rear` 表示仅后向约束被放松，`primary_infeasible` 表示优先组也不可行。这里的优先级只约束检测到并构造出来的模型约束，不是无碰撞保证，不改变感知、威胁激活或 TD3。
+
+只对比几何选边版本开启前侧优先前后的差异：
+
+```powershell
+python -u scripts/compare_waymo_rta.py `
+  --baseline experiments/waymo_20261119/native_unfiltered_no_rta.json `
+  --full-config cfgs/rta_fsm_hocbf_geometric.json `
+  --priority-config cfgs/rta_fsm_hocbf_geometric_priority.json `
+  --output analysis_outputs/waymo_nonrear_priority_compare.json
+```
+
+## 19. 前侧优先：动作校验版（可选）
+
+`cfgs/rta_fsm_hocbf_geometric_guard.json` 在几何选边配置上只启用 `fsm_nonrear_action_guard`，与上一节的严格优先模式互斥。原 FSM、几何选边、道路恢复和 QP 先照常给出候选动作，再按未放宽的道路约束和已激活的非纯后向车辆约束检查。纯后向车辆仍按上一节的保守条件分类。
+
+- `passed`：候选已满足优先组且在物理动作边界内，原样执行，不额外求解。
+- `corrected`：候选不合格而优先组有解，则在该可行集合内修正。尽量兼顾后向约束，如有冲突只放松后向。
+- `primary_infeasible`：只做优先组可行性检查，不启动严格版的松弛量搜索；保留原来的有界应急动作，明确标为不满足优先组。
+
+逐步遥测记录 `rta_action_guard_status`，配对报告汇总三类控制步。校验针对当前模型的约束和已激活交通参与者，不是实际无碰撞保证。
+
+```powershell
+python -u scripts/compare_waymo_rta.py `
+  --baseline experiments/waymo_20261119/native_unfiltered_no_rta.json `
+  --full-config cfgs/rta_fsm_hocbf_geometric.json `
+  --action-guard-config cfgs/rta_fsm_hocbf_geometric_guard.json `
+  --output analysis_outputs/waymo_nonrear_action_guard_compare.json
+```
+
+[动作校验版：100 场四组对比实验快照](experiments/waymo_20261119/action_guard_four_way_snapshot.md)记录了本版本的指标、逐场报告和复跑命令。

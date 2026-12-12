@@ -111,6 +111,7 @@ def evaluate(
         min_effective_road_h = None
         mode_counts = Counter()
         fallback_counts = Counter()
+        action_guard_counts = Counter()
         nominal_road_violation_steps = 0
         qp_solves = 0
         fsm_transitions = 0
@@ -135,6 +136,9 @@ def evaluate(
                 mode_counts[str(rta_info["rta_mode"])] += 1
                 fallback_mode = str(rta_info.get("rta_fallback_mode", "none"))
                 fallback_counts[fallback_mode] += 1
+                guard_status = rta_info.get("rta_action_guard_status")
+                if guard_status is not None:
+                    action_guard_counts[guard_status] += 1
                 qp_solves += int(rta_info.get("rta_qp_solve_count", 0))
                 fsm_transitions += int(bool(rta_info.get("rta_fsm_transitioned", False)))
                 rear_barrier_steps += int(rta_info.get("rta_rear_barrier_count", 0) > 0)
@@ -230,6 +234,8 @@ def evaluate(
                     ),
                 }
             )
+            if action_guard_counts:
+                episode["rta_action_guard_counts"] = dict(action_guard_counts)
         episodes.append(episode)
         print(
             "episode={episode} scenario={scenario_index} reward={reward:.3f} "
@@ -279,8 +285,10 @@ def _summarize(
     }
     if rta_enabled:
         fallback_counts = Counter()
+        action_guard_counts = Counter()
         for item in episodes:
             fallback_counts.update(item.get("rta_fallback_counts", {}))
+            action_guard_counts.update(item.get("rta_action_guard_counts", {}))
         total_steps = sum(int(item["episode_length"]) for item in episodes)
         total_infeasible_steps = sum(
             int(item["rta_infeasible_steps"]) for item in episodes
@@ -310,6 +318,8 @@ def _summarize(
                 ),
             }
         )
+        if action_guard_counts:
+            summary["rta_action_guard_counts"] = dict(action_guard_counts)
     else:
         summary.update(latency_stats([], deadline_ms=deadline_ms))
     return summary

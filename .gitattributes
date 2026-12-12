@@ -1,2 +1,8 @@
-# Keep the frozen report byte-for-byte so its SHA-256 can be checked.
+# Keep frozen experiment inputs and reports byte-for-byte for SHA-256 checks.
+cfgs/rta_fsm_hocbf_geometric_guard.json -text
 analysis_outputs/waymo_geometric_rear_compare.json -text
+analysis_outputs/waymo_action_guard_four_way_100.json -text
+analysis_outputs/waymo_guard_four_way_none_run01.json -text whitespace=cr-at-eol
+analysis_outputs/waymo_guard_four_way_rss_rta_run01.json -text whitespace=cr-at-eol
+analysis_outputs/waymo_guard_four_way_fsm_hocbf_qp_no_rear_run01.json -text whitespace=cr-at-eol
+analysis_outputs/waymo_guard_four_way_fsm_hocbf_qp_run01.json -text whitespace=cr-at-eol

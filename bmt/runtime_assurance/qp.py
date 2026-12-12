@@ -135,13 +135,16 @@ def solve_prioritized_projection(
     fallback_penalty: float = 1000.0,
     fallback_iterations: int = 120,
     precondition: bool = False,
+    minimize_mandatory_violation: bool = False,
 ) -> QPSolution:
     """Project onto all constraints, then relax only non-mandatory constraints.
 
     Road constraints remain hard whenever their intersection with the physical
     input box is non-empty. Vehicle violations are normalized before the
     fallback penalty is applied so a large polynomial gradient cannot dominate
-    merely because of its numerical scale.
+    merely because of its numerical scale. The optional minimax fallback
+    puts the worst mandatory deficit ahead of reference tracking when
+    even the mandatory set is infeasible.
     """
 
     if precondition:
@@ -160,6 +163,7 @@ def solve_prioritized_projection(
             np.asarray(lower_bounds)*root, np.asarray(upper_bounds)*root,
             mandatory_kinds, tolerance, fallback_penalty, fallback_iterations,
             precondition=False,
+            minimize_mandatory_violation=minimize_mandatory_violation,
         )
         return replace(result, control=result.control/root)
 
@@ -192,6 +196,11 @@ def solve_prioritized_projection(
 
     if not mandatory_projection.hard_feasible:
         control = mandatory_projection.control
+        if minimize_mandatory_violation:
+            control = _minimize_maximum_violation(
+                reference, weights, mandatory, lower_bounds, upper_bounds,
+                control, tolerance,
+            )
         violations = [max(0.0, -item.residual(control)) for item in constraints]
         return QPSolution(
             control=control,
@@ -249,6 +258,45 @@ def solve_prioritized_projection(
         fallback_mode="none" if hard_feasible else "relaxed_vehicle",
         mandatory_feasible=True,
     )
+
+
+def _minimize_maximum_violation(
+    reference: np.ndarray,
+    weights: np.ndarray,
+    constraints: Sequence[LinearConstraint],
+    lower_bounds: np.ndarray,
+    upper_bounds: np.ndarray,
+    incumbent: np.ndarray,
+    tolerance: float,
+) -> np.ndarray:
+    """Bisect a common normalized slack; project the reference at each probe.
+
+    The best known control supplies a feasible upper bound. Lower-priority
+    constraints are absent, so the reference cannot buy a larger primary
+    deficit. The physical input box is not relaxed.
+    """
+    normals, rhs = _normalized_constraint_system(constraints, lower_bounds, upper_bounds)
+    lower = 0.0
+    upper = float(np.max(np.maximum(rhs - normals @ incumbent, 0.0)))
+    best = incumbent
+    for _ in range(24):
+        if upper - lower <= max(tolerance, 1e-8):
+            break
+        slack = 0.5 * (lower + upper)
+        relaxed = [
+            replace(item, coefficients=normal, lower=float(bound - slack))
+            for item, normal, bound in zip(constraints, normals, rhs)
+        ]
+        projection = solve_weighted_projection(
+            reference, weights, relaxed, lower_bounds, upper_bounds,
+            tolerance=tolerance, fallback_iterations=0,
+        )
+        if projection.hard_feasible:
+            upper = slack
+            best = projection.control
+        else:
+            lower = slack
+    return best
 
 
 def _normalized_constraint_system(
