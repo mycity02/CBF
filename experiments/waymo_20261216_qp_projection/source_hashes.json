@@ -1,0 +1,42 @@
+{
+  "before": {
+    "started_utc": "2026-12-15T18:37:50.879976+00:00",
+    "finished_utc": "2026-12-15T19:01:26.288565+00:00",
+    "python": "3.10.20",
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "cpu_identifier": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "torch_threads": 1,
+    "archive_sha256": "5eb1be231685a9d90cf203fcc52eb0f7a58fc6f7b0b2882d774bf9df71c406b2",
+    "source_sha256": {
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch01_full.json": "0d333852c645babaa6945bcf29dc09ff66526b4663876589b8bc4930595a78fe",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch01_latency_trace.json": "9961a21b22b265737ec8f72ddd5217fbb0e2f77a80294f9f8677f28c68067fb7",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch02_full.json": "7556374f9b97f88ff99903fdd1f835e9be1cb8e12ed284350263dbfd74ff75f2",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch02_latency_trace.json": "26662c94e603d36106b82a09efac33523a7984802ed1bf0e3b4fe8eee79fd199",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch03_full.json": "a1abf10f8eefc15ddaa4699a6ccd4d3d079d55462e84311952a3576869067d80",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch03_latency_trace.json": "cba8d98d1e1abd67cc9ff5f84186aa2955add9648d2ea9e43f4b34da31d254c6",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch04_full.json": "11826f6e596f09bca2db2fe31c37db0d4611984c948f6accc1602e9050ba64b4",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/batch04_latency_trace.json": "33be585f2498a4a57fb534a79ab5075bbb3e939f35a1b99c12391d6a69ed3d36",
+      "analysis_outputs/waymo_native_holdout400_serial_deadlines/summary.json": "507902b76cf2395a1218874d92ef66535c2acf70427b280681e1609dd9a56965"
+    }
+  },
+  "after": {
+    "started_utc": "2026-12-15T20:34:29.710205+00:00",
+    "finished_utc": "2026-12-15T21:05:27.487848+00:00",
+    "python": "3.10.20",
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "cpu_identifier": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "torch_threads": 1,
+    "archive_sha256": "5eb1be231685a9d90cf203fcc52eb0f7a58fc6f7b0b2882d774bf9df71c406b2",
+    "source_sha256": {
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch01_full.json": "98792b49a81bccc1be6b3e3efc43df30cb46f98e240eecfcd4e14e723b0f1f9b",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch01_latency_trace.json": "cb35827722fd93c929abaaee48c2378cc46b99b6ab6ea515a50713576b63fdcc",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch02_full.json": "ab2e0b514026c32c4afbe8c7dda814d461b746c2aa9fd5dc1595ff75fc0373a6",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch02_latency_trace.json": "2fac458af7826e14fa6615a905e81c7c08338d3d702b7dcace6bf5e86f64e243",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch03_full.json": "53c09d3cde382952316f80273da64aac2c654e7e5415eda83277bb17e0e861fb",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch03_latency_trace.json": "5c5d54f20902e4cc5cc799dd2eb4948a00d685e1a4da693d2b65806c4cbf40a5",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch04_full.json": "18938c2ecd68c28c5669698011ac499abba22d264885f8fb6fb0fbcbe2380a10",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/batch04_latency_trace.json": "2de7451a6e014f6b586b8c648ca32acd3178959512b9bd287729130892f8d98e",
+      "analysis_outputs/waymo_native_holdout400_qp_batch_projection/summary.json": "9e223925ee01af360a410f7c385df413ca15b16359d90935eb409e0ea94b8d37"
+    }
+  }
+}

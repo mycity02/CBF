@@ -95,6 +95,7 @@ def main():
     parser.add_argument("--scene", type=scene_arg, action="append", required=True)
     parser.add_argument("--repeat", type=int, default=1)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--qp-sha256", help="Pin a candidate qp.py instead of the archived solver")
     args = parser.parse_args()
     if args.repeat < 1 or args.output.exists():
         parser.error("use a positive repeat count and a new output")
@@ -113,6 +114,8 @@ def main():
         if digest(file) != expected:
             raise ValueError(f"Experiment input has changed: {file}")
     for rel, expected in protocol["source_file_sha256"].items():
+        if args.qp_sha256 and Path(rel).as_posix() == "bmt/runtime_assurance/qp.py":
+            expected = args.qp_sha256.lower()
         if digest(ROOT / rel) != expected:
             raise ValueError(f"Experiment source has changed: {rel}")
     torch.set_num_threads(1)
@@ -152,6 +155,8 @@ def main():
             instrument(obj, attr, key)
         instrument(fsm, "solve_weighted_projection", "direct_projection", by_caller=True)
         instrument(qp, "solve_weighted_projection", "inner_projection", by_caller=True)
+        if hasattr(qp, "_Projection2D"):
+            instrument(qp._Projection2D, "project", "prepared_projection", by_caller=True)
 
         for batch, indices in groups.items():
             row = reference["batch_reports"][batch - 1]
@@ -197,6 +202,7 @@ def main():
             finally:
                 checked.close()
     save_new(args.output, dict(method=METHOD, timer="perf_counter_ns and thread_time_ns",
+                              qp_sha256=digest(ROOT / "bmt/runtime_assurance/qp.py"),
                               stage_times_are_inclusive=True, execution_mode="targeted resets",
                               scenes=reports))
 

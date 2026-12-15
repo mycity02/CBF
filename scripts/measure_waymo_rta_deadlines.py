@@ -17,12 +17,14 @@ DEADLINE_MS = 100.0
 REFERENCE = ROOT / "analysis_outputs/waymo_native_holdout400_summary.json"
 VERIFY_FIELDS = ("scenario_id", "episode_length", "events", "collision",
                  "out_of_road", "arrive_dest", "rta_qp_solves",
-                 "rta_infeasible_steps", "rta_fallback_counts", "rta_mode_counts")
+                 "rta_infeasible_steps", "rta_fallback_counts", "rta_mode_counts",
+                 "rta_action_guard_counts", "route_completion", "reward", "avg_speed_mps")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", required=True, type=Path)
+    parser.add_argument("--qp-sha256", help="Pin a candidate qp.py instead of the archived solver")
     args = parser.parse_args()
     output = args.output_dir.resolve()
     reference = json.loads(REFERENCE.read_bytes())
@@ -69,7 +71,7 @@ def main():
         print(f"Starting serial batch {batch}/4", flush=True)
         target = output / f"batch{batch:02d}_full.json"
         with patch.object(evaluator, "latency_stats", capture):
-            run(manifest.parent, METHOD, target, row["manifest_sha256"])
+            run(manifest.parent, METHOD, target, row["manifest_sha256"], qp_sha256=args.qp_sha256)
         current = json.loads(target.read_bytes())
         episodes = current["episodes"]
         episode_samples = captured[:-1]
@@ -124,6 +126,7 @@ def main():
         python=sys.version.split()[0], operating_system=platform.platform(),
         cpu_identifier=os.environ.get("PROCESSOR_IDENTIFIER"), logical_cpus=os.cpu_count(),
         torch_threads=1, archive_sha256=digest(REFERENCE), serial=report(all_samples),
+        qp_sha256=digest(ROOT / "bmt/runtime_assurance/qp.py"),
         parallel_reference=dict(rta_filter_calls=previous_n, rta_deadline_misses=previous_late,
                                 rta_deadline_miss_rate=previous_late / previous_n),
         batches=batch_results, late_steps=late_steps,

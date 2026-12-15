@@ -1,5 +1,4 @@
 from dataclasses import dataclass, replace
-from itertools import combinations
 from typing import Iterable, List, Sequence, Tuple
 
 import numpy as np
@@ -31,6 +30,57 @@ class QPSolution:
     normalized_violation: float = 0.0
     fallback_mode: str = "none"
     mandatory_feasible: bool = True
+
+
+class _Projection2D:
+    """Geometry shared by projections with fixed inequalities and weights.
+
+    Keep the right-hand sides relative to the current reference. Solving for
+    absolute vertices once instead changes rounding at nearly parallel edges.
+    The instance is local to one solve, never shared between control steps.
+    """
+
+    def __init__(self, constraints, weights, tolerance):
+        # Includes the four input bounds, even if no other rows are active.
+        self.rows = np.stack([c.coefficients for c in constraints])
+        self.lower = np.array([c.lower for c in constraints], dtype=float)
+        self.tolerance = tolerance
+        self.weights = weights
+        self.scale = 1.0 / np.sqrt(weights)
+        normals = self.rows * self.scale
+        norm_sq = np.array([n @ n for n in normals])
+        self.edges = norm_sq > 1e-14
+        self.edge_normals = normals[self.edges]
+        self.edge_norm_sq = norm_sq[self.edges, None]
+        # Upper triangle preserves the original pair order for objective ties.
+        pairs = np.stack(np.triu_indices(len(constraints), k=1), axis=1)
+        matrices = normals[pairs]
+        valid = np.abs(np.linalg.det(matrices)) > 1e-12
+        self.pairs = pairs[valid]
+        self.matrices = matrices[valid]
+
+    def project(self, reference):
+        rhs = self.lower - (self.rows[:, None, :] @ reference).ravel()
+        if np.all(rhs <= self.tolerance):
+            return reference.copy()
+
+        edges = self.edge_normals * rhs[self.edges, None] / self.edge_norm_sq
+        # An explicit column RHS works with both NumPy 1.x and 2.x.
+        corners = np.linalg.solve(self.matrices, rhs[self.pairs, None])[..., 0]
+        controls = reference + self.scale * np.concatenate((edges, corners))
+        # Bound temporary storage when a dense scene has many constraint pairs.
+        best = None
+        best_cost = float("inf")
+        for start in range(0, len(controls), 512):
+            block = controls[start:start + 512]
+            residuals = block @ self.rows.T - self.lower
+            feasible = block[np.all(residuals >= -self.tolerance, axis=1)]
+            if len(feasible):
+                costs = np.sum(self.weights * np.square(feasible - reference), axis=1)
+                i = np.argmin(costs)
+                if best is None or costs[i] < best_cost:
+                    best, best_cost = feasible[i], costs[i]
+        return best
 
 
 def solve_weighted_projection(
@@ -65,35 +115,11 @@ def solve_weighted_projection(
         raise ValueError("lower bounds must not exceed upper bounds")
 
     all_constraints = list(constraints) + _box_constraints(lower_bounds, upper_bounds)
-    sqrt_w = np.sqrt(weights)
-    inv_sqrt_w = 1.0 / sqrt_w
-    transformed = []
-    for item in all_constraints:
-        normal = item.coefficients * inv_sqrt_w
-        rhs = float(item.lower - item.coefficients @ reference)
-        transformed.append((normal, rhs))
-
-    candidates: List[np.ndarray] = [np.zeros(2, dtype=float)]
-    for normal, rhs in transformed:
-        norm_sq = float(normal @ normal)
-        if norm_sq > 1e-14:
-            candidates.append(normal * rhs / norm_sq)
-
-    for first, second in combinations(transformed, 2):
-        matrix = np.vstack([first[0], second[0]])
-        if abs(float(np.linalg.det(matrix))) <= 1e-12:
-            continue
-        candidates.append(np.linalg.solve(matrix, np.asarray([first[1], second[1]], dtype=float)))
-
-    feasible_controls = []
-    for candidate in candidates:
-        control = reference + inv_sqrt_w * candidate
-        if _is_feasible(control, all_constraints, tolerance):
-            objective = float(np.sum(weights * np.square(control - reference)))
-            feasible_controls.append((objective, control))
-
-    if feasible_controls:
-        objective, control = min(feasible_controls, key=lambda item: item[0])
+    if _is_feasible(reference, all_constraints, tolerance):
+        return QPSolution(reference.copy(), True, 0.0, 0.0)
+    control = _Projection2D(all_constraints, weights, tolerance).project(reference)
+    if control is not None:
+        objective = float(np.sum(weights * np.square(control - reference)))
         return QPSolution(
             control=np.asarray(control, dtype=float),
             hard_feasible=True,
@@ -221,6 +247,10 @@ def solve_prioritized_projection(
             np.sum(np.square(normals))
         )
         step = 1.0 / max(lipschitz, 1e-9)
+        unit_weights = np.ones(2, dtype=float)
+        projector = _Projection2D(
+            mandatory + _box_constraints(lower_bounds, upper_bounds), unit_weights, tolerance,
+        )
         for _ in range(fallback_iterations):
             deficits = np.maximum(0.0, rhs - normals @ control)
             gradient = (
@@ -228,17 +258,13 @@ def solve_prioritized_projection(
                 - 2.0 * fallback_penalty * (normals.T @ deficits)
             )
             trial = control - step * gradient
-            projected = solve_weighted_projection(
-                reference=trial,
-                weights=np.ones(2, dtype=float),
-                constraints=mandatory,
-                lower_bounds=lower_bounds,
-                upper_bounds=upper_bounds,
-                tolerance=tolerance,
-                fallback_penalty=fallback_penalty,
-                fallback_iterations=fallback_iterations,
-            )
-            next_control = projected.control
+            next_control = projector.project(trial)
+            if next_control is None:
+                # Preserve the former numerical fallback for degenerate rows.
+                next_control = _penalty_fallback(
+                    trial, unit_weights, mandatory, lower_bounds, upper_bounds,
+                    fallback_penalty, fallback_iterations,
+                )
             if np.linalg.norm(next_control - control) <= 1e-10:
                 control = next_control
                 break

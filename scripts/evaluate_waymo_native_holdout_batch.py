@@ -38,7 +38,7 @@ def contact_events(audit):
                 no_located_vehicle_contact=bool(audit["native_vehicle_collision_steps"] and not hits))
 
 
-def run(data, method, output, manifest_sha256):
+def run(data, method, output, manifest_sha256, *, qp_sha256=None):
     import torch
     from eval_td3_policy import build_eval_env, load_td3_model
     from eval_td3_policy_rta import build_rta_plugin, evaluate
@@ -64,6 +64,9 @@ def run(data, method, output, manifest_sha256):
         FULL: protocol["full_config_sha256"], RSS: protocol["rss_config_sha256"],
         **{ROOT / rel: value for rel, value in protocol["source_file_sha256"].items()},
     }
+    if qp_sha256 is not None:
+        # Allow a pinned solver-only comparison, never a blanket source bypass.
+        expected_hashes[ROOT / "bmt/runtime_assurance/qp.py"] = qp_sha256.lower()
     inputs = [REFERENCE, Path(__file__), data / "dataset_summary.pkl", data / "dataset_mapping.pkl"]
     inputs += [data / row["file"] for row in rows]
     hashes = {p: digest(p) for p in (set(inputs) | expected_hashes.keys())}
@@ -161,6 +164,7 @@ if __name__ == "__main__":
     parser.add_argument("--folder", type=Path, required=True)
     parser.add_argument("--data", type=Path)
     parser.add_argument("--manifest-sha256")
+    parser.add_argument("--qp-sha256", help="Pin a candidate qp.py instead of the archived solver")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--arm", choices=METHODS)
     mode.add_argument("--summarize", action="store_true")
@@ -172,4 +176,4 @@ if __name__ == "__main__":
             parser.error("--arm requires --data and --manifest-sha256")
         args.folder.mkdir(parents=True, exist_ok=True)
         run(args.data.resolve(strict=True), args.arm, args.folder.resolve() / f"{args.arm}.json",
-            args.manifest_sha256.lower())
+            args.manifest_sha256.lower(), qp_sha256=args.qp_sha256)
