@@ -1,0 +1,26 @@
+{
+  "started_utc": "2026-12-16T18:58:16.526777+00:00",
+  "finished_utc": "2026-12-16T19:07:22.282422+00:00",
+  "qp_sha256": "71fdc4b33c16e8411accd0c9f3c75a6ae304c271a4b00be947e9566548f073b6",
+  "python": "3.10.20",
+  "operating_system": "Windows-10-10.0.26300-SP0",
+  "cpu_identifier": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch_threads": 1,
+  "paired_sha256": "8123c603e5520c1e681f1523177b77fc6ccb6dce01ac4c352a7765708cd664b0",
+  "report_sha256": "6f991319bd4eafbc2badc998399a61934c72fc2f36279686b13a8f9e3696178b",
+  "trace_sha256": "7f36e8416e9c77551cee43d9c7a1c5793751d5de71ecc502dc443013d8c52fd0",
+  "manifest_sha256": "77b9e9b085127588ca7a8509fcb99ce1dd9a6157e11c081e2168714c2497a7c8",
+  "differences_vs_parallel": [],
+  "serial": {
+    "rta_filter_calls": 5541,
+    "rta_filter_mean_ms": 21.985376971665765,
+    "rta_filter_p50_ms": 18.4949,
+    "rta_filter_p95_ms": 50.8914,
+    "rta_filter_p99_ms": 79.11114000000012,
+    "rta_filter_max_ms": 100.5092,
+    "rta_deadline_ms": 100.0,
+    "rta_deadline_miss_rate": 0.00018047283883775492,
+    "rta_budget_utilization": 0.21985376971665765
+  },
+  "misses": 1
+}

@@ -15,6 +15,7 @@ from summarize_native_dynamic_subset import digest, summarize
 REFERENCE = ROOT / "analysis_outputs/waymo_action_guard_four_way_100.json"
 FULL = ROOT / "cfgs/rta_fsm_hocbf_geometric_guard.json"
 RSS = ROOT / "cfgs/rta_rss_baseline.json"
+NO_FSM = "hocbf_qp_no_fsm"
 
 
 def save_new(path, value):
@@ -68,6 +69,8 @@ def run(data, method, output, manifest_sha256, *, qp_sha256=None):
         # Allow a pinned solver-only comparison, never a blanket source bypass.
         expected_hashes[ROOT / "bmt/runtime_assurance/qp.py"] = qp_sha256.lower()
     inputs = [REFERENCE, Path(__file__), data / "dataset_summary.pkl", data / "dataset_mapping.pkl"]
+    if method == NO_FSM:
+        inputs.append(ROOT / "bmt/runtime_assurance/fsm_ablation.py")
     inputs += [data / row["file"] for row in rows]
     hashes = {p: digest(p) for p in (set(inputs) | expected_hashes.keys())}
     if any(hashes[p] != h for p, h in expected_hashes.items()):
@@ -78,8 +81,14 @@ def run(data, method, output, manifest_sha256, *, qp_sha256=None):
     expected_config = dict(protocol["environment_config"], data_directory=str(data))
     torch.set_num_threads(1)
     model = load_td3_model(checkpoint, "cpu")
-    plugin = build_rta_plugin(method, str(RSS if method == "rss_rta" else FULL),
-                              adapter_config_path=str(FULL))
+    if method == NO_FSM:
+        # Keep the archived evaluator, controller and four original arms intact.
+        from bmt.runtime_assurance.fsm_ablation import NoFSMHOCBFPlugin
+        from bmt.runtime_assurance.types import CBFConfig
+        plugin = NoFSMHOCBFPlugin(CBFConfig.from_mapping(json.loads(FULL.read_bytes())))
+    else:
+        plugin = build_rta_plugin(method, str(RSS if method == "rss_rta" else FULL),
+                                  adapter_config_path=str(FULL))
     env, count = build_eval_env(data, horizon=expected_config["horizon"], crash_vehicle_done=False)
     checked = ContactAudit(env, ids)
     try:
@@ -166,8 +175,8 @@ if __name__ == "__main__":
     parser.add_argument("--manifest-sha256")
     parser.add_argument("--qp-sha256", help="Pin a candidate qp.py instead of the archived solver")
     mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--arm", choices=METHODS)
-    mode.add_argument("--summarize", action="store_true")
+    mode.add_argument("--arm", choices=[*METHODS, NO_FSM])
+    mode.add_argument("--summarize", action="store_true", help="Combine the original four arms only")
     args = parser.parse_args()
     if args.summarize:
         combine(args.folder.resolve(strict=True))

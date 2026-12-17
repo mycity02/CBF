@@ -1,0 +1,1923 @@
+{
+  "cohort": "Waymo native route-eligible holdout",
+  "n": 400,
+  "timing_comparison_valid": false,
+  "batch_reports": [
+    {
+      "batch": 1,
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch01\\paired_summary.json",
+      "paired_sha256": "55d2b1833ab320bdc53742a46f3d997525ac94a3e7bec558503ccd88b9c3f6e7",
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch01\\selection_manifest.json",
+      "manifest_sha256": "74e86252642bb1dce1ce46710c076a8583bd1efe1206b53bfcb52a4a1142d4e6",
+      "metrics": {
+        "none": {
+          "count": 100,
+          "reward": 43.85321803923064,
+          "completion": 0.7526494088555029,
+          "collisions": 9,
+          "collision_rate": 0.09,
+          "final_frame_collisions": 4,
+          "final_frame_collision_rate": 0.04,
+          "road_events": 36,
+          "road_event_rate": 0.36,
+          "arrivals": 63,
+          "arrival_rate": 0.63,
+          "clean_arrivals": 57,
+          "clean_arrival_rate": 0.57,
+          "average_episode_steps": 46.41,
+          "average_speed_mps": 11.076603085161215,
+          "termination_counts": {
+            "road_violation": 34,
+            "success": 63,
+            "timeout_or_other": 3
+          },
+          "front_scenes": 3,
+          "side_scenes": 0,
+          "front_or_side_scenes": 3,
+          "rear_scenes": 5,
+          "first_contact_rear_scenes": 5,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 4641,
+          "one_step_arrivals": 0
+        },
+        "rss_rta": {
+          "count": 100,
+          "reward": -5.867492511650705,
+          "completion": 0.4041601144219116,
+          "collisions": 53,
+          "collision_rate": 0.53,
+          "final_frame_collisions": 10,
+          "final_frame_collision_rate": 0.1,
+          "road_events": 22,
+          "road_event_rate": 0.22,
+          "arrivals": 6,
+          "arrival_rate": 0.06,
+          "clean_arrivals": 3,
+          "clean_arrival_rate": 0.03,
+          "average_episode_steps": 86.38,
+          "average_speed_mps": 3.3951259281894948,
+          "termination_counts": {
+            "collision": 33,
+            "timeout_or_other": 39,
+            "road_violation": 22,
+            "success": 6
+          },
+          "front_scenes": 3,
+          "side_scenes": 5,
+          "front_or_side_scenes": 7,
+          "rear_scenes": 48,
+          "first_contact_rear_scenes": 47,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 8638,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "count": 100,
+          "reward": 59.841980307966786,
+          "completion": 0.8745985293549695,
+          "collisions": 4,
+          "collision_rate": 0.04,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 12,
+          "road_event_rate": 0.12,
+          "arrivals": 83,
+          "arrival_rate": 0.83,
+          "clean_arrivals": 82,
+          "clean_arrival_rate": 0.82,
+          "average_episode_steps": 56.38,
+          "average_speed_mps": 11.096631041401295,
+          "termination_counts": {
+            "road_violation": 12,
+            "success": 83,
+            "timeout_or_other": 4,
+            "collision": 1
+          },
+          "front_scenes": 1,
+          "side_scenes": 0,
+          "front_or_side_scenes": 1,
+          "rear_scenes": 3,
+          "first_contact_rear_scenes": 3,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 521,
+          "evaluated_control_steps": 5638,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp": {
+          "count": 100,
+          "reward": 60.892776632920466,
+          "completion": 0.8789392865214455,
+          "collisions": 4,
+          "collision_rate": 0.04,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 11,
+          "road_event_rate": 0.11,
+          "arrivals": 83,
+          "arrival_rate": 0.83,
+          "clean_arrivals": 82,
+          "clean_arrival_rate": 0.82,
+          "average_episode_steps": 56.71,
+          "average_speed_mps": 11.125033343822908,
+          "termination_counts": {
+            "road_violation": 11,
+            "success": 83,
+            "timeout_or_other": 4,
+            "collision": 2
+          },
+          "front_scenes": 1,
+          "side_scenes": 0,
+          "front_or_side_scenes": 1,
+          "rear_scenes": 3,
+          "first_contact_rear_scenes": 3,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 638,
+          "evaluated_control_steps": 5671,
+          "one_step_arrivals": 0
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch02\\paired_summary.json",
+      "paired_sha256": "0198e91885a66a9e5907b2ff5f92ad122d31b0df752a11200b8c535384dcbebe",
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch02\\selection_manifest.json",
+      "manifest_sha256": "7772af20e3776f01ffa008e3817eb0ae0081d5672780da211e16f3688a90f77c",
+      "metrics": {
+        "none": {
+          "count": 100,
+          "reward": 35.31163284922933,
+          "completion": 0.6671340517272444,
+          "collisions": 12,
+          "collision_rate": 0.12,
+          "final_frame_collisions": 4,
+          "final_frame_collision_rate": 0.04,
+          "road_events": 40,
+          "road_event_rate": 0.4,
+          "arrivals": 56,
+          "arrival_rate": 0.56,
+          "clean_arrivals": 52,
+          "clean_arrival_rate": 0.52,
+          "average_episode_steps": 44.25,
+          "average_speed_mps": 9.606644530766912,
+          "termination_counts": {
+            "success": 56,
+            "road_violation": 39,
+            "timeout_or_other": 4,
+            "collision": 1
+          },
+          "front_scenes": 6,
+          "side_scenes": 0,
+          "front_or_side_scenes": 6,
+          "rear_scenes": 6,
+          "first_contact_rear_scenes": 5,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 4425,
+          "one_step_arrivals": 0
+        },
+        "rss_rta": {
+          "count": 100,
+          "reward": -3.417252729151124,
+          "completion": 0.38183346914980704,
+          "collisions": 46,
+          "collision_rate": 0.46,
+          "final_frame_collisions": 13,
+          "final_frame_collision_rate": 0.13,
+          "road_events": 17,
+          "road_event_rate": 0.17,
+          "arrivals": 8,
+          "arrival_rate": 0.08,
+          "clean_arrivals": 3,
+          "clean_arrival_rate": 0.03,
+          "average_episode_steps": 90.77,
+          "average_speed_mps": 2.895988368039194,
+          "termination_counts": {
+            "timeout_or_other": 49,
+            "collision": 26,
+            "road_violation": 17,
+            "success": 8
+          },
+          "front_scenes": 4,
+          "side_scenes": 2,
+          "front_or_side_scenes": 6,
+          "rear_scenes": 44,
+          "first_contact_rear_scenes": 43,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 9077,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "count": 100,
+          "reward": 46.91762931743109,
+          "completion": 0.8239269896068511,
+          "collisions": 7,
+          "collision_rate": 0.07,
+          "final_frame_collisions": 1,
+          "final_frame_collision_rate": 0.01,
+          "road_events": 16,
+          "road_event_rate": 0.16,
+          "arrivals": 73,
+          "arrival_rate": 0.73,
+          "clean_arrivals": 71,
+          "clean_arrival_rate": 0.71,
+          "average_episode_steps": 57.44,
+          "average_speed_mps": 8.825411925862399,
+          "termination_counts": {
+            "success": 73,
+            "road_violation": 16,
+            "timeout_or_other": 8,
+            "collision": 3
+          },
+          "front_scenes": 1,
+          "side_scenes": 1,
+          "front_or_side_scenes": 2,
+          "rear_scenes": 6,
+          "first_contact_rear_scenes": 6,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 660,
+          "evaluated_control_steps": 5744,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp": {
+          "count": 100,
+          "reward": 48.922475290493786,
+          "completion": 0.8383250213793555,
+          "collisions": 6,
+          "collision_rate": 0.06,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 15,
+          "road_event_rate": 0.15,
+          "arrivals": 77,
+          "arrival_rate": 0.77,
+          "clean_arrivals": 74,
+          "clean_arrival_rate": 0.74,
+          "average_episode_steps": 56.67,
+          "average_speed_mps": 9.110409436605208,
+          "termination_counts": {
+            "success": 77,
+            "road_violation": 15,
+            "collision": 3,
+            "timeout_or_other": 5
+          },
+          "front_scenes": 1,
+          "side_scenes": 0,
+          "front_or_side_scenes": 1,
+          "rear_scenes": 6,
+          "first_contact_rear_scenes": 6,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 843,
+          "evaluated_control_steps": 5667,
+          "one_step_arrivals": 0
+        }
+      }
+    },
+    {
+      "batch": 3,
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch03\\paired_summary.json",
+      "paired_sha256": "53916525204f2e7457e23238613a1c7b8500a9bbe2791be11a17b5dca0552960",
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch03\\selection_manifest.json",
+      "manifest_sha256": "54897ea5030581e65915ed309fc420eeec6bff18b8eeb38daab45fa06b8a5fc3",
+      "metrics": {
+        "none": {
+          "count": 100,
+          "reward": 40.32556653183138,
+          "completion": 0.7406689166145756,
+          "collisions": 13,
+          "collision_rate": 0.13,
+          "final_frame_collisions": 2,
+          "final_frame_collision_rate": 0.02,
+          "road_events": 38,
+          "road_event_rate": 0.38,
+          "arrivals": 59,
+          "arrival_rate": 0.59,
+          "clean_arrivals": 52,
+          "clean_arrival_rate": 0.52,
+          "average_episode_steps": 48.28,
+          "average_speed_mps": 10.580964454893772,
+          "termination_counts": {
+            "road_violation": 38,
+            "success": 59,
+            "timeout_or_other": 3
+          },
+          "front_scenes": 6,
+          "side_scenes": 1,
+          "front_or_side_scenes": 7,
+          "rear_scenes": 9,
+          "first_contact_rear_scenes": 6,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 4828,
+          "one_step_arrivals": 0
+        },
+        "rss_rta": {
+          "count": 100,
+          "reward": -8.154646545623036,
+          "completion": 0.4087003780643522,
+          "collisions": 59,
+          "collision_rate": 0.59,
+          "final_frame_collisions": 12,
+          "final_frame_collision_rate": 0.12,
+          "road_events": 23,
+          "road_event_rate": 0.23,
+          "arrivals": 8,
+          "arrival_rate": 0.08,
+          "clean_arrivals": 4,
+          "clean_arrival_rate": 0.04,
+          "average_episode_steps": 86.97,
+          "average_speed_mps": 3.078567852157556,
+          "termination_counts": {
+            "collision": 33,
+            "road_violation": 23,
+            "timeout_or_other": 36,
+            "success": 8
+          },
+          "front_scenes": 2,
+          "side_scenes": 5,
+          "front_or_side_scenes": 7,
+          "rear_scenes": 56,
+          "first_contact_rear_scenes": 56,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 8697,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "count": 100,
+          "reward": 51.41638709438344,
+          "completion": 0.8279690214059603,
+          "collisions": 8,
+          "collision_rate": 0.08,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 16,
+          "road_event_rate": 0.16,
+          "arrivals": 76,
+          "arrival_rate": 0.76,
+          "clean_arrivals": 73,
+          "clean_arrival_rate": 0.73,
+          "average_episode_steps": 57.69,
+          "average_speed_mps": 9.508335589790757,
+          "termination_counts": {
+            "success": 76,
+            "road_violation": 16,
+            "timeout_or_other": 5,
+            "collision": 3
+          },
+          "front_scenes": 1,
+          "side_scenes": 0,
+          "front_or_side_scenes": 1,
+          "rear_scenes": 7,
+          "first_contact_rear_scenes": 7,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 682,
+          "evaluated_control_steps": 5769,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp": {
+          "count": 100,
+          "reward": 51.537813438803454,
+          "completion": 0.8212940279653538,
+          "collisions": 2,
+          "collision_rate": 0.02,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 19,
+          "road_event_rate": 0.19,
+          "arrivals": 75,
+          "arrival_rate": 0.75,
+          "clean_arrivals": 75,
+          "clean_arrival_rate": 0.75,
+          "average_episode_steps": 56.59,
+          "average_speed_mps": 9.627909302686621,
+          "termination_counts": {
+            "success": 75,
+            "road_violation": 19,
+            "timeout_or_other": 5,
+            "collision": 1
+          },
+          "front_scenes": 1,
+          "side_scenes": 0,
+          "front_or_side_scenes": 1,
+          "rear_scenes": 1,
+          "first_contact_rear_scenes": 1,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 737,
+          "evaluated_control_steps": 5659,
+          "one_step_arrivals": 0
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch04\\paired_summary.json",
+      "paired_sha256": "29e11890923669898b2b7ed549dbd6a836bb9bd7744fde51465856547d56f3a1",
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch04\\selection_manifest.json",
+      "manifest_sha256": "7228c9dfed14742820b7d9e1a7e2437560c8d7b40a63d1ef267e41b972ddb621",
+      "metrics": {
+        "none": {
+          "count": 100,
+          "reward": 38.47355058364137,
+          "completion": 0.7748374878392899,
+          "collisions": 16,
+          "collision_rate": 0.16,
+          "final_frame_collisions": 7,
+          "final_frame_collision_rate": 0.07,
+          "road_events": 30,
+          "road_event_rate": 0.3,
+          "arrivals": 66,
+          "arrival_rate": 0.66,
+          "clean_arrivals": 55,
+          "clean_arrival_rate": 0.55,
+          "average_episode_steps": 50.2,
+          "average_speed_mps": 9.343699277828227,
+          "termination_counts": {
+            "road_violation": 29,
+            "success": 66,
+            "timeout_or_other": 4,
+            "collision": 1
+          },
+          "front_scenes": 11,
+          "side_scenes": 4,
+          "front_or_side_scenes": 13,
+          "rear_scenes": 6,
+          "first_contact_rear_scenes": 3,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 5020,
+          "one_step_arrivals": 0
+        },
+        "rss_rta": {
+          "count": 100,
+          "reward": -6.147177427886796,
+          "completion": 0.33128462498270184,
+          "collisions": 50,
+          "collision_rate": 0.5,
+          "final_frame_collisions": 6,
+          "final_frame_collision_rate": 0.06,
+          "road_events": 20,
+          "road_event_rate": 0.2,
+          "arrivals": 3,
+          "arrival_rate": 0.03,
+          "clean_arrivals": 3,
+          "clean_arrival_rate": 0.03,
+          "average_episode_steps": 89.85,
+          "average_speed_mps": 2.5845150998604627,
+          "termination_counts": {
+            "timeout_or_other": 44,
+            "road_violation": 20,
+            "collision": 33,
+            "success": 3
+          },
+          "front_scenes": 4,
+          "side_scenes": 5,
+          "front_or_side_scenes": 9,
+          "rear_scenes": 47,
+          "first_contact_rear_scenes": 46,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 0,
+          "evaluated_control_steps": 8985,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "count": 100,
+          "reward": 49.181177737670275,
+          "completion": 0.8587772164016934,
+          "collisions": 6,
+          "collision_rate": 0.06,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 8,
+          "road_event_rate": 0.08,
+          "arrivals": 77,
+          "arrival_rate": 0.77,
+          "clean_arrivals": 77,
+          "clean_arrival_rate": 0.77,
+          "average_episode_steps": 62.77,
+          "average_speed_mps": 8.507348636913761,
+          "termination_counts": {
+            "timeout_or_other": 10,
+            "success": 77,
+            "road_violation": 8,
+            "collision": 5
+          },
+          "front_scenes": 0,
+          "side_scenes": 0,
+          "front_or_side_scenes": 0,
+          "rear_scenes": 6,
+          "first_contact_rear_scenes": 6,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 1005,
+          "evaluated_control_steps": 6277,
+          "one_step_arrivals": 0
+        },
+        "fsm_hocbf_qp": {
+          "count": 100,
+          "reward": 50.59610972577444,
+          "completion": 0.864214554495054,
+          "collisions": 3,
+          "collision_rate": 0.03,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0,
+          "road_events": 9,
+          "road_event_rate": 0.09,
+          "arrivals": 79,
+          "arrival_rate": 0.79,
+          "clean_arrivals": 79,
+          "clean_arrival_rate": 0.79,
+          "average_episode_steps": 61.35,
+          "average_speed_mps": 8.729090239047663,
+          "termination_counts": {
+            "timeout_or_other": 9,
+            "success": 79,
+            "road_violation": 9,
+            "collision": 3
+          },
+          "front_scenes": 0,
+          "side_scenes": 0,
+          "front_or_side_scenes": 0,
+          "rear_scenes": 3,
+          "first_contact_rear_scenes": 3,
+          "no_located_vehicle_contact_scenes": 0,
+          "infeasible_steps": 1147,
+          "evaluated_control_steps": 6135,
+          "one_step_arrivals": 0
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "none": {
+      "n": 400,
+      "rear": 26,
+      "rear_first_contact": 19,
+      "front": 26,
+      "side": 5,
+      "collision": 50,
+      "out": 144,
+      "arrive": 244,
+      "clean": 216,
+      "completion": 0.7338224662591531,
+      "reward": 39.49099200098319,
+      "speed": 10.1462505937296,
+      "one_step_arrivals": 0,
+      "total_steps": 18914,
+      "infeasible_steps": null
+    },
+    "rss_rta": {
+      "n": 400,
+      "rear": 195,
+      "rear_first_contact": 192,
+      "front": 13,
+      "side": 17,
+      "collision": 208,
+      "out": 82,
+      "arrive": 25,
+      "clean": 13,
+      "completion": 0.3814946466546927,
+      "reward": -5.896642303577919,
+      "speed": 2.9835906140874386,
+      "one_step_arrivals": 0,
+      "total_steps": 35397,
+      "infeasible_steps": null
+    },
+    "fsm_hocbf_qp_no_rear": {
+      "n": 400,
+      "rear": 22,
+      "rear_first_contact": 22,
+      "front": 3,
+      "side": 1,
+      "collision": 25,
+      "out": 52,
+      "arrive": 309,
+      "clean": 303,
+      "completion": 0.846317939192369,
+      "reward": 51.839293614362916,
+      "speed": 9.454933725669495,
+      "one_step_arrivals": 0,
+      "total_steps": 23428,
+      "infeasible_steps": 2868
+    },
+    "fsm_hocbf_qp": {
+      "n": 400,
+      "rear": 13,
+      "rear_first_contact": 13,
+      "front": 3,
+      "side": 0,
+      "collision": 15,
+      "out": 54,
+      "arrive": 314,
+      "clean": 310,
+      "completion": 0.8506932225903018,
+      "reward": 52.98729377199801,
+      "speed": 9.629779601008234,
+      "one_step_arrivals": 0,
+      "total_steps": 23132,
+      "infeasible_steps": 3365
+    }
+  },
+  "rear_pairs_vs_full": {
+    "none": {
+      "not_repeated": [
+        {
+          "batch": 1,
+          "index": 8,
+          "id": "c89e910da49b40cc",
+          "reference": {
+            "rear_step": 52,
+            "episode_steps": 60,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 67,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 1,
+          "index": 24,
+          "id": "5bc7f7be79b54770",
+          "reference": {
+            "rear_step": 42,
+            "episode_steps": 97,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 77,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 1,
+          "index": 26,
+          "id": "fd4d782ee5fbdd03",
+          "reference": {
+            "rear_step": 37,
+            "episode_steps": 59,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 89,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 1,
+          "index": 95,
+          "id": "1d15411be307fc1c",
+          "reference": {
+            "rear_step": 29,
+            "episode_steps": 78,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 67,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 2,
+          "index": 43,
+          "id": "da94fa018c1c868a",
+          "reference": {
+            "rear_step": 35,
+            "episode_steps": 47,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 86,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 24,
+          "id": "a9f78048f01e050e",
+          "reference": {
+            "rear_step": 17,
+            "episode_steps": 35,
+            "front": false,
+            "side": true,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 29,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 32,
+          "id": "2154bf616fcad129",
+          "reference": {
+            "rear_step": 36,
+            "episode_steps": 61,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 69,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 36,
+          "id": "b145f41b6fa5616",
+          "reference": {
+            "rear_step": 54,
+            "episode_steps": 62,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 96,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 41,
+          "id": "f3f55cf64033141c",
+          "reference": {
+            "rear_step": 35,
+            "episode_steps": 81,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 80,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 55,
+          "id": "57f3f03f7e7967f9",
+          "reference": {
+            "rear_step": 49,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 88,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 58,
+          "id": "5245136de85eb0c",
+          "reference": {
+            "rear_step": 53,
+            "episode_steps": 68,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 69,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 69,
+          "id": "e1d9498167bb31f8",
+          "reference": {
+            "rear_step": 27,
+            "episode_steps": 32,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 70,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 3,
+          "index": 86,
+          "id": "ec5a13f20427753b",
+          "reference": {
+            "rear_step": 36,
+            "episode_steps": 86,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 89,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 4,
+          "index": 48,
+          "id": "d279b5e21012dcd1",
+          "reference": {
+            "rear_step": 61,
+            "episode_steps": 71,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 67,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 4,
+          "index": 77,
+          "id": "47ac2b1615269c72",
+          "reference": {
+            "rear_step": 36,
+            "episode_steps": 41,
+            "front": false,
+            "side": true,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 79,
+          "id": "87ad84927fb2a682",
+          "reference": {
+            "rear_step": 43,
+            "episode_steps": 47,
+            "front": false,
+            "side": true,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 52,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 4,
+          "index": 94,
+          "id": "26675647639d8044",
+          "reference": {
+            "rear_step": 38,
+            "episode_steps": 43,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 81,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          }
+        }
+      ],
+      "added": [
+        {
+          "batch": 1,
+          "index": 43,
+          "id": "6124545f41e86586",
+          "reference": {
+            "rear_step": null,
+            "episode_steps": 69,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 75,
+            "episode_steps": 98,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 1,
+          "index": 66,
+          "id": "9b11afea26d5b1f0",
+          "reference": {
+            "rear_step": null,
+            "episode_steps": 50,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 49,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 33,
+          "id": "6ef6a690099ca6ed",
+          "reference": {
+            "rear_step": null,
+            "episode_steps": 29,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 45,
+            "episode_steps": 99,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 4,
+          "index": 11,
+          "id": "e2e2fb9f9ef4589c",
+          "reference": {
+            "rear_step": null,
+            "episode_steps": 41,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 39,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        }
+      ],
+      "both": [
+        {
+          "batch": 1,
+          "index": 12,
+          "id": "4242b07d95172bcb",
+          "reference": {
+            "rear_step": 21,
+            "episode_steps": 34,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 39,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 15,
+          "id": "defde13be96c21e4",
+          "reference": {
+            "rear_step": 26,
+            "episode_steps": 38,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 37,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 29,
+          "id": "ad15753f36908882",
+          "reference": {
+            "rear_step": 30,
+            "episode_steps": 45,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 44,
+            "episode_steps": 99,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 2,
+          "index": 50,
+          "id": "82720ee732345afb",
+          "reference": {
+            "rear_step": 53,
+            "episode_steps": 68,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 61,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 54,
+          "id": "3f186fb5d651842c",
+          "reference": {
+            "rear_step": 16,
+            "episode_steps": 30,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 26,
+            "episode_steps": 80,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 2,
+          "index": 81,
+          "id": "6fa93aeb552df0e9",
+          "reference": {
+            "rear_step": 29,
+            "episode_steps": 100,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 68,
+            "episode_steps": 100,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 3,
+          "index": 51,
+          "id": "553f1678ff9ff5a8",
+          "reference": {
+            "rear_step": 42,
+            "episode_steps": 47,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 46,
+            "episode_steps": 84,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 26,
+          "id": "b04545e4a5b4947d",
+          "reference": {
+            "rear_step": 44,
+            "episode_steps": 63,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 66,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 55,
+          "id": "bcaf80ca3e19ceec",
+          "reference": {
+            "rear_step": 71,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 86,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        }
+      ]
+    },
+    "fsm_hocbf_qp_no_rear": {
+      "not_repeated": [
+        {
+          "batch": 1,
+          "index": 90,
+          "id": "a5e200e4d6095857",
+          "reference": {
+            "rear_step": 75,
+            "episode_steps": 90,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 92,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 25,
+          "id": "4f40f9f4bb07fea2",
+          "reference": {
+            "rear_step": 73,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 89,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 3,
+          "index": 28,
+          "id": "52f1693983af8b99",
+          "reference": {
+            "rear_step": 55,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 79,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 3,
+          "index": 41,
+          "id": "f3f55cf64033141c",
+          "reference": {
+            "rear_step": 35,
+            "episode_steps": 79,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 80,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 55,
+          "id": "57f3f03f7e7967f9",
+          "reference": {
+            "rear_step": 24,
+            "episode_steps": 87,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 88,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 58,
+          "id": "5245136de85eb0c",
+          "reference": {
+            "rear_step": 62,
+            "episode_steps": 67,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 69,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 69,
+          "id": "e1d9498167bb31f8",
+          "reference": {
+            "rear_step": 27,
+            "episode_steps": 81,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 70,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 22,
+          "id": "d3ffc724389deef3",
+          "reference": {
+            "rear_step": 37,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 74,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 4,
+          "index": 78,
+          "id": "ac60e025d6d59011",
+          "reference": {
+            "rear_step": 55,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 74,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 4,
+          "index": 94,
+          "id": "26675647639d8044",
+          "reference": {
+            "rear_step": 38,
+            "episode_steps": 82,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 81,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          }
+        }
+      ],
+      "added": [
+        {
+          "batch": 1,
+          "index": 66,
+          "id": "9b11afea26d5b1f0",
+          "reference": {
+            "rear_step": null,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": 49,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        }
+      ],
+      "both": [
+        {
+          "batch": 1,
+          "index": 12,
+          "id": "4242b07d95172bcb",
+          "reference": {
+            "rear_step": 20,
+            "episode_steps": 89,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 39,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 1,
+          "index": 43,
+          "id": "6124545f41e86586",
+          "reference": {
+            "rear_step": 64,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 75,
+            "episode_steps": 98,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 15,
+          "id": "defde13be96c21e4",
+          "reference": {
+            "rear_step": 26,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 37,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 29,
+          "id": "ad15753f36908882",
+          "reference": {
+            "rear_step": 29,
+            "episode_steps": 95,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": 44,
+            "episode_steps": 99,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 2,
+          "index": 33,
+          "id": "6ef6a690099ca6ed",
+          "reference": {
+            "rear_step": 39,
+            "episode_steps": 99,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          },
+          "full": {
+            "rear_step": 45,
+            "episode_steps": 99,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 2,
+          "index": 50,
+          "id": "82720ee732345afb",
+          "reference": {
+            "rear_step": 53,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 61,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 2,
+          "index": 54,
+          "id": "3f186fb5d651842c",
+          "reference": {
+            "rear_step": 16,
+            "episode_steps": 66,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 26,
+            "episode_steps": 80,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 2,
+          "index": 81,
+          "id": "6fa93aeb552df0e9",
+          "reference": {
+            "rear_step": 69,
+            "episode_steps": 100,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 68,
+            "episode_steps": 100,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 3,
+          "index": 51,
+          "id": "553f1678ff9ff5a8",
+          "reference": {
+            "rear_step": 41,
+            "episode_steps": 82,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 46,
+            "episode_steps": 84,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 11,
+          "id": "e2e2fb9f9ef4589c",
+          "reference": {
+            "rear_step": 33,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 39,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 26,
+          "id": "b04545e4a5b4947d",
+          "reference": {
+            "rear_step": 44,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 66,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        },
+        {
+          "batch": 4,
+          "index": 55,
+          "id": "bcaf80ca3e19ceec",
+          "reference": {
+            "rear_step": 75,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": 86,
+            "episode_steps": 100,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        }
+      ]
+    }
+  },
+  "new_norear_contacts_vs_reference": {
+    "none": {
+      "front": [
+        {
+          "batch": 1,
+          "index": 26,
+          "id": "fd4d782ee5fbdd03",
+          "reference": {
+            "rear_step": 37,
+            "episode_steps": 59,
+            "front": false,
+            "side": false,
+            "collision": true,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 89,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": true
+          }
+        },
+        {
+          "batch": 3,
+          "index": 73,
+          "id": "c5df30e1f8c6a798",
+          "reference": {
+            "rear_step": null,
+            "episode_steps": 28,
+            "front": false,
+            "side": false,
+            "collision": false,
+            "out": true,
+            "arrival": false
+          },
+          "full": {
+            "rear_step": null,
+            "episode_steps": 100,
+            "front": true,
+            "side": false,
+            "collision": true,
+            "out": false,
+            "arrival": false
+          }
+        }
+      ],
+      "side": []
+    },
+    "fsm_hocbf_qp_no_rear": {
+      "front": [],
+      "side": []
+    }
+  },
+  "notes": [
+    "Four frozen 100-scene Waymo validation batches with policy-independent route and simulator screening. The original 100-scene development set is not included.",
+    "Collision categories use physical contact location and are not attributions of fault. Categories may overlap. Rear means a confirmed rear contact at least once in an episode.",
+    "All pairwise outcomes retain scene IDs and batch-local indices. A missing rear contact is not necessarily a safe arrival.",
+    "Speed is averaged over all evaluated control steps. Parallel execution does not support a real-time latency comparison."
+  ]
+}

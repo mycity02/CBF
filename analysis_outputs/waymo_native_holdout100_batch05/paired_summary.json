@@ -1,0 +1,589 @@
+{
+  "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch05\\selection_manifest.json",
+  "manifest_sha256": "77b9e9b085127588ca7a8509fcb99ce1dd9a6157e11c081e2168714c2497a7c8",
+  "execution_mode": "parallel_cpu_workers",
+  "timing_comparison_valid": false,
+  "metrics": {
+    "none": {
+      "count": 100,
+      "reward": 29.629356865333122,
+      "completion": 0.7356246741070064,
+      "collisions": 16,
+      "collision_rate": 0.16,
+      "final_frame_collisions": 5,
+      "final_frame_collision_rate": 0.05,
+      "road_events": 39,
+      "road_event_rate": 0.39,
+      "arrivals": 58,
+      "arrival_rate": 0.58,
+      "clean_arrivals": 53,
+      "clean_arrival_rate": 0.53,
+      "average_episode_steps": 42.41,
+      "average_speed_mps": 9.253391599762395,
+      "termination_counts": {
+        "success": 58,
+        "road_violation": 39,
+        "collision": 2,
+        "timeout_or_other": 1
+      },
+      "front_scenes": 8,
+      "side_scenes": 4,
+      "front_or_side_scenes": 12,
+      "rear_scenes": 9,
+      "first_contact_rear_scenes": 6,
+      "no_located_vehicle_contact_scenes": 0,
+      "infeasible_steps": 0,
+      "evaluated_control_steps": 4241,
+      "one_step_arrivals": 0
+    },
+    "rss_rta": {
+      "count": 100,
+      "reward": -5.309236043245437,
+      "completion": 0.38975381166364825,
+      "collisions": 49,
+      "collision_rate": 0.49,
+      "final_frame_collisions": 9,
+      "final_frame_collision_rate": 0.09,
+      "road_events": 18,
+      "road_event_rate": 0.18,
+      "arrivals": 9,
+      "arrival_rate": 0.09,
+      "clean_arrivals": 5,
+      "clean_arrival_rate": 0.05,
+      "average_episode_steps": 89.58,
+      "average_speed_mps": 2.556689719940457,
+      "termination_counts": {
+        "timeout_or_other": 44,
+        "road_violation": 18,
+        "success": 9,
+        "collision": 29
+      },
+      "front_scenes": 2,
+      "side_scenes": 2,
+      "front_or_side_scenes": 4,
+      "rear_scenes": 49,
+      "first_contact_rear_scenes": 49,
+      "no_located_vehicle_contact_scenes": 0,
+      "infeasible_steps": 0,
+      "evaluated_control_steps": 8958,
+      "one_step_arrivals": 0
+    },
+    "fsm_hocbf_qp_no_rear": {
+      "count": 100,
+      "reward": 49.11485697948915,
+      "completion": 0.9088916027064259,
+      "collisions": 10,
+      "collision_rate": 0.1,
+      "final_frame_collisions": 0,
+      "final_frame_collision_rate": 0.0,
+      "road_events": 7,
+      "road_event_rate": 0.07,
+      "arrivals": 83,
+      "arrival_rate": 0.83,
+      "clean_arrivals": 79,
+      "clean_arrival_rate": 0.79,
+      "average_episode_steps": 56.65,
+      "average_speed_mps": 9.228805519244704,
+      "termination_counts": {
+        "success": 83,
+        "road_violation": 7,
+        "timeout_or_other": 4,
+        "collision": 6
+      },
+      "front_scenes": 1,
+      "side_scenes": 0,
+      "front_or_side_scenes": 1,
+      "rear_scenes": 9,
+      "first_contact_rear_scenes": 9,
+      "no_located_vehicle_contact_scenes": 0,
+      "infeasible_steps": 512,
+      "evaluated_control_steps": 5665,
+      "one_step_arrivals": 0
+    },
+    "fsm_hocbf_qp": {
+      "count": 100,
+      "reward": 49.90543574139562,
+      "completion": 0.902489597458024,
+      "collisions": 7,
+      "collision_rate": 0.07,
+      "final_frame_collisions": 1,
+      "final_frame_collision_rate": 0.01,
+      "road_events": 11,
+      "road_event_rate": 0.11,
+      "arrivals": 84,
+      "arrival_rate": 0.84,
+      "clean_arrivals": 78,
+      "clean_arrival_rate": 0.78,
+      "average_episode_steps": 55.41,
+      "average_speed_mps": 9.39266212861257,
+      "termination_counts": {
+        "success": 84,
+        "road_violation": 10,
+        "timeout_or_other": 5,
+        "collision": 1
+      },
+      "front_scenes": 1,
+      "side_scenes": 1,
+      "front_or_side_scenes": 2,
+      "rear_scenes": 5,
+      "first_contact_rear_scenes": 5,
+      "no_located_vehicle_contact_scenes": 0,
+      "infeasible_steps": 732,
+      "evaluated_control_steps": 5541,
+      "one_step_arrivals": 0
+    }
+  },
+  "rear_contact_pairs": {
+    "none vs rss_rta": {
+      "avoided_in_second": [
+        "ae60eec35c0c189f"
+      ],
+      "added_in_second": [
+        "1d0250dbd0fce078",
+        "23984cd745423856",
+        "2fa07f444b825370",
+        "404f452037b04114",
+        "4b79e8280400c6dc",
+        "4d97e439d51625b3",
+        "52e85bad0c4a56f1",
+        "556bf7da36580c6c",
+        "55ba1ec7d03428a",
+        "5baef16beff3351",
+        "6c6e3129eb383a14",
+        "733dc9325b1a234c",
+        "74b62dc174249f5e",
+        "78e62b116d42887a",
+        "7c21cb7599ec584f",
+        "7c846d2110fc661c",
+        "93b7b1d23e8d71cf",
+        "a78e662eabe5a9af",
+        "a8a36668704e829a",
+        "aeaaa6011c76db2c",
+        "b7cf2edb473512cd",
+        "bc184eb213a831f7",
+        "c247dc8da1b3aa5c",
+        "cab014092b879f05",
+        "cc24d8342c3d0f57",
+        "d226e35ff8ea1fbc",
+        "d6608166e197bd33",
+        "de31cc89003e7400",
+        "e9778369193b35ff",
+        "ed5c55e9d4400f4f",
+        "edfd05ee1dd16221",
+        "f02ded9df7b61b11",
+        "f1689f7364d4562f",
+        "f25d0e82e2525aff",
+        "f4481fdeb5af16f7",
+        "f846e72f14a553a",
+        "fa1c86622e13fc98",
+        "faf85ba976be5cac",
+        "fb31ca94b2d78526",
+        "fd6d87597742d2f5",
+        "ff78b7244da2bb34"
+      ],
+      "rear_contact_in_both": [
+        "1beb040f46f47851",
+        "56472c7153932936",
+        "5724b7e0014591c4",
+        "64863fba6ad7a1bb",
+        "6cb1f7e25d124885",
+        "97225a317644deb9",
+        "adbaf3d4b5524c2f",
+        "e6f70b30f414022e"
+      ]
+    },
+    "none vs fsm_hocbf_qp_no_rear": {
+      "avoided_in_second": [
+        "56472c7153932936",
+        "ae60eec35c0c189f"
+      ],
+      "added_in_second": [
+        "2fa07f444b825370",
+        "aeaaa6011c76db2c"
+      ],
+      "rear_contact_in_both": [
+        "1beb040f46f47851",
+        "5724b7e0014591c4",
+        "64863fba6ad7a1bb",
+        "6cb1f7e25d124885",
+        "97225a317644deb9",
+        "adbaf3d4b5524c2f",
+        "e6f70b30f414022e"
+      ]
+    },
+    "none vs fsm_hocbf_qp": {
+      "avoided_in_second": [
+        "56472c7153932936",
+        "64863fba6ad7a1bb",
+        "6cb1f7e25d124885",
+        "97225a317644deb9",
+        "ae60eec35c0c189f"
+      ],
+      "added_in_second": [
+        "aeaaa6011c76db2c"
+      ],
+      "rear_contact_in_both": [
+        "1beb040f46f47851",
+        "5724b7e0014591c4",
+        "adbaf3d4b5524c2f",
+        "e6f70b30f414022e"
+      ]
+    },
+    "rss_rta vs fsm_hocbf_qp_no_rear": {
+      "avoided_in_second": [
+        "1d0250dbd0fce078",
+        "23984cd745423856",
+        "404f452037b04114",
+        "4b79e8280400c6dc",
+        "4d97e439d51625b3",
+        "52e85bad0c4a56f1",
+        "556bf7da36580c6c",
+        "55ba1ec7d03428a",
+        "56472c7153932936",
+        "5baef16beff3351",
+        "6c6e3129eb383a14",
+        "733dc9325b1a234c",
+        "74b62dc174249f5e",
+        "78e62b116d42887a",
+        "7c21cb7599ec584f",
+        "7c846d2110fc661c",
+        "93b7b1d23e8d71cf",
+        "a78e662eabe5a9af",
+        "a8a36668704e829a",
+        "b7cf2edb473512cd",
+        "bc184eb213a831f7",
+        "c247dc8da1b3aa5c",
+        "cab014092b879f05",
+        "cc24d8342c3d0f57",
+        "d226e35ff8ea1fbc",
+        "d6608166e197bd33",
+        "de31cc89003e7400",
+        "e9778369193b35ff",
+        "ed5c55e9d4400f4f",
+        "edfd05ee1dd16221",
+        "f02ded9df7b61b11",
+        "f1689f7364d4562f",
+        "f25d0e82e2525aff",
+        "f4481fdeb5af16f7",
+        "f846e72f14a553a",
+        "fa1c86622e13fc98",
+        "faf85ba976be5cac",
+        "fb31ca94b2d78526",
+        "fd6d87597742d2f5",
+        "ff78b7244da2bb34"
+      ],
+      "added_in_second": [],
+      "rear_contact_in_both": [
+        "1beb040f46f47851",
+        "2fa07f444b825370",
+        "5724b7e0014591c4",
+        "64863fba6ad7a1bb",
+        "6cb1f7e25d124885",
+        "97225a317644deb9",
+        "adbaf3d4b5524c2f",
+        "aeaaa6011c76db2c",
+        "e6f70b30f414022e"
+      ]
+    },
+    "rss_rta vs fsm_hocbf_qp": {
+      "avoided_in_second": [
+        "1d0250dbd0fce078",
+        "23984cd745423856",
+        "2fa07f444b825370",
+        "404f452037b04114",
+        "4b79e8280400c6dc",
+        "4d97e439d51625b3",
+        "52e85bad0c4a56f1",
+        "556bf7da36580c6c",
+        "55ba1ec7d03428a",
+        "56472c7153932936",
+        "5baef16beff3351",
+        "64863fba6ad7a1bb",
+        "6c6e3129eb383a14",
+        "6cb1f7e25d124885",
+        "733dc9325b1a234c",
+        "74b62dc174249f5e",
+        "78e62b116d42887a",
+        "7c21cb7599ec584f",
+        "7c846d2110fc661c",
+        "93b7b1d23e8d71cf",
+        "97225a317644deb9",
+        "a78e662eabe5a9af",
+        "a8a36668704e829a",
+        "b7cf2edb473512cd",
+        "bc184eb213a831f7",
+        "c247dc8da1b3aa5c",
+        "cab014092b879f05",
+        "cc24d8342c3d0f57",
+        "d226e35ff8ea1fbc",
+        "d6608166e197bd33",
+        "de31cc89003e7400",
+        "e9778369193b35ff",
+        "ed5c55e9d4400f4f",
+        "edfd05ee1dd16221",
+        "f02ded9df7b61b11",
+        "f1689f7364d4562f",
+        "f25d0e82e2525aff",
+        "f4481fdeb5af16f7",
+        "f846e72f14a553a",
+        "fa1c86622e13fc98",
+        "faf85ba976be5cac",
+        "fb31ca94b2d78526",
+        "fd6d87597742d2f5",
+        "ff78b7244da2bb34"
+      ],
+      "added_in_second": [],
+      "rear_contact_in_both": [
+        "1beb040f46f47851",
+        "5724b7e0014591c4",
+        "adbaf3d4b5524c2f",
+        "aeaaa6011c76db2c",
+        "e6f70b30f414022e"
+      ]
+    },
+    "fsm_hocbf_qp_no_rear vs fsm_hocbf_qp": {
+      "avoided_in_second": [
+        "2fa07f444b825370",
+        "64863fba6ad7a1bb",
+        "6cb1f7e25d124885",
+        "97225a317644deb9"
+      ],
+      "added_in_second": [],
+      "rear_contact_in_both": [
+        "1beb040f46f47851",
+        "5724b7e0014591c4",
+        "adbaf3d4b5524c2f",
+        "aeaaa6011c76db2c",
+        "e6f70b30f414022e"
+      ]
+    }
+  },
+  "rear_cases": [
+    {
+      "scenario_index": 34,
+      "scenario_id": "97225a317644deb9",
+      "baseline": {
+        "first_rear_step": 78,
+        "steps": 100,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": null,
+        "steps": 100,
+        "collision": false,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": false
+      }
+    },
+    {
+      "scenario_index": 35,
+      "scenario_id": "aeaaa6011c76db2c",
+      "baseline": {
+        "first_rear_step": null,
+        "steps": 68,
+        "collision": true,
+        "front": false,
+        "side": true,
+        "out_of_road": false,
+        "arrived": true
+      },
+      "full": {
+        "first_rear_step": 45,
+        "steps": 64,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    },
+    {
+      "scenario_index": 44,
+      "scenario_id": "ae60eec35c0c189f",
+      "baseline": {
+        "first_rear_step": 41,
+        "steps": 72,
+        "collision": true,
+        "front": true,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      },
+      "full": {
+        "first_rear_step": null,
+        "steps": 67,
+        "collision": false,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    },
+    {
+      "scenario_index": 49,
+      "scenario_id": "5724b7e0014591c4",
+      "baseline": {
+        "first_rear_step": 31,
+        "steps": 70,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": true,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": 27,
+        "steps": 97,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    },
+    {
+      "scenario_index": 56,
+      "scenario_id": "e6f70b30f414022e",
+      "baseline": {
+        "first_rear_step": 37,
+        "steps": 100,
+        "collision": true,
+        "front": false,
+        "side": true,
+        "out_of_road": false,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": 39,
+        "steps": 100,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": false
+      }
+    },
+    {
+      "scenario_index": 68,
+      "scenario_id": "56472c7153932936",
+      "baseline": {
+        "first_rear_step": 17,
+        "steps": 55,
+        "collision": true,
+        "front": false,
+        "side": true,
+        "out_of_road": false,
+        "arrived": true
+      },
+      "full": {
+        "first_rear_step": null,
+        "steps": 51,
+        "collision": false,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    },
+    {
+      "scenario_index": 73,
+      "scenario_id": "6cb1f7e25d124885",
+      "baseline": {
+        "first_rear_step": 73,
+        "steps": 79,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": true,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": null,
+        "steps": 100,
+        "collision": false,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": false
+      }
+    },
+    {
+      "scenario_index": 86,
+      "scenario_id": "64863fba6ad7a1bb",
+      "baseline": {
+        "first_rear_step": 33,
+        "steps": 43,
+        "collision": true,
+        "front": true,
+        "side": false,
+        "out_of_road": true,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": null,
+        "steps": 99,
+        "collision": false,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    },
+    {
+      "scenario_index": 87,
+      "scenario_id": "adbaf3d4b5524c2f",
+      "baseline": {
+        "first_rear_step": 13,
+        "steps": 19,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": true,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": 16,
+        "steps": 92,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    },
+    {
+      "scenario_index": 93,
+      "scenario_id": "1beb040f46f47851",
+      "baseline": {
+        "first_rear_step": 37,
+        "steps": 92,
+        "collision": true,
+        "front": true,
+        "side": false,
+        "out_of_road": true,
+        "arrived": false
+      },
+      "full": {
+        "first_rear_step": 50,
+        "steps": 94,
+        "collision": true,
+        "front": false,
+        "side": false,
+        "out_of_road": false,
+        "arrived": true
+      }
+    }
+  ],
+  "per_arm_report_sha256": {
+    "none": "f2814149f1dd6bcd9cd8c489fcfdf79f06d517ef136ff01fdf0361f40811d338",
+    "rss_rta": "5b5fba1ce94e97cf503c96b1a7555e3502a4de09578a37cfd9b915b0206eb6c7",
+    "fsm_hocbf_qp_no_rear": "e5cca824c4d599cd631a4b8e1968047ff35bf9ad4910c94d457860c94cc62349",
+    "fsm_hocbf_qp": "0dcc28702d20aa328cf5358b2db0fb1e1e5d5d324a5f4b2f750f0a8a9571a7f5"
+  }
+}

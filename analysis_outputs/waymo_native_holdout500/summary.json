@@ -1,0 +1,2155 @@
+{
+  "n": 500,
+  "cohort": "Waymo native route-eligible holdout",
+  "metrics": {
+    "none": {
+      "n": 500,
+      "front": 34,
+      "side": 9,
+      "front_or_side": 41,
+      "rear": 35,
+      "no_located_vehicle_contact": 0,
+      "rear_first_contact": 25,
+      "collision": 66,
+      "out": 183,
+      "arrive": 302,
+      "clean": 269,
+      "completion": 0.7341829078287235,
+      "reward": 37.51866497385317,
+      "speed": 9.98271723188919,
+      "total_steps": 23155,
+      "one_step_arrivals": 0,
+      "infeasible_steps": null
+    },
+    "rss_rta": {
+      "n": 500,
+      "front": 15,
+      "side": 19,
+      "front_or_side": 33,
+      "rear": 244,
+      "no_located_vehicle_contact": 0,
+      "rear_first_contact": 241,
+      "collision": 257,
+      "out": 100,
+      "arrive": 34,
+      "clean": 18,
+      "completion": 0.3831464796564838,
+      "reward": -5.779161051511425,
+      "speed": 2.897373091603645,
+      "total_steps": 44355,
+      "one_step_arrivals": 0,
+      "infeasible_steps": null
+    },
+    "fsm_hocbf_qp_no_rear": {
+      "n": 500,
+      "front": 4,
+      "side": 1,
+      "front_or_side": 5,
+      "rear": 31,
+      "no_located_vehicle_contact": 0,
+      "rear_first_contact": 31,
+      "collision": 35,
+      "out": 59,
+      "arrive": 392,
+      "clean": 382,
+      "completion": 0.8588326718951802,
+      "reward": 51.29440628738814,
+      "speed": 9.410901955504976,
+      "total_steps": 29093,
+      "one_step_arrivals": 0,
+      "infeasible_steps": 3380
+    },
+    "fsm_hocbf_qp": {
+      "n": 500,
+      "front": 4,
+      "side": 1,
+      "front_or_side": 5,
+      "rear": 18,
+      "no_located_vehicle_contact": 0,
+      "rear_first_contact": 18,
+      "collision": 22,
+      "out": 65,
+      "arrive": 398,
+      "clean": 388,
+      "completion": 0.8610524975638463,
+      "reward": 52.37092216587754,
+      "speed": 9.583957122908819,
+      "total_steps": 28673,
+      "one_step_arrivals": 0,
+      "infeasible_steps": 4097
+    }
+  },
+  "pairs_vs_full": {
+    "none": {
+      "rear": {
+        "base_only": 22,
+        "full_only": 5,
+        "both": 13,
+        "neither": 460,
+        "clean_in_base_only": 16,
+        "road_in_base_only": 2,
+        "collision_in_base_only": 1,
+        "mcnemar_exact_two_sided_unadjusted": 0.0015137195587158203
+      },
+      "front": {
+        "base_only": 32,
+        "full_only": 2,
+        "both": 2,
+        "neither": 464
+      },
+      "side": {
+        "base_only": 9,
+        "full_only": 1,
+        "both": 0,
+        "neither": 490
+      },
+      "front_or_side": {
+        "base_only": 38,
+        "full_only": 2,
+        "both": 3,
+        "neither": 457
+      },
+      "collision": {
+        "base_only": 48,
+        "full_only": 4,
+        "both": 18,
+        "neither": 430
+      },
+      "out_of_road": {
+        "base_only": 135,
+        "full_only": 17,
+        "both": 48,
+        "neither": 300
+      },
+      "clean": {
+        "base_only": 20,
+        "full_only": 139,
+        "both": 249,
+        "neither": 92
+      }
+    },
+    "rss_rta": {
+      "rear": {
+        "base_only": 226,
+        "full_only": 0,
+        "both": 18,
+        "neither": 256,
+        "clean_in_base_only": 193,
+        "road_in_base_only": 28,
+        "collision_in_base_only": 1,
+        "mcnemar_exact_two_sided_unadjusted": 1.8546030753437107e-68
+      },
+      "front": {
+        "base_only": 15,
+        "full_only": 4,
+        "both": 0,
+        "neither": 481
+      },
+      "side": {
+        "base_only": 19,
+        "full_only": 1,
+        "both": 0,
+        "neither": 480
+      },
+      "front_or_side": {
+        "base_only": 33,
+        "full_only": 5,
+        "both": 0,
+        "neither": 462
+      },
+      "collision": {
+        "base_only": 238,
+        "full_only": 3,
+        "both": 19,
+        "neither": 240
+      },
+      "out_of_road": {
+        "base_only": 70,
+        "full_only": 35,
+        "both": 30,
+        "neither": 365
+      },
+      "clean": {
+        "base_only": 0,
+        "full_only": 370,
+        "both": 18,
+        "neither": 112
+      }
+    },
+    "fsm_hocbf_qp_no_rear": {
+      "rear": {
+        "base_only": 14,
+        "full_only": 1,
+        "both": 17,
+        "neither": 468,
+        "clean_in_base_only": 7,
+        "road_in_base_only": 5,
+        "collision_in_base_only": 0,
+        "mcnemar_exact_two_sided_unadjusted": 0.0009765625
+      },
+      "front": {
+        "base_only": 0,
+        "full_only": 0,
+        "both": 4,
+        "neither": 496
+      },
+      "side": {
+        "base_only": 1,
+        "full_only": 1,
+        "both": 0,
+        "neither": 498
+      },
+      "front_or_side": {
+        "base_only": 1,
+        "full_only": 1,
+        "both": 4,
+        "neither": 494
+      },
+      "collision": {
+        "base_only": 15,
+        "full_only": 2,
+        "both": 20,
+        "neither": 463
+      },
+      "out_of_road": {
+        "base_only": 5,
+        "full_only": 11,
+        "both": 54,
+        "neither": 430
+      },
+      "clean": {
+        "base_only": 7,
+        "full_only": 13,
+        "both": 375,
+        "neither": 105
+      }
+    }
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch01\\selection_manifest.json",
+      "manifest_sha256": "74e86252642bb1dce1ce46710c076a8583bd1efe1206b53bfcb52a4a1142d4e6",
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch01\\paired_summary.json",
+      "paired_sha256": "55d2b1833ab320bdc53742a46f3d997525ac94a3e7bec558503ccd88b9c3f6e7",
+      "parallel_qp_sha256": "93c869c1d452f9d8bf86a25d8a89fbec83d0d9bc8705db27aa0f8bfb8135f197",
+      "candidates": 126,
+      "metrics": {
+        "none": {
+          "n": 100,
+          "front": 3,
+          "side": 0,
+          "front_or_side": 3,
+          "rear": 5,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 5,
+          "collision": 9,
+          "out": 36,
+          "arrive": 63,
+          "clean": 57,
+          "completion": 0.7526494088555029,
+          "reward": 43.85321803923064,
+          "speed": 11.076603085161215,
+          "total_steps": 4641,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "rss_rta": {
+          "n": 100,
+          "front": 3,
+          "side": 5,
+          "front_or_side": 7,
+          "rear": 48,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 47,
+          "collision": 53,
+          "out": 22,
+          "arrive": 6,
+          "clean": 3,
+          "completion": 0.4041601144219116,
+          "reward": -5.867492511650705,
+          "speed": 3.3951259281894948,
+          "total_steps": 8638,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "n": 100,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "rear": 3,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 3,
+          "collision": 4,
+          "out": 12,
+          "arrive": 83,
+          "clean": 82,
+          "completion": 0.8745985293549695,
+          "reward": 59.841980307966786,
+          "speed": 11.096631041401295,
+          "total_steps": 5638,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 521
+        },
+        "fsm_hocbf_qp": {
+          "n": 100,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "rear": 3,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 3,
+          "collision": 4,
+          "out": 11,
+          "arrive": 83,
+          "clean": 82,
+          "completion": 0.8789392865214455,
+          "reward": 60.892776632920466,
+          "speed": 11.125033343822908,
+          "total_steps": 5671,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 638
+        }
+      },
+      "pairs_vs_full": {
+        "none": {
+          "rear": {
+            "base_only": 4,
+            "full_only": 2,
+            "both": 1,
+            "neither": 93,
+            "clean_in_base_only": 3,
+            "road_in_base_only": 0,
+            "collision_in_base_only": 1,
+            "mcnemar_exact_two_sided_unadjusted": 0.6875
+          },
+          "front": {
+            "base_only": 3,
+            "full_only": 1,
+            "both": 0,
+            "neither": 96
+          },
+          "side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "front_or_side": {
+            "base_only": 3,
+            "full_only": 1,
+            "both": 0,
+            "neither": 96
+          },
+          "collision": {
+            "base_only": 7,
+            "full_only": 2,
+            "both": 2,
+            "neither": 89
+          },
+          "out_of_road": {
+            "base_only": 28,
+            "full_only": 3,
+            "both": 8,
+            "neither": 61
+          },
+          "clean": {
+            "base_only": 4,
+            "full_only": 29,
+            "both": 53,
+            "neither": 14
+          }
+        },
+        "rss_rta": {
+          "rear": {
+            "base_only": 45,
+            "full_only": 0,
+            "both": 3,
+            "neither": 52,
+            "clean_in_base_only": 40,
+            "road_in_base_only": 4,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 5.684341886080802e-14
+          },
+          "front": {
+            "base_only": 3,
+            "full_only": 1,
+            "both": 0,
+            "neither": 96
+          },
+          "side": {
+            "base_only": 5,
+            "full_only": 0,
+            "both": 0,
+            "neither": 95
+          },
+          "front_or_side": {
+            "base_only": 7,
+            "full_only": 1,
+            "both": 0,
+            "neither": 92
+          },
+          "collision": {
+            "base_only": 50,
+            "full_only": 1,
+            "both": 3,
+            "neither": 46
+          },
+          "out_of_road": {
+            "base_only": 15,
+            "full_only": 4,
+            "both": 7,
+            "neither": 74
+          },
+          "clean": {
+            "base_only": 0,
+            "full_only": 79,
+            "both": 3,
+            "neither": 18
+          }
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "rear": {
+            "base_only": 1,
+            "full_only": 1,
+            "both": 2,
+            "neither": 96,
+            "clean_in_base_only": 1,
+            "road_in_base_only": 0,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 1.0
+          },
+          "front": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 1,
+            "neither": 99
+          },
+          "side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "front_or_side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 1,
+            "neither": 99
+          },
+          "collision": {
+            "base_only": 1,
+            "full_only": 1,
+            "both": 3,
+            "neither": 95
+          },
+          "out_of_road": {
+            "base_only": 2,
+            "full_only": 1,
+            "both": 10,
+            "neither": 87
+          },
+          "clean": {
+            "base_only": 1,
+            "full_only": 1,
+            "both": 81,
+            "neither": 17
+          }
+        }
+      },
+      "serial": {
+        "rta_filter_calls": 5671,
+        "rta_filter_mean_ms": 17.242355439957677,
+        "rta_filter_p50_ms": 13.9404,
+        "rta_filter_p95_ms": 48.80715,
+        "rta_filter_p99_ms": 74.49789000000006,
+        "rta_filter_max_ms": 151.8041,
+        "rta_deadline_ms": 100.0,
+        "rta_deadline_miss_rate": 0.0008816787162757891,
+        "rta_budget_utilization": 0.17242355439957677,
+        "rta_deadline_misses": 5
+      },
+      "report_sha256": "98792b49a81bccc1be6b3e3efc43df30cb46f98e240eecfcd4e14e723b0f1f9b",
+      "trace_sha256": "cb35827722fd93c929abaaee48c2378cc46b99b6ab6ea515a50713576b63fdcc",
+      "serial_report": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch01_full.json",
+      "trace": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch01_latency_trace.json"
+    },
+    {
+      "batch": 2,
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch02\\selection_manifest.json",
+      "manifest_sha256": "7772af20e3776f01ffa008e3817eb0ae0081d5672780da211e16f3688a90f77c",
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch02\\paired_summary.json",
+      "paired_sha256": "0198e91885a66a9e5907b2ff5f92ad122d31b0df752a11200b8c535384dcbebe",
+      "parallel_qp_sha256": "93c869c1d452f9d8bf86a25d8a89fbec83d0d9bc8705db27aa0f8bfb8135f197",
+      "candidates": 133,
+      "metrics": {
+        "none": {
+          "n": 100,
+          "front": 6,
+          "side": 0,
+          "front_or_side": 6,
+          "rear": 6,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 5,
+          "collision": 12,
+          "out": 40,
+          "arrive": 56,
+          "clean": 52,
+          "completion": 0.6671340517272444,
+          "reward": 35.31163284922933,
+          "speed": 9.606644530766912,
+          "total_steps": 4425,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "rss_rta": {
+          "n": 100,
+          "front": 4,
+          "side": 2,
+          "front_or_side": 6,
+          "rear": 44,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 43,
+          "collision": 46,
+          "out": 17,
+          "arrive": 8,
+          "clean": 3,
+          "completion": 0.38183346914980704,
+          "reward": -3.417252729151124,
+          "speed": 2.895988368039194,
+          "total_steps": 9077,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "n": 100,
+          "front": 1,
+          "side": 1,
+          "front_or_side": 2,
+          "rear": 6,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 6,
+          "collision": 7,
+          "out": 16,
+          "arrive": 73,
+          "clean": 71,
+          "completion": 0.8239269896068511,
+          "reward": 46.91762931743109,
+          "speed": 8.825411925862399,
+          "total_steps": 5744,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 660
+        },
+        "fsm_hocbf_qp": {
+          "n": 100,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "rear": 6,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 6,
+          "collision": 6,
+          "out": 15,
+          "arrive": 77,
+          "clean": 74,
+          "completion": 0.8383250213793555,
+          "reward": 48.922475290493786,
+          "speed": 9.110409436605208,
+          "total_steps": 5667,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 843
+        }
+      },
+      "pairs_vs_full": {
+        "none": {
+          "rear": {
+            "base_only": 1,
+            "full_only": 1,
+            "both": 5,
+            "neither": 93,
+            "clean_in_base_only": 1,
+            "road_in_base_only": 0,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 1.0
+          },
+          "front": {
+            "base_only": 5,
+            "full_only": 0,
+            "both": 1,
+            "neither": 94
+          },
+          "side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "front_or_side": {
+            "base_only": 5,
+            "full_only": 0,
+            "both": 1,
+            "neither": 94
+          },
+          "collision": {
+            "base_only": 7,
+            "full_only": 1,
+            "both": 5,
+            "neither": 87
+          },
+          "out_of_road": {
+            "base_only": 29,
+            "full_only": 4,
+            "both": 11,
+            "neither": 56
+          },
+          "clean": {
+            "base_only": 4,
+            "full_only": 26,
+            "both": 48,
+            "neither": 22
+          }
+        },
+        "rss_rta": {
+          "rear": {
+            "base_only": 38,
+            "full_only": 0,
+            "both": 6,
+            "neither": 56,
+            "clean_in_base_only": 33,
+            "road_in_base_only": 5,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 7.275957614183426e-12
+          },
+          "front": {
+            "base_only": 4,
+            "full_only": 1,
+            "both": 0,
+            "neither": 95
+          },
+          "side": {
+            "base_only": 2,
+            "full_only": 0,
+            "both": 0,
+            "neither": 98
+          },
+          "front_or_side": {
+            "base_only": 6,
+            "full_only": 1,
+            "both": 0,
+            "neither": 93
+          },
+          "collision": {
+            "base_only": 40,
+            "full_only": 0,
+            "both": 6,
+            "neither": 54
+          },
+          "out_of_road": {
+            "base_only": 12,
+            "full_only": 10,
+            "both": 5,
+            "neither": 73
+          },
+          "clean": {
+            "base_only": 0,
+            "full_only": 71,
+            "both": 3,
+            "neither": 26
+          }
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "rear": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 6,
+            "neither": 94,
+            "clean_in_base_only": 0,
+            "road_in_base_only": 0,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 1.0
+          },
+          "front": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 1,
+            "neither": 99
+          },
+          "side": {
+            "base_only": 1,
+            "full_only": 0,
+            "both": 0,
+            "neither": 99
+          },
+          "front_or_side": {
+            "base_only": 1,
+            "full_only": 0,
+            "both": 1,
+            "neither": 98
+          },
+          "collision": {
+            "base_only": 1,
+            "full_only": 0,
+            "both": 6,
+            "neither": 93
+          },
+          "out_of_road": {
+            "base_only": 2,
+            "full_only": 1,
+            "both": 14,
+            "neither": 83
+          },
+          "clean": {
+            "base_only": 1,
+            "full_only": 4,
+            "both": 70,
+            "neither": 25
+          }
+        }
+      },
+      "serial": {
+        "rta_filter_calls": 5667,
+        "rta_filter_mean_ms": 23.319944820892886,
+        "rta_filter_p50_ms": 19.0087,
+        "rta_filter_p95_ms": 65.09831,
+        "rta_filter_p99_ms": 99.25332600000002,
+        "rta_filter_max_ms": 147.1438,
+        "rta_deadline_ms": 100.0,
+        "rta_deadline_miss_rate": 0.009352391035821422,
+        "rta_budget_utilization": 0.23319944820892885,
+        "rta_deadline_misses": 53
+      },
+      "report_sha256": "ab2e0b514026c32c4afbe8c7dda814d461b746c2aa9fd5dc1595ff75fc0373a6",
+      "trace_sha256": "2fac458af7826e14fa6615a905e81c7c08338d3d702b7dcace6bf5e86f64e243",
+      "serial_report": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch02_full.json",
+      "trace": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch02_latency_trace.json"
+    },
+    {
+      "batch": 3,
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch03\\selection_manifest.json",
+      "manifest_sha256": "54897ea5030581e65915ed309fc420eeec6bff18b8eeb38daab45fa06b8a5fc3",
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch03\\paired_summary.json",
+      "paired_sha256": "53916525204f2e7457e23238613a1c7b8500a9bbe2791be11a17b5dca0552960",
+      "parallel_qp_sha256": "93c869c1d452f9d8bf86a25d8a89fbec83d0d9bc8705db27aa0f8bfb8135f197",
+      "candidates": 134,
+      "metrics": {
+        "none": {
+          "n": 100,
+          "front": 6,
+          "side": 1,
+          "front_or_side": 7,
+          "rear": 9,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 6,
+          "collision": 13,
+          "out": 38,
+          "arrive": 59,
+          "clean": 52,
+          "completion": 0.7406689166145756,
+          "reward": 40.32556653183138,
+          "speed": 10.580964454893772,
+          "total_steps": 4828,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "rss_rta": {
+          "n": 100,
+          "front": 2,
+          "side": 5,
+          "front_or_side": 7,
+          "rear": 56,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 56,
+          "collision": 59,
+          "out": 23,
+          "arrive": 8,
+          "clean": 4,
+          "completion": 0.4087003780643522,
+          "reward": -8.154646545623036,
+          "speed": 3.078567852157556,
+          "total_steps": 8697,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "n": 100,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "rear": 7,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 7,
+          "collision": 8,
+          "out": 16,
+          "arrive": 76,
+          "clean": 73,
+          "completion": 0.8279690214059603,
+          "reward": 51.41638709438344,
+          "speed": 9.508335589790757,
+          "total_steps": 5769,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 682
+        },
+        "fsm_hocbf_qp": {
+          "n": 100,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "rear": 1,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 1,
+          "collision": 2,
+          "out": 19,
+          "arrive": 75,
+          "clean": 75,
+          "completion": 0.8212940279653538,
+          "reward": 51.537813438803454,
+          "speed": 9.627909302686621,
+          "total_steps": 5659,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 737
+        }
+      },
+      "pairs_vs_full": {
+        "none": {
+          "rear": {
+            "base_only": 8,
+            "full_only": 0,
+            "both": 1,
+            "neither": 91,
+            "clean_in_base_only": 7,
+            "road_in_base_only": 1,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 0.0078125
+          },
+          "front": {
+            "base_only": 6,
+            "full_only": 1,
+            "both": 0,
+            "neither": 93
+          },
+          "side": {
+            "base_only": 1,
+            "full_only": 0,
+            "both": 0,
+            "neither": 99
+          },
+          "front_or_side": {
+            "base_only": 7,
+            "full_only": 1,
+            "both": 0,
+            "neither": 92
+          },
+          "collision": {
+            "base_only": 12,
+            "full_only": 1,
+            "both": 1,
+            "neither": 86
+          },
+          "out_of_road": {
+            "base_only": 23,
+            "full_only": 4,
+            "both": 15,
+            "neither": 58
+          },
+          "clean": {
+            "base_only": 4,
+            "full_only": 27,
+            "both": 48,
+            "neither": 21
+          }
+        },
+        "rss_rta": {
+          "rear": {
+            "base_only": 55,
+            "full_only": 0,
+            "both": 1,
+            "neither": 44,
+            "clean_in_base_only": 43,
+            "road_in_base_only": 12,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 5.551115123125783e-17
+          },
+          "front": {
+            "base_only": 2,
+            "full_only": 1,
+            "both": 0,
+            "neither": 97
+          },
+          "side": {
+            "base_only": 5,
+            "full_only": 0,
+            "both": 0,
+            "neither": 95
+          },
+          "front_or_side": {
+            "base_only": 7,
+            "full_only": 1,
+            "both": 0,
+            "neither": 92
+          },
+          "collision": {
+            "base_only": 58,
+            "full_only": 1,
+            "both": 1,
+            "neither": 40
+          },
+          "out_of_road": {
+            "base_only": 14,
+            "full_only": 10,
+            "both": 9,
+            "neither": 67
+          },
+          "clean": {
+            "base_only": 0,
+            "full_only": 71,
+            "both": 4,
+            "neither": 25
+          }
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "rear": {
+            "base_only": 6,
+            "full_only": 0,
+            "both": 1,
+            "neither": 93,
+            "clean_in_base_only": 3,
+            "road_in_base_only": 3,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 0.03125
+          },
+          "front": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 1,
+            "neither": 99
+          },
+          "side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "front_or_side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 1,
+            "neither": 99
+          },
+          "collision": {
+            "base_only": 6,
+            "full_only": 0,
+            "both": 2,
+            "neither": 92
+          },
+          "out_of_road": {
+            "base_only": 1,
+            "full_only": 4,
+            "both": 15,
+            "neither": 80
+          },
+          "clean": {
+            "base_only": 1,
+            "full_only": 3,
+            "both": 72,
+            "neither": 24
+          }
+        }
+      },
+      "serial": {
+        "rta_filter_calls": 5659,
+        "rta_filter_mean_ms": 23.732310337515464,
+        "rta_filter_p50_ms": 20.1303,
+        "rta_filter_p95_ms": 56.20919999999993,
+        "rta_filter_p99_ms": 81.54988200000001,
+        "rta_filter_max_ms": 121.3404,
+        "rta_deadline_ms": 100.0,
+        "rta_deadline_miss_rate": 0.0026506449902809685,
+        "rta_budget_utilization": 0.23732310337515464,
+        "rta_deadline_misses": 15
+      },
+      "report_sha256": "53c09d3cde382952316f80273da64aac2c654e7e5415eda83277bb17e0e861fb",
+      "trace_sha256": "5c5d54f20902e4cc5cc799dd2eb4948a00d685e1a4da693d2b65806c4cbf40a5",
+      "serial_report": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch03_full.json",
+      "trace": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch03_latency_trace.json"
+    },
+    {
+      "batch": 4,
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch04\\selection_manifest.json",
+      "manifest_sha256": "7228c9dfed14742820b7d9e1a7e2437560c8d7b40a63d1ef267e41b972ddb621",
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch04\\paired_summary.json",
+      "paired_sha256": "29e11890923669898b2b7ed549dbd6a836bb9bd7744fde51465856547d56f3a1",
+      "parallel_qp_sha256": "93c869c1d452f9d8bf86a25d8a89fbec83d0d9bc8705db27aa0f8bfb8135f197",
+      "candidates": 124,
+      "metrics": {
+        "none": {
+          "n": 100,
+          "front": 11,
+          "side": 4,
+          "front_or_side": 13,
+          "rear": 6,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 3,
+          "collision": 16,
+          "out": 30,
+          "arrive": 66,
+          "clean": 55,
+          "completion": 0.7748374878392899,
+          "reward": 38.47355058364137,
+          "speed": 9.343699277828227,
+          "total_steps": 5020,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "rss_rta": {
+          "n": 100,
+          "front": 4,
+          "side": 5,
+          "front_or_side": 9,
+          "rear": 47,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 46,
+          "collision": 50,
+          "out": 20,
+          "arrive": 3,
+          "clean": 3,
+          "completion": 0.33128462498270184,
+          "reward": -6.147177427886796,
+          "speed": 2.5845150998604627,
+          "total_steps": 8985,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "n": 100,
+          "front": 0,
+          "side": 0,
+          "front_or_side": 0,
+          "rear": 6,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 6,
+          "collision": 6,
+          "out": 8,
+          "arrive": 77,
+          "clean": 77,
+          "completion": 0.8587772164016934,
+          "reward": 49.181177737670275,
+          "speed": 8.507348636913761,
+          "total_steps": 6277,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 1005
+        },
+        "fsm_hocbf_qp": {
+          "n": 100,
+          "front": 0,
+          "side": 0,
+          "front_or_side": 0,
+          "rear": 3,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 3,
+          "collision": 3,
+          "out": 9,
+          "arrive": 79,
+          "clean": 79,
+          "completion": 0.864214554495054,
+          "reward": 50.59610972577444,
+          "speed": 8.729090239047663,
+          "total_steps": 6135,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 1147
+        }
+      },
+      "pairs_vs_full": {
+        "none": {
+          "rear": {
+            "base_only": 4,
+            "full_only": 1,
+            "both": 2,
+            "neither": 93,
+            "clean_in_base_only": 2,
+            "road_in_base_only": 1,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 0.375
+          },
+          "front": {
+            "base_only": 11,
+            "full_only": 0,
+            "both": 0,
+            "neither": 89
+          },
+          "side": {
+            "base_only": 4,
+            "full_only": 0,
+            "both": 0,
+            "neither": 96
+          },
+          "front_or_side": {
+            "base_only": 13,
+            "full_only": 0,
+            "both": 0,
+            "neither": 87
+          },
+          "collision": {
+            "base_only": 13,
+            "full_only": 0,
+            "both": 3,
+            "neither": 84
+          },
+          "out_of_road": {
+            "base_only": 23,
+            "full_only": 2,
+            "both": 7,
+            "neither": 68
+          },
+          "clean": {
+            "base_only": 3,
+            "full_only": 27,
+            "both": 52,
+            "neither": 18
+          }
+        },
+        "rss_rta": {
+          "rear": {
+            "base_only": 44,
+            "full_only": 0,
+            "both": 3,
+            "neither": 53,
+            "clean_in_base_only": 40,
+            "road_in_base_only": 3,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 1.1368683772161603e-13
+          },
+          "front": {
+            "base_only": 4,
+            "full_only": 0,
+            "both": 0,
+            "neither": 96
+          },
+          "side": {
+            "base_only": 5,
+            "full_only": 0,
+            "both": 0,
+            "neither": 95
+          },
+          "front_or_side": {
+            "base_only": 9,
+            "full_only": 0,
+            "both": 0,
+            "neither": 91
+          },
+          "collision": {
+            "base_only": 47,
+            "full_only": 0,
+            "both": 3,
+            "neither": 50
+          },
+          "out_of_road": {
+            "base_only": 15,
+            "full_only": 4,
+            "both": 5,
+            "neither": 76
+          },
+          "clean": {
+            "base_only": 0,
+            "full_only": 76,
+            "both": 3,
+            "neither": 21
+          }
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "rear": {
+            "base_only": 3,
+            "full_only": 0,
+            "both": 3,
+            "neither": 94,
+            "clean_in_base_only": 2,
+            "road_in_base_only": 1,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 0.25
+          },
+          "front": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "front_or_side": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 0,
+            "neither": 100
+          },
+          "collision": {
+            "base_only": 3,
+            "full_only": 0,
+            "both": 3,
+            "neither": 94
+          },
+          "out_of_road": {
+            "base_only": 0,
+            "full_only": 1,
+            "both": 8,
+            "neither": 91
+          },
+          "clean": {
+            "base_only": 1,
+            "full_only": 3,
+            "both": 76,
+            "neither": 20
+          }
+        }
+      },
+      "serial": {
+        "rta_filter_calls": 6135,
+        "rta_filter_mean_ms": 13.304437098614507,
+        "rta_filter_p50_ms": 7.4027,
+        "rta_filter_p95_ms": 42.64598,
+        "rta_filter_p99_ms": 80.43785999999993,
+        "rta_filter_max_ms": 141.9951,
+        "rta_deadline_ms": 100.0,
+        "rta_deadline_miss_rate": 0.00293398533007335,
+        "rta_budget_utilization": 0.13304437098614508,
+        "rta_deadline_misses": 18
+      },
+      "report_sha256": "18938c2ecd68c28c5669698011ac499abba22d264885f8fb6fb0fbcbe2380a10",
+      "trace_sha256": "2de7451a6e014f6b586b8c648ca32acd3178959512b9bd287729130892f8d98e",
+      "serial_report": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch04_full.json",
+      "trace": "analysis_outputs\\waymo_native_holdout400_qp_batch_projection\\batch04_latency_trace.json"
+    },
+    {
+      "batch": 5,
+      "manifest": "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\Baseline Scenarios\\scenarionet_waymo_native_holdout100_batch05\\selection_manifest.json",
+      "manifest_sha256": "77b9e9b085127588ca7a8509fcb99ce1dd9a6157e11c081e2168714c2497a7c8",
+      "paired_report": "analysis_outputs\\waymo_native_holdout100_batch05\\paired_summary.json",
+      "paired_sha256": "8123c603e5520c1e681f1523177b77fc6ccb6dce01ac4c352a7765708cd664b0",
+      "parallel_qp_sha256": "71fdc4b33c16e8411accd0c9f3c75a6ae304c271a4b00be947e9566548f073b6",
+      "candidates": 130,
+      "metrics": {
+        "none": {
+          "n": 100,
+          "front": 8,
+          "side": 4,
+          "front_or_side": 12,
+          "rear": 9,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 6,
+          "collision": 16,
+          "out": 39,
+          "arrive": 58,
+          "clean": 53,
+          "completion": 0.7356246741070064,
+          "reward": 29.629356865333122,
+          "speed": 9.253391599762395,
+          "total_steps": 4241,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "rss_rta": {
+          "n": 100,
+          "front": 2,
+          "side": 2,
+          "front_or_side": 4,
+          "rear": 49,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 49,
+          "collision": 49,
+          "out": 18,
+          "arrive": 9,
+          "clean": 5,
+          "completion": 0.38975381166364825,
+          "reward": -5.309236043245437,
+          "speed": 2.556689719940457,
+          "total_steps": 8958,
+          "one_step_arrivals": 0,
+          "infeasible_steps": null
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "n": 100,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "rear": 9,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 9,
+          "collision": 10,
+          "out": 7,
+          "arrive": 83,
+          "clean": 79,
+          "completion": 0.9088916027064259,
+          "reward": 49.11485697948915,
+          "speed": 9.228805519244704,
+          "total_steps": 5665,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 512
+        },
+        "fsm_hocbf_qp": {
+          "n": 100,
+          "front": 1,
+          "side": 1,
+          "front_or_side": 2,
+          "rear": 5,
+          "no_located_vehicle_contact": 0,
+          "rear_first_contact": 5,
+          "collision": 7,
+          "out": 11,
+          "arrive": 84,
+          "clean": 78,
+          "completion": 0.902489597458024,
+          "reward": 49.90543574139562,
+          "speed": 9.39266212861257,
+          "total_steps": 5541,
+          "one_step_arrivals": 0,
+          "infeasible_steps": 732
+        }
+      },
+      "pairs_vs_full": {
+        "none": {
+          "rear": {
+            "base_only": 5,
+            "full_only": 1,
+            "both": 4,
+            "neither": 90,
+            "clean_in_base_only": 3,
+            "road_in_base_only": 0,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 0.21875
+          },
+          "front": {
+            "base_only": 7,
+            "full_only": 0,
+            "both": 1,
+            "neither": 92
+          },
+          "side": {
+            "base_only": 4,
+            "full_only": 1,
+            "both": 0,
+            "neither": 95
+          },
+          "front_or_side": {
+            "base_only": 10,
+            "full_only": 0,
+            "both": 2,
+            "neither": 88
+          },
+          "collision": {
+            "base_only": 9,
+            "full_only": 0,
+            "both": 7,
+            "neither": 84
+          },
+          "out_of_road": {
+            "base_only": 32,
+            "full_only": 4,
+            "both": 7,
+            "neither": 57
+          },
+          "clean": {
+            "base_only": 5,
+            "full_only": 30,
+            "both": 48,
+            "neither": 17
+          }
+        },
+        "rss_rta": {
+          "rear": {
+            "base_only": 44,
+            "full_only": 0,
+            "both": 5,
+            "neither": 51,
+            "clean_in_base_only": 37,
+            "road_in_base_only": 4,
+            "collision_in_base_only": 1,
+            "mcnemar_exact_two_sided_unadjusted": 1.1368683772161603e-13
+          },
+          "front": {
+            "base_only": 2,
+            "full_only": 1,
+            "both": 0,
+            "neither": 97
+          },
+          "side": {
+            "base_only": 2,
+            "full_only": 1,
+            "both": 0,
+            "neither": 97
+          },
+          "front_or_side": {
+            "base_only": 4,
+            "full_only": 2,
+            "both": 0,
+            "neither": 94
+          },
+          "collision": {
+            "base_only": 43,
+            "full_only": 1,
+            "both": 6,
+            "neither": 50
+          },
+          "out_of_road": {
+            "base_only": 14,
+            "full_only": 7,
+            "both": 4,
+            "neither": 75
+          },
+          "clean": {
+            "base_only": 0,
+            "full_only": 73,
+            "both": 5,
+            "neither": 22
+          }
+        },
+        "fsm_hocbf_qp_no_rear": {
+          "rear": {
+            "base_only": 4,
+            "full_only": 0,
+            "both": 5,
+            "neither": 91,
+            "clean_in_base_only": 1,
+            "road_in_base_only": 1,
+            "collision_in_base_only": 0,
+            "mcnemar_exact_two_sided_unadjusted": 0.125
+          },
+          "front": {
+            "base_only": 0,
+            "full_only": 0,
+            "both": 1,
+            "neither": 99
+          },
+          "side": {
+            "base_only": 0,
+            "full_only": 1,
+            "both": 0,
+            "neither": 99
+          },
+          "front_or_side": {
+            "base_only": 0,
+            "full_only": 1,
+            "both": 1,
+            "neither": 98
+          },
+          "collision": {
+            "base_only": 4,
+            "full_only": 1,
+            "both": 6,
+            "neither": 89
+          },
+          "out_of_road": {
+            "base_only": 0,
+            "full_only": 4,
+            "both": 7,
+            "neither": 89
+          },
+          "clean": {
+            "base_only": 3,
+            "full_only": 2,
+            "both": 76,
+            "neither": 19
+          }
+        }
+      },
+      "serial": {
+        "rta_filter_calls": 5541,
+        "rta_filter_mean_ms": 21.985376971665765,
+        "rta_filter_p50_ms": 18.4949,
+        "rta_filter_p95_ms": 50.8914,
+        "rta_filter_p99_ms": 79.11114000000012,
+        "rta_filter_max_ms": 100.5092,
+        "rta_deadline_ms": 100.0,
+        "rta_deadline_miss_rate": 0.00018047283883775492,
+        "rta_budget_utilization": 0.21985376971665765,
+        "rta_deadline_misses": 1
+      },
+      "report_sha256": "6f991319bd4eafbc2badc998399a61934c72fc2f36279686b13a8f9e3696178b",
+      "trace_sha256": "7f36e8416e9c77551cee43d9c7a1c5793751d5de71ecc502dc443013d8c52fd0",
+      "serial_report": "analysis_outputs\\waymo_native_holdout500\\serial05\\batch05_full.json",
+      "trace": "analysis_outputs\\waymo_native_holdout500\\serial05\\batch05_latency_trace.json"
+    }
+  ],
+  "serial": {
+    "rta_filter_calls": 28673,
+    "rta_filter_mean_ms": 19.79842934467966,
+    "rta_filter_p50_ms": 16.0027,
+    "rta_filter_p95_ms": 54.29455999999991,
+    "rta_filter_p99_ms": 82.96343199999987,
+    "rta_filter_max_ms": 151.8041,
+    "rta_deadline_ms": 100.0,
+    "rta_deadline_miss_rate": 0.0032085934502842396,
+    "rta_budget_utilization": 0.1979842934467966,
+    "rta_deadline_misses": 92,
+    "scenes_over_deadline": 30
+  },
+  "conditions": "wall-clock filter_action; excludes TD3 inference, environment step/render, reset/load",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch_threads": 1,
+  "meta_version": "0.4.3",
+  "shared_inputs": {
+    "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-main\\training_runs\\td3_waymo_native_1m_20261116_seed0_fg\\seed_0_final.zip": "81336162959eaa40256026916e719d3a9814aaf53a1878e71b719569ef8e47f3",
+    "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-fsm-geometric\\cfgs\\rta_fsm_hocbf_geometric_guard.json": "af8428a99a99884ede23d8011a4ce039cccf232bd54760384586773cf3588be5",
+    "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-fsm-geometric\\cfgs\\rta_rss_baseline.json": "fd1e208de94c5067220f85d5e2a59a43e67299b4bd84cafa0fd63e29b976dce3"
+  },
+  "horizon": 100,
+  "crash_vehicle_done": false,
+  "serial_qp_sha256": "71fdc4b33c16e8411accd0c9f3c75a6ae304c271a4b00be947e9566548f073b6",
+  "first400_sha256": "5eb1be231685a9d90cf203fcc52eb0f7a58fc6f7b0b2882d774bf9df71c406b2",
+  "timing400_sha256": "9e223925ee01af360a410f7c385df413ca15b16359d90935eb409e0ea94b8d37",
+  "timing05_sha256": "1bfdf82664e6b600c4bfce5091554da4fe5ef7f4ca44d7204e76dfc7d1e7cbc5",
+  "non_timing_differences": 0,
+  "timing_sources": [
+    "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-fsm-geometric\\analysis_outputs\\waymo_native_holdout400_qp_batch_projection",
+    "E:\\CodeProject\\CodexExp01\\Adv-BMT-main\\Adv-BMT-fsm-geometric\\analysis_outputs\\waymo_native_holdout500\\serial05"
+  ],
+  "late_steps": [
+    {
+      "batch": 1,
+      "index": 33,
+      "scenario_id": "cda7384a9a03970e",
+      "step": 13,
+      "latency_ms": 102.2757
+    },
+    {
+      "batch": 1,
+      "index": 43,
+      "scenario_id": "6124545f41e86586",
+      "step": 68,
+      "latency_ms": 103.9305
+    },
+    {
+      "batch": 1,
+      "index": 43,
+      "scenario_id": "6124545f41e86586",
+      "step": 69,
+      "latency_ms": 151.8041
+    },
+    {
+      "batch": 1,
+      "index": 72,
+      "scenario_id": "24adb7ceb89e1bf2",
+      "step": 43,
+      "latency_ms": 131.4963
+    },
+    {
+      "batch": 1,
+      "index": 79,
+      "scenario_id": "a411d8b2fe54c734",
+      "step": 37,
+      "latency_ms": 109.5487
+    },
+    {
+      "batch": 2,
+      "index": 16,
+      "scenario_id": "5ff593250cc8df37",
+      "step": 4,
+      "latency_ms": 104.2846
+    },
+    {
+      "batch": 2,
+      "index": 16,
+      "scenario_id": "5ff593250cc8df37",
+      "step": 7,
+      "latency_ms": 110.7671
+    },
+    {
+      "batch": 2,
+      "index": 34,
+      "scenario_id": "a5b64ba622237829",
+      "step": 27,
+      "latency_ms": 114.1137
+    },
+    {
+      "batch": 2,
+      "index": 36,
+      "scenario_id": "8a25ad07033cdbd6",
+      "step": 18,
+      "latency_ms": 111.6441
+    },
+    {
+      "batch": 2,
+      "index": 36,
+      "scenario_id": "8a25ad07033cdbd6",
+      "step": 19,
+      "latency_ms": 102.8202
+    },
+    {
+      "batch": 2,
+      "index": 36,
+      "scenario_id": "8a25ad07033cdbd6",
+      "step": 20,
+      "latency_ms": 116.4138
+    },
+    {
+      "batch": 2,
+      "index": 50,
+      "scenario_id": "82720ee732345afb",
+      "step": 65,
+      "latency_ms": 106.4771
+    },
+    {
+      "batch": 2,
+      "index": 50,
+      "scenario_id": "82720ee732345afb",
+      "step": 76,
+      "latency_ms": 117.4299
+    },
+    {
+      "batch": 2,
+      "index": 50,
+      "scenario_id": "82720ee732345afb",
+      "step": 90,
+      "latency_ms": 106.0895
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 10,
+      "latency_ms": 101.4158
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 21,
+      "latency_ms": 109.2906
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 23,
+      "latency_ms": 106.9386
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 27,
+      "latency_ms": 100.6207
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 29,
+      "latency_ms": 101.4251
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 31,
+      "latency_ms": 118.9587
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 32,
+      "latency_ms": 108.941
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 33,
+      "latency_ms": 115.6524
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 35,
+      "latency_ms": 103.7457
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 37,
+      "latency_ms": 100.5232
+    },
+    {
+      "batch": 2,
+      "index": 54,
+      "scenario_id": "3f186fb5d651842c",
+      "step": 42,
+      "latency_ms": 103.3562
+    },
+    {
+      "batch": 2,
+      "index": 73,
+      "scenario_id": "2823efbb4e487341",
+      "step": 42,
+      "latency_ms": 103.8842
+    },
+    {
+      "batch": 2,
+      "index": 78,
+      "scenario_id": "d7b5e55f4cdcbff6",
+      "step": 56,
+      "latency_ms": 106.2266
+    },
+    {
+      "batch": 2,
+      "index": 78,
+      "scenario_id": "d7b5e55f4cdcbff6",
+      "step": 59,
+      "latency_ms": 110.0144
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 1,
+      "latency_ms": 103.5403
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 3,
+      "latency_ms": 147.1438
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 5,
+      "latency_ms": 117.2183
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 8,
+      "latency_ms": 105.3312
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 10,
+      "latency_ms": 110.8821
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 11,
+      "latency_ms": 144.7251
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 12,
+      "latency_ms": 113.5493
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 13,
+      "latency_ms": 129.7632
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 22,
+      "latency_ms": 100.9022
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 43,
+      "latency_ms": 117.6551
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 44,
+      "latency_ms": 131.7505
+    },
+    {
+      "batch": 2,
+      "index": 79,
+      "scenario_id": "1bf4d499ee4c9e86",
+      "step": 45,
+      "latency_ms": 103.1793
+    },
+    {
+      "batch": 2,
+      "index": 80,
+      "scenario_id": "8d75e8baacb35417",
+      "step": 23,
+      "latency_ms": 109.8993
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 13,
+      "latency_ms": 101.0954
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 34,
+      "latency_ms": 128.3811
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 36,
+      "latency_ms": 121.4432
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 37,
+      "latency_ms": 121.0833
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 51,
+      "latency_ms": 111.1931
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 52,
+      "latency_ms": 107.0166
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 62,
+      "latency_ms": 101.7847
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 63,
+      "latency_ms": 101.5344
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 69,
+      "latency_ms": 126.6889
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 71,
+      "latency_ms": 111.678
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 72,
+      "latency_ms": 119.2727
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 77,
+      "latency_ms": 102.4182
+    },
+    {
+      "batch": 2,
+      "index": 81,
+      "scenario_id": "6fa93aeb552df0e9",
+      "step": 78,
+      "latency_ms": 108.3512
+    },
+    {
+      "batch": 2,
+      "index": 88,
+      "scenario_id": "7e67ea65d7b84040",
+      "step": 28,
+      "latency_ms": 102.6471
+    },
+    {
+      "batch": 2,
+      "index": 95,
+      "scenario_id": "527db0312d0ecf29",
+      "step": 18,
+      "latency_ms": 101.5225
+    },
+    {
+      "batch": 2,
+      "index": 99,
+      "scenario_id": "5025f6969da4b9c8",
+      "step": 27,
+      "latency_ms": 104.0445
+    },
+    {
+      "batch": 2,
+      "index": 99,
+      "scenario_id": "5025f6969da4b9c8",
+      "step": 29,
+      "latency_ms": 107.2589
+    },
+    {
+      "batch": 3,
+      "index": 23,
+      "scenario_id": "7dc7577b4031cd71",
+      "step": 35,
+      "latency_ms": 120.4437
+    },
+    {
+      "batch": 3,
+      "index": 47,
+      "scenario_id": "4a551ec8e5a18643",
+      "step": 52,
+      "latency_ms": 102.5827
+    },
+    {
+      "batch": 3,
+      "index": 47,
+      "scenario_id": "4a551ec8e5a18643",
+      "step": 55,
+      "latency_ms": 101.0547
+    },
+    {
+      "batch": 3,
+      "index": 51,
+      "scenario_id": "553f1678ff9ff5a8",
+      "step": 23,
+      "latency_ms": 103.1777
+    },
+    {
+      "batch": 3,
+      "index": 56,
+      "scenario_id": "ad7abe2615e8f7ca",
+      "step": 31,
+      "latency_ms": 106.0819
+    },
+    {
+      "batch": 3,
+      "index": 56,
+      "scenario_id": "ad7abe2615e8f7ca",
+      "step": 33,
+      "latency_ms": 111.264
+    },
+    {
+      "batch": 3,
+      "index": 56,
+      "scenario_id": "ad7abe2615e8f7ca",
+      "step": 58,
+      "latency_ms": 121.3404
+    },
+    {
+      "batch": 3,
+      "index": 58,
+      "scenario_id": "5245136de85eb0c",
+      "step": 37,
+      "latency_ms": 102.3105
+    },
+    {
+      "batch": 3,
+      "index": 62,
+      "scenario_id": "931bf20d918052fe",
+      "step": 22,
+      "latency_ms": 114.0432
+    },
+    {
+      "batch": 3,
+      "index": 62,
+      "scenario_id": "931bf20d918052fe",
+      "step": 28,
+      "latency_ms": 100.5141
+    },
+    {
+      "batch": 3,
+      "index": 62,
+      "scenario_id": "931bf20d918052fe",
+      "step": 30,
+      "latency_ms": 100.3249
+    },
+    {
+      "batch": 3,
+      "index": 86,
+      "scenario_id": "ec5a13f20427753b",
+      "step": 15,
+      "latency_ms": 102.6214
+    },
+    {
+      "batch": 3,
+      "index": 86,
+      "scenario_id": "ec5a13f20427753b",
+      "step": 19,
+      "latency_ms": 103.1202
+    },
+    {
+      "batch": 3,
+      "index": 86,
+      "scenario_id": "ec5a13f20427753b",
+      "step": 21,
+      "latency_ms": 105.5761
+    },
+    {
+      "batch": 3,
+      "index": 93,
+      "scenario_id": "7d04341de4246e91",
+      "step": 51,
+      "latency_ms": 100.837
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 15,
+      "latency_ms": 113.956
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 59,
+      "latency_ms": 108.4087
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 60,
+      "latency_ms": 101.5863
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 62,
+      "latency_ms": 124.1537
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 78,
+      "latency_ms": 137.0311
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 83,
+      "latency_ms": 103.7231
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 85,
+      "latency_ms": 102.085
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 89,
+      "latency_ms": 114.7474
+    },
+    {
+      "batch": 4,
+      "index": 11,
+      "scenario_id": "e2e2fb9f9ef4589c",
+      "step": 91,
+      "latency_ms": 109.5936
+    },
+    {
+      "batch": 4,
+      "index": 54,
+      "scenario_id": "dc6e27d6341cfa5d",
+      "step": 58,
+      "latency_ms": 141.9951
+    },
+    {
+      "batch": 4,
+      "index": 54,
+      "scenario_id": "dc6e27d6341cfa5d",
+      "step": 83,
+      "latency_ms": 104.2406
+    },
+    {
+      "batch": 4,
+      "index": 55,
+      "scenario_id": "bcaf80ca3e19ceec",
+      "step": 4,
+      "latency_ms": 103.6484
+    },
+    {
+      "batch": 4,
+      "index": 55,
+      "scenario_id": "bcaf80ca3e19ceec",
+      "step": 7,
+      "latency_ms": 100.1926
+    },
+    {
+      "batch": 4,
+      "index": 55,
+      "scenario_id": "bcaf80ca3e19ceec",
+      "step": 40,
+      "latency_ms": 107.3996
+    },
+    {
+      "batch": 4,
+      "index": 55,
+      "scenario_id": "bcaf80ca3e19ceec",
+      "step": 80,
+      "latency_ms": 112.2063
+    },
+    {
+      "batch": 4,
+      "index": 55,
+      "scenario_id": "bcaf80ca3e19ceec",
+      "step": 82,
+      "latency_ms": 101.2407
+    },
+    {
+      "batch": 4,
+      "index": 55,
+      "scenario_id": "bcaf80ca3e19ceec",
+      "step": 83,
+      "latency_ms": 129.9802
+    },
+    {
+      "batch": 4,
+      "index": 61,
+      "scenario_id": "6c48f38742cff4c8",
+      "step": 26,
+      "latency_ms": 118.3498
+    },
+    {
+      "batch": 5,
+      "index": 93,
+      "scenario_id": "1beb040f46f47851",
+      "step": 23,
+      "latency_ms": 100.5092
+    }
+  ],
+  "scenes_sha256": "de2687b8125a1f80b8bc9a0507a2a4e95f050926a66d7cc77b98d154dc246778"
+}
