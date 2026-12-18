@@ -1,0 +1,130 @@
+{
+  "batch": 2,
+  "stage": "replay",
+  "manifest_sha256": "7772af20e3776f01ffa008e3817eb0ae0081d5672780da211e16f3688a90f77c",
+  "calibration_sha256": "f8dd8a8bf1f46540039741ae7d15526ae3ca5617bac8cb3ba4fc919c13df83de",
+  "script_sha256": "3cb86162dca241de8dc22f0b300f4d30fdce5c33f7ef5d509feea800910a7803",
+  "validation_role": "exact replay",
+  "rows": [
+    {
+      "condition": "coast",
+      "scene_index": 29,
+      "id": "ad15753f36908882",
+      "source_step": 1,
+      "source_arm": "calibrated_td3",
+      "source_sha256": "a7bee360771d6d937fd4c136e8e84e2fb63a6b1640e8ffeaece96e62b6a03d8f",
+      "steering": 0.0,
+      "pedal": 0.0,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -1.5849609375,
+        1.0358747243881226
+      ],
+      "heading_before": 2.565386526187369,
+      "speed_before": 1.8934459638518992,
+      "speed_after": 1.8047419151943027,
+      "speed_accel": -0.8870404865759651,
+      "projected_long_accel": -0.8869733513906821,
+      "projected_lateral_accel": 0.05441448158715401,
+      "yaw_rate": -0.002749713825509481,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "condition": "brake_only",
+      "scene_index": 29,
+      "id": "ad15753f36908882",
+      "source_step": 1,
+      "source_arm": "calibrated_td3",
+      "source_sha256": "a7bee360771d6d937fd4c136e8e84e2fb63a6b1640e8ffeaece96e62b6a03d8f",
+      "steering": 0.0,
+      "pedal": -0.3057134449481964,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -1.5849609375,
+        1.0358747243881226
+      ],
+      "heading_before": 2.565386526187369,
+      "speed_before": 1.8934459638518992,
+      "speed_after": 1.2375603511818987,
+      "speed_accel": -6.558856126700006,
+      "projected_long_accel": -6.558792227985294,
+      "projected_lateral_accel": 0.06007295932097145,
+      "yaw_rate": -0.0027483822449658746,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "condition": "steer_only",
+      "scene_index": 29,
+      "id": "ad15753f36908882",
+      "source_step": 1,
+      "source_arm": "calibrated_td3",
+      "source_sha256": "a7bee360771d6d937fd4c136e8e84e2fb63a6b1640e8ffeaece96e62b6a03d8f",
+      "steering": -0.9936967492103577,
+      "pedal": 0.0,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -1.5849609375,
+        1.0358747243881226
+      ],
+      "heading_before": 2.565386526187369,
+      "speed_before": 1.8934459638518992,
+      "speed_after": 1.4251861444757812,
+      "speed_accel": -4.68259819376118,
+      "projected_long_accel": -5.676167547519964,
+      "projected_lateral_accel": -5.177717222732738,
+      "yaw_rate": -0.10027400715393764,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "condition": "combined",
+      "scene_index": 29,
+      "id": "ad15753f36908882",
+      "source_step": 1,
+      "source_arm": "calibrated_td3",
+      "source_sha256": "a7bee360771d6d937fd4c136e8e84e2fb63a6b1640e8ffeaece96e62b6a03d8f",
+      "steering": -0.9936967492103577,
+      "pedal": -0.3057134449481964,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -1.5849609375,
+        1.0358747243881226
+      ],
+      "heading_before": 2.565386526187369,
+      "speed_before": 1.8934459638518992,
+      "speed_after": 0.944867238041033,
+      "speed_accel": -9.485787258108662,
+      "projected_long_accel": -10.209575822636106,
+      "projected_lateral_accel": -3.576406237937602,
+      "yaw_rate": -0.08449011716331167,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    }
+  ]
+}

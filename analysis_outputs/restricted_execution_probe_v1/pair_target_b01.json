@@ -1,0 +1,3776 @@
+{
+  "batch": 1,
+  "scenario_indices": [
+    24
+  ],
+  "subset": "diagnostic, selected by prior FSM ablation outcomes",
+  "not_population_estimate": true,
+  "same_checkpoint_sha256": "81336162959eaa40256026916e719d3a9814aaf53a1878e71b719569ef8e47f3",
+  "calibration_sha256": "f8dd8a8bf1f46540039741ae7d15526ae3ca5617bac8cb3ba4fc919c13df83de",
+  "config_sha256": "af8428a99a99884ede23d8011a4ce039cccf232bd54760384586773cf3588be5",
+  "evaluator_sha256": "658fcd36efee319bc6ded72d27b996d3501879a579295cccfe96e87327ab192f",
+  "manifest_sha256": "74e86252642bb1dce1ce46710c076a8583bd1efe1206b53bfcb52a4a1142d4e6",
+  "runtime_model_sha256": {
+    "bmt\\runtime_assurance\\fsm.py": "8e8ca61d480dcf029da653c97158f6acf319f8b695fd680c1aad8fe1a5eceb62",
+    "bmt\\runtime_assurance\\qp.py": "71fdc4b33c16e8411accd0c9f3c75a6ae304c271a4b00be947e9566548f073b6"
+  },
+  "actuator_limits": [
+    -6.0,
+    3.0
+  ],
+  "arms": [
+    "calibrated_td3",
+    "calibrated_rta"
+  ],
+  "rows": [
+    {
+      "batch": 1,
+      "index": 24,
+      "id": "5bc7f7be79b54770",
+      "arm": "calibrated_td3",
+      "outcome": {
+        "events": {
+          "front": false,
+          "side": false,
+          "front_or_side": false,
+          "rear": false,
+          "first_contact_rear": false,
+          "no_located_vehicle_contact": false
+        },
+        "collision": false,
+        "out_of_road": true,
+        "steps": 46,
+        "arrived": false,
+        "safe_arrived": false,
+        "first_rear_step": null,
+        "first_contact": null,
+        "mean_speed": 3.3813788423955535,
+        "completion": 0.22549228519353307,
+        "rta_infeasible_steps": null,
+        "tracking_scored": 46,
+        "tracking_mae": 0.7499707881583398,
+        "tracking_p95": 3.6068432125163663,
+        "strongest_brake_before_contact": -6.273732250870934
+      },
+      "episode": {
+        "episode": 0,
+        "scenario_index": 24,
+        "reward": -1.262075105967063,
+        "reward_sum": -1.262075105967063,
+        "episode_length": 46,
+        "route_completion": 0.22549228519353307,
+        "cost": 1.0,
+        "cost_sum": 1.0,
+        "collision": false,
+        "collision_source": null,
+        "crash": false,
+        "out_of_road": true,
+        "arrive_dest": false,
+        "termination_reason": "road_violation",
+        "reference_route_length": 56.525467757571,
+        "degenerate_scenario": false,
+        "control_step_seconds": 0.1,
+        "episode_duration_seconds": 4.6000000000000005,
+        "arrival_time_seconds": null,
+        "distance_m": 15.00884727056788,
+        "avg_speed_mps": 3.3813788423955535,
+        "avg_speed_kmh": 12.172963832623992,
+        "speed_p50_mps": 4.011340988488989,
+        "speed_p95_mps": 6.386392292370042,
+        "max_speed_mps": 6.740884592596158,
+        "low_speed_rate": 0.1956521739130435,
+        "stopped_rate": 0.021739130434782608
+      },
+      "contact": {
+        "scenario_index": 24,
+        "scenario_id": "5bc7f7be79b54770",
+        "physical_contacts": [],
+        "native_vehicle_collision_steps": [],
+        "native_vehicle_steps_without_contact": []
+      },
+      "trace": [
+        {
+          "step": 1,
+          "pedal_td3": 0.13712823390960693,
+          "pedal_sent": 0.13712823390960693,
+          "steering_sent": -0.08766722679138184,
+          "nominal_accel": 0.41138642927849134,
+          "requested_accel": 0.41138642927849134,
+          "achieved_accel": -0.2738085399111277,
+          "speed_before": 0.13025969424039038,
+          "speed_after": 0.10287884024927761,
+          "bounds": [
+            -1.3025969424039037,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.15,
+            0.15
+          ]
+        },
+        {
+          "step": 2,
+          "pedal_td3": -0.46390223503112793,
+          "pedal_sent": -0.19511418044567108,
+          "steering_sent": 0.062332771718502045,
+          "nominal_accel": -1.0287866743602754,
+          "requested_accel": -1.0287866743602754,
+          "achieved_accel": -0.9010319766768399,
+          "speed_before": 0.10287866743602754,
+          "speed_after": 0.01277546976834356,
+          "bounds": [
+            -1.0287866743602754,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.23766722679138183,
+            0.06233277320861816
+          ]
+        },
+        {
+          "step": 3,
+          "pedal_td3": 0.5691080093383789,
+          "pedal_sent": 0.5691080093383789,
+          "steering_sent": -0.08766722679138184,
+          "nominal_accel": 1.7073311976717858,
+          "requested_accel": 1.7073311976717858,
+          "achieved_accel": 1.7050272713084584,
+          "speed_before": 0.012775661475153507,
+          "speed_after": 0.18327838860599938,
+          "bounds": [
+            -0.12775661475153507,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.08766722828149795,
+            0.21233277171850204
+          ]
+        },
+        {
+          "step": 4,
+          "pedal_td3": 0.5198791027069092,
+          "pedal_sent": 0.5198791027069092,
+          "steering_sent": -0.2376672327518463,
+          "nominal_accel": 1.5596438575886744,
+          "requested_accel": 1.5596438575886744,
+          "achieved_accel": 1.5267528250559792,
+          "speed_before": 0.1832790111949983,
+          "speed_after": 0.3359542937005962,
+          "bounds": [
+            -1.8327901119499828,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.23766722679138183,
+            0.06233277320861816
+          ]
+        },
+        {
+          "step": 5,
+          "pedal_td3": 0.8024486303329468,
+          "pedal_sent": 0.8024486303329468,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.4073560002945515,
+          "requested_accel": 2.4073560002945515,
+          "achieved_accel": 2.31397598925742,
+          "speed_before": 0.3359768299661456,
+          "speed_after": 0.5673744288918876,
+          "bounds": [
+            -3.3597682996614555,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.08766723275184632
+          ]
+        },
+        {
+          "step": 6,
+          "pedal_td3": -0.4865305423736572,
+          "pedal_sent": -0.4865305423736572,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": -2.5653499161536613,
+          "requested_accel": -2.5653499161536613,
+          "achieved_accel": -2.532954426976374,
+          "speed_before": 0.5675732008157437,
+          "speed_after": 0.31427775811810627,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 7,
+          "pedal_td3": 0.5490984916687012,
+          "pedal_sent": 0.5490984916687012,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 1.6473023925816555,
+          "requested_accel": 1.6473023925816555,
+          "achieved_accel": 1.6023741359607862,
+          "speed_before": 0.31448010562923306,
+          "speed_after": 0.4747175192253117,
+          "bounds": [
+            -3.1448010562923305,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 8,
+          "pedal_td3": 0.6417083740234375,
+          "pedal_sent": 0.6417083740234375,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 1.9251332063506865,
+          "requested_accel": 1.9251332063506865,
+          "achieved_accel": 1.8454028885023492,
+          "speed_before": 0.4749822717071763,
+          "speed_after": 0.6595225605574112,
+          "bounds": [
+            -4.749822717071763,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 9,
+          "pedal_td3": 0.665834903717041,
+          "pedal_sent": 0.665834903717041,
+          "steering_sent": -0.19999998807907104,
+          "nominal_accel": 1.9975130993789572,
+          "requested_accel": 1.9975130993789572,
+          "achieved_accel": 2.035688881404741,
+          "speed_before": 0.6600840232339734,
+          "speed_after": 0.8636529113744476,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 10,
+          "pedal_td3": 0.966022253036499,
+          "pedal_sent": 0.966022253036499,
+          "steering_sent": -0.049999989569187164,
+          "nominal_accel": 2.898078929115464,
+          "requested_accel": 2.898078929115464,
+          "achieved_accel": 2.917734099396201,
+          "speed_before": 0.864213237903849,
+          "speed_after": 1.155986647843469,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.34999998807907107,
+            -0.04999998807907105
+          ]
+        },
+        {
+          "step": 11,
+          "pedal_td3": 0.5542117357254028,
+          "pedal_sent": 0.5542117357254028,
+          "steering_sent": -0.19999998807907104,
+          "nominal_accel": 1.662642189168714,
+          "requested_accel": 1.662642189168714,
+          "achieved_accel": 1.5837590968419724,
+          "speed_before": 1.1561788047887953,
+          "speed_after": 1.3145547144729925,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.19999998956918716,
+            0.10000001043081283
+          ]
+        },
+        {
+          "step": 12,
+          "pedal_td3": 0.13936257362365723,
+          "pedal_sent": 0.13936257362365723,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 0.4180894765689872,
+          "requested_accel": 0.4180894765689872,
+          "achieved_accel": 0.18427406121377166,
+          "speed_before": 1.3149135999162174,
+          "speed_after": 1.3333410060375945,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.34999998807907107,
+            -0.04999998807907105
+          ]
+        },
+        {
+          "step": 13,
+          "pedal_td3": -0.5130015015602112,
+          "pedal_sent": -0.5130015015602112,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": -2.7049244485117554,
+          "requested_accel": -2.7049244485117554,
+          "achieved_accel": -2.731813957900302,
+          "speed_before": 1.3347037627358722,
+          "speed_after": 1.061522366945842,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 14,
+          "pedal_td3": 0.7699333429336548,
+          "pedal_sent": 0.7699333429336548,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.3098097284671453,
+          "requested_accel": 2.3098097284671453,
+          "achieved_accel": 2.242902576835053,
+          "speed_before": 1.0633169643981975,
+          "speed_after": 1.2876072220817028,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 15,
+          "pedal_td3": 0.9271974563598633,
+          "pedal_sent": 0.9271974563598633,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.7816040499684527,
+          "requested_accel": 2.7816040499684527,
+          "achieved_accel": 2.677585580780595,
+          "speed_before": 1.2896668032923584,
+          "speed_after": 1.5574253613704179,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 16,
+          "pedal_td3": 0.9369738101959229,
+          "pedal_sent": 0.9369738101959229,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.81093323463972,
+          "requested_accel": 2.81093323463972,
+          "achieved_accel": 2.6959730744466204,
+          "speed_before": 1.5604291071623988,
+          "speed_after": 1.8300264146070608,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 17,
+          "pedal_td3": 0.9999854564666748,
+          "pedal_sent": 0.9999854564666748,
+          "steering_sent": -0.2299005389213562,
+          "nominal_accel": 2.9999689672764545,
+          "requested_accel": 2.9999689672764545,
+          "achieved_accel": 3.069435716158262,
+          "speed_before": 1.8343140790266483,
+          "speed_after": 2.1412576506424745,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 18,
+          "pedal_td3": 0.9999346733093262,
+          "pedal_sent": 0.9999346733093262,
+          "steering_sent": -0.09994840621948242,
+          "nominal_accel": 2.999816617164639,
+          "requested_accel": 2.999816617164639,
+          "achieved_accel": 3.068559791770813,
+          "speed_before": 2.1450424496957887,
+          "speed_after": 2.45189842887287,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.0799005389213562
+          ]
+        },
+        {
+          "step": 19,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.05005159229040146,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.954368713469937,
+          "speed_before": 2.4536258327023637,
+          "speed_after": 2.7490627040493574,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.24994840621948242,
+            0.05005159378051757
+          ]
+        },
+        {
+          "step": 20,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.20005159080028534,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.7141277947854103,
+          "speed_before": 2.7489447896902957,
+          "speed_after": 3.0203575691688367,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.09994840770959854,
+            0.20005159229040145
+          ]
+        },
+        {
+          "step": 21,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.05005159229040146,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 3.037412327205362,
+          "speed_before": 3.021249302743894,
+          "speed_after": 3.3249905354644302,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            0.050051590800285345,
+            0.35
+          ]
+        },
+        {
+          "step": 22,
+          "pedal_td3": 0.9999973773956299,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.09994840621948242,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.8612851362299097,
+          "speed_before": 3.326260366434151,
+          "speed_after": 3.612388880057142,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.09994840770959854,
+            0.20005159229040145
+          ]
+        },
+        {
+          "step": 23,
+          "pedal_td3": 0.9999527931213379,
+          "pedal_sent": 0.9999527931213379,
+          "steering_sent": -0.2499484121799469,
+          "nominal_accel": 2.999870976828949,
+          "requested_accel": 2.999870976828949,
+          "achieved_accel": 2.487097973501169,
+          "speed_before": 3.6121139534059825,
+          "speed_after": 3.8608237507560994,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.24994840621948242,
+            0.05005159378051757
+          ]
+        },
+        {
+          "step": 24,
+          "pedal_td3": 0.9999487400054932,
+          "pedal_sent": 0.9999487400054932,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.9998588174303533,
+          "requested_accel": 2.9998588174303533,
+          "achieved_accel": 2.2581124501303673,
+          "speed_before": 3.8646435473939524,
+          "speed_after": 4.090454792406989,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.0999484121799469
+          ]
+        },
+        {
+          "step": 25,
+          "pedal_td3": 0.9999732971191406,
+          "pedal_sent": 0.9999732971191406,
+          "steering_sent": -0.2245679497718811,
+          "nominal_accel": 2.9999324890806673,
+          "requested_accel": 2.9999324890806673,
+          "achieved_accel": 3.057727134968582,
+          "speed_before": 4.1058471064829325,
+          "speed_after": 4.411619819979791,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 26,
+          "pedal_td3": 0.9999990463256836,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.07456795126199722,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 3.1246615154629165,
+          "speed_before": 4.428391978840217,
+          "speed_after": 4.740858130386509,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.07456794977188111
+          ]
+        },
+        {
+          "step": 27,
+          "pedal_td3": 0.999525785446167,
+          "pedal_sent": 0.999525785446167,
+          "steering_sent": -0.2245679497718811,
+          "nominal_accel": 2.9985899484239678,
+          "requested_accel": 2.9985899484239678,
+          "achieved_accel": 2.559476638957623,
+          "speed_before": 4.747006483361391,
+          "speed_after": 5.002954147257153,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.22456795126199722,
+            0.07543204873800277
+          ]
+        },
+        {
+          "step": 28,
+          "pedal_td3": 0.9072538614273071,
+          "pedal_sent": 0.9072538614273071,
+          "steering_sent": 0.5574486255645752,
+          "nominal_accel": 2.7217730139201857,
+          "requested_accel": 2.7217730139201857,
+          "achieved_accel": -0.05547493174407947,
+          "speed_before": 5.011177421469066,
+          "speed_after": 5.005629928294658,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 29,
+          "pedal_td3": 0.9962244033813477,
+          "pedal_sent": 0.9962244033813477,
+          "steering_sent": -0.10183042287826538,
+          "nominal_accel": 2.9886857606385018,
+          "requested_accel": 2.9886857606385018,
+          "achieved_accel": 2.8082004926799797,
+          "speed_before": 5.004854194533056,
+          "speed_after": 5.285674243801054,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 30,
+          "pedal_td3": -0.9961162209510803,
+          "pedal_sent": -0.9961162209510803,
+          "steering_sent": -0.9690026044845581,
+          "nominal_accel": -5.252263612124086,
+          "requested_accel": -5.252263612124086,
+          "achieved_accel": -6.273732250870934,
+          "speed_before": 5.286208822930673,
+          "speed_after": 4.65883559784358,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 31,
+          "pedal_td3": -0.6479496359825134,
+          "pedal_sent": -0.6479496359825134,
+          "steering_sent": -0.819002628326416,
+          "nominal_accel": -3.4164711144957205,
+          "requested_accel": -3.4164711144957205,
+          "achieved_accel": -5.681232109407786,
+          "speed_before": 4.665940586711176,
+          "speed_after": 4.097817375770397,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.8940026044845581,
+            -0.8190026044845581
+          ]
+        },
+        {
+          "step": 32,
+          "pedal_td3": 0.9999998807907104,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.6690026521682739,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 0.20729209786446212,
+          "speed_before": 4.127032931999877,
+          "speed_after": 4.147762141786323,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.7440026283264161,
+            -0.669002628326416
+          ]
+        },
+        {
+          "step": 33,
+          "pedal_td3": 0.9999980926513672,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.5190026760101318,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.4590804481101447,
+          "speed_before": 4.216576103831938,
+          "speed_after": 4.462484148642952,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.594002652168274,
+            -0.5190026521682739
+          ]
+        },
+        {
+          "step": 34,
+          "pedal_td3": 0.9999926090240479,
+          "pedal_sent": 0.9999926090240479,
+          "steering_sent": -0.4440026879310608,
+          "nominal_accel": 2.999990425038682,
+          "requested_accel": 2.999990425038682,
+          "achieved_accel": 2.6859962952195104,
+          "speed_before": 4.544506776111188,
+          "speed_after": 4.813106405633139,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.4440026760101318,
+            -0.3690026760101318
+          ]
+        },
+        {
+          "step": 35,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.36900269985198975,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.7980144481981917,
+          "speed_before": 4.88440168238654,
+          "speed_after": 5.164203127206359,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.3690026879310608,
+            -0.29400268793106077
+          ]
+        },
+        {
+          "step": 36,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.9739546775817871,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": -1.3616940564805358,
+          "speed_before": 5.221385059312797,
+          "speed_after": 5.0852156536647435,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 37,
+          "pedal_td3": 0.9999704360961914,
+          "pedal_sent": 0.9999704360961914,
+          "steering_sent": -0.9843644499778748,
+          "nominal_accel": 2.9999239059757765,
+          "requested_accel": 2.9999239059757765,
+          "achieved_accel": -1.7664003611002244,
+          "speed_before": 5.150298901797328,
+          "speed_after": 4.973658865687305,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 38,
+          "pedal_td3": 0.9981749057769775,
+          "pedal_sent": 0.9981749057769775,
+          "steering_sent": 0.017426013946533203,
+          "nominal_accel": 2.9945372923979368,
+          "requested_accel": 2.9945372923979368,
+          "achieved_accel": 2.26099120924828,
+          "speed_before": 5.064043546367559,
+          "speed_after": 5.290142667292387,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 39,
+          "pedal_td3": 0.9995943307876587,
+          "pedal_sent": 0.9995943307876587,
+          "steering_sent": 0.7551745176315308,
+          "nominal_accel": 2.9987955853119814,
+          "requested_accel": 2.9987955853119814,
+          "achieved_accel": -0.726419242856533,
+          "speed_before": 5.333903234225657,
+          "speed_after": 5.261261309940004,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 40,
+          "pedal_td3": 0.9973013401031494,
+          "pedal_sent": 0.9973013401031494,
+          "steering_sent": 0.2315993309020996,
+          "nominal_accel": 2.99191658437122,
+          "requested_accel": 2.99191658437122,
+          "achieved_accel": 2.0214876778745605,
+          "speed_before": 5.263128615692553,
+          "speed_after": 5.465277383480009,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 41,
+          "pedal_td3": 0.9745360612869263,
+          "pedal_sent": 0.9745360612869263,
+          "steering_sent": -0.09499937295913696,
+          "nominal_accel": 2.92362046112421,
+          "requested_accel": 2.92362046112421,
+          "achieved_accel": 2.3691695197254337,
+          "speed_before": 5.465213295208434,
+          "speed_after": 5.702130247180977,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 42,
+          "pedal_td3": 0.999337911605835,
+          "pedal_sent": 0.999337911605835,
+          "steering_sent": 0.0547407865524292,
+          "nominal_accel": 2.998026324536126,
+          "requested_accel": 2.998026324536126,
+          "achieved_accel": 2.9433080614188256,
+          "speed_before": 5.702268464236042,
+          "speed_after": 5.996599270377924,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 43,
+          "pedal_td3": 0.9999403953552246,
+          "pedal_sent": 0.9999403953552246,
+          "steering_sent": 0.25657176971435547,
+          "nominal_accel": 2.999833783374421,
+          "requested_accel": 2.999833783374421,
+          "achieved_accel": 1.7813890702198698,
+          "speed_before": 5.996749360890616,
+          "speed_after": 6.174888267912603,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 44,
+          "pedal_td3": 0.9999723434448242,
+          "pedal_sent": 0.9999723434448242,
+          "steering_sent": -0.05282926559448242,
+          "nominal_accel": 2.9999296280457037,
+          "requested_accel": 2.9999296280457037,
+          "achieved_accel": 2.665713900934019,
+          "speed_before": 6.180869800478034,
+          "speed_after": 6.4474411905714355,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 45,
+          "pedal_td3": 0.9999841451644897,
+          "pedal_sent": 0.9999841451644897,
+          "steering_sent": -0.08446675539016724,
+          "nominal_accel": 2.999965033353379,
+          "requested_accel": 2.999965033353379,
+          "achieved_accel": 2.86945781120723,
+          "speed_before": 6.449149214762372,
+          "speed_after": 6.736094995883095,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 46,
+          "pedal_td3": 0.9999889135360718,
+          "pedal_sent": 0.9999889135360718,
+          "steering_sent": -0.623882532119751,
+          "nominal_accel": 2.9999793385281976,
+          "requested_accel": 2.9999793385281976,
+          "achieved_accel": -0.25174902703172464,
+          "speed_before": 6.736214580770746,
+          "speed_after": 6.711039678067573,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {},
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": true,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "index": 24,
+      "id": "5bc7f7be79b54770",
+      "arm": "calibrated_rta",
+      "outcome": {
+        "events": {
+          "front": false,
+          "side": false,
+          "front_or_side": false,
+          "rear": false,
+          "first_contact_rear": false,
+          "no_located_vehicle_contact": false
+        },
+        "collision": false,
+        "out_of_road": false,
+        "steps": 76,
+        "arrived": true,
+        "safe_arrived": true,
+        "first_rear_step": null,
+        "first_contact": null,
+        "mean_speed": 7.330189738626755,
+        "completion": 0.9618969593738365,
+        "rta_infeasible_steps": 1,
+        "tracking_scored": 76,
+        "tracking_mae": 0.08550662560116969,
+        "tracking_p95": 0.34200540674256885,
+        "strongest_brake_before_contact": -3.760545028418416
+      },
+      "episode": {
+        "episode": 0,
+        "scenario_index": 24,
+        "reward": 50.606437030558595,
+        "reward_sum": 50.606437030558595,
+        "episode_length": 76,
+        "route_completion": 0.9618969593738365,
+        "cost": 0.0,
+        "cost_sum": 0.0,
+        "collision": false,
+        "collision_source": null,
+        "crash": false,
+        "out_of_road": false,
+        "arrive_dest": true,
+        "termination_reason": "success",
+        "reference_route_length": 56.525467757571,
+        "degenerate_scenario": false,
+        "control_step_seconds": 0.1,
+        "episode_duration_seconds": 7.6000000000000005,
+        "arrival_time_seconds": 7.6000000000000005,
+        "distance_m": 54.47348652595596,
+        "avg_speed_mps": 7.330189738626755,
+        "avg_speed_kmh": 26.38868305905632,
+        "speed_p50_mps": 7.233939371171013,
+        "speed_p95_mps": 14.780181921312757,
+        "max_speed_mps": 15.491989260205475,
+        "low_speed_rate": 0.11842105263157894,
+        "stopped_rate": 0.013157894736842105,
+        "rta_interventions": 60,
+        "rta_intervention_rate": 0.7894736842105263,
+        "rta_infeasible_steps": 1,
+        "rta_min_vehicle_h": 0.3882729133835314,
+        "rta_min_road_h": 0.012708768555669755,
+        "rta_min_effective_road_h": 0.012708768555669755,
+        "rta_mode_counts": {
+          "nominal": 8,
+          "brake": 56,
+          "escape_left": 1,
+          "recovery": 11
+        },
+        "rta_fallback_counts": {
+          "none": 34,
+          "action_guard_primary_infeasible+relaxed_vehicle": 1,
+          "action_guard": 40,
+          "inactive": 1
+        },
+        "rta_nominal_road_violation_steps": 0,
+        "rta_nominal_road_violation_rate": 0.0,
+        "rta_qp_solves": 110,
+        "rta_fsm_transitions": 10,
+        "rta_rear_barrier_steps": 0,
+        "rta_rear_outside_safe_set_steps": 0,
+        "rta_filter_calls": 76,
+        "rta_filter_mean_ms": 5.1522092105263155,
+        "rta_filter_p50_ms": 5.22245,
+        "rta_filter_p95_ms": 6.482275,
+        "rta_filter_p99_ms": 6.911575,
+        "rta_filter_max_ms": 6.9967,
+        "rta_deadline_ms": 100.0,
+        "rta_deadline_miss_rate": 0.0,
+        "rta_budget_utilization": 0.05152209210526316,
+        "rta_action_guard_counts": {
+          "passed": 35,
+          "primary_infeasible": 1,
+          "corrected": 40
+        }
+      },
+      "contact": {
+        "scenario_index": 24,
+        "scenario_id": "5bc7f7be79b54770",
+        "physical_contacts": [],
+        "native_vehicle_collision_steps": [],
+        "native_vehicle_steps_without_contact": []
+      },
+      "trace": [
+        {
+          "step": 1,
+          "pedal_td3": 0.13712823390960693,
+          "pedal_sent": 0.13712823390960693,
+          "steering_sent": -0.08766722679138184,
+          "nominal_accel": 0.41138642927849134,
+          "requested_accel": 0.41138642927849134,
+          "achieved_accel": -0.2738085399111277,
+          "speed_before": 0.13025969424039038,
+          "speed_after": 0.10287884024927761,
+          "bounds": [
+            -1.3025969424039037,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.08766722679138184,
+              0.13712823390960693
+            ],
+            "rta_nominal_acceleration": 0.41138642927849134,
+            "rta_safe_acceleration": 0.41138642927849134,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.15,
+            0.15
+          ]
+        },
+        {
+          "step": 2,
+          "pedal_td3": -0.46390223503112793,
+          "pedal_sent": -0.19511418044567108,
+          "steering_sent": 0.062332771718502045,
+          "nominal_accel": -1.0287866743602754,
+          "requested_accel": -1.0287866743602754,
+          "achieved_accel": -0.9010319766768399,
+          "speed_before": 0.10287866743602754,
+          "speed_after": 0.01277546976834356,
+          "bounds": [
+            -1.0287866743602754,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.35484039783477783,
+              -0.46390223503112793
+            ],
+            "rta_nominal_acceleration": -1.0287866743602754,
+            "rta_safe_acceleration": -1.0287866743602754,
+            "rta_mode": "brake",
+            "rta_hard_feasible": false,
+            "rta_action_guard_status": "primary_infeasible"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.23766722679138183,
+            0.06233277320861816
+          ]
+        },
+        {
+          "step": 3,
+          "pedal_td3": 0.5691080093383789,
+          "pedal_sent": 0.5691080093383789,
+          "steering_sent": 0.01121020782738924,
+          "nominal_accel": 1.7073311976717858,
+          "requested_accel": 1.7073311976717858,
+          "achieved_accel": 1.7073036844979377,
+          "speed_before": 0.012775661475153507,
+          "speed_after": 0.18350602992494727,
+          "bounds": [
+            -0.12775661475153507,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.52829509973526,
+              0.5691080093383789
+            ],
+            "rta_nominal_acceleration": 1.7073311976717858,
+            "rta_safe_acceleration": 1.7073311976717858,
+            "rta_mode": "escape_left",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.08766722828149795,
+            0.21233277171850204
+          ]
+        },
+        {
+          "step": 4,
+          "pedal_td3": 0.4924987554550171,
+          "pedal_sent": 0.4924987554550171,
+          "steering_sent": -0.13878978788852692,
+          "nominal_accel": 1.47750247089375,
+          "requested_accel": 1.47750247089375,
+          "achieved_accel": 1.462867567864259,
+          "speed_before": 0.1835060103050172,
+          "speed_after": 0.3297927670914431,
+          "bounds": [
+            -1.8350601030501719,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.6759880781173706,
+              0.4924987554550171
+            ],
+            "rta_nominal_acceleration": 1.47750247089375,
+            "rta_safe_acceleration": 1.47750247089375,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.13878979217261075,
+            0.16121020782738923
+          ]
+        },
+        {
+          "step": 5,
+          "pedal_td3": 0.8059853315353394,
+          "pedal_sent": 0.8059853315353394,
+          "steering_sent": -0.23162952065467834,
+          "nominal_accel": 2.417966148457302,
+          "requested_accel": 2.417966148457302,
+          "achieved_accel": 2.3741337908780915,
+          "speed_before": 0.32979735419146444,
+          "speed_after": 0.5672107332792736,
+          "bounds": [
+            -3.297973541914644,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.7039003968238831,
+              0.8059853315353394
+            ],
+            "rta_nominal_acceleration": 2.417966148457302,
+            "rta_safe_acceleration": 2.417966148457302,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.28878978788852694,
+            0.011210212111473078
+          ]
+        },
+        {
+          "step": 6,
+          "pedal_td3": -0.5094243884086609,
+          "pedal_sent": -0.5094243884086609,
+          "steering_sent": -0.2311873435974121,
+          "nominal_accel": -2.686063254559508,
+          "requested_accel": -2.686063254559508,
+          "achieved_accel": -2.6705785335744823,
+          "speed_before": 0.5672884775478356,
+          "speed_after": 0.3002306241903874,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.8336222171783447,
+              -0.5094243884086609
+            ],
+            "rta_nominal_acceleration": -2.686063254559508,
+            "rta_safe_acceleration": -2.686063254559508,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.08162952065467835
+          ]
+        },
+        {
+          "step": 7,
+          "pedal_td3": 0.5231130123138428,
+          "pedal_sent": 0.5231130123138428,
+          "steering_sent": -0.29961922764778137,
+          "nominal_accel": 1.569345627150461,
+          "requested_accel": 1.569345627150461,
+          "achieved_accel": 1.520534234651466,
+          "speed_before": 0.30031131185357,
+          "speed_after": 0.4523647353187166,
+          "bounds": [
+            -3.0031131185357,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.8948397040367126,
+              0.5231130123138428
+            ],
+            "rta_nominal_acceleration": 1.569345627150461,
+            "rta_safe_acceleration": 1.569345627150461,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.08118734359741211
+          ]
+        },
+        {
+          "step": 8,
+          "pedal_td3": 0.9742655754089355,
+          "pedal_sent": 0.9742655754089355,
+          "steering_sent": -0.3175870478153229,
+          "nominal_accel": 2.9228090000826406,
+          "requested_accel": 2.9228090000826406,
+          "achieved_accel": 2.8314866729189863,
+          "speed_before": 0.45251112504115437,
+          "speed_after": 0.735659792333053,
+          "bounds": [
+            -4.525111250411544,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.37297093868255615,
+              0.9742655754089355
+            ],
+            "rta_nominal_acceleration": 2.9228090000826406,
+            "rta_safe_acceleration": 2.9228090000826406,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.14961922764778138
+          ]
+        },
+        {
+          "step": 9,
+          "pedal_td3": 0.8285213708877563,
+          "pedal_sent": 0.8285213708877563,
+          "steering_sent": -0.1675870418548584,
+          "nominal_accel": 2.485574550424921,
+          "requested_accel": 2.485574550424921,
+          "achieved_accel": 2.5190576481977844,
+          "speed_before": 0.7361252424165522,
+          "speed_after": 0.9880310072363306,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.05487251281738281,
+              0.8285213708877563
+            ],
+            "rta_nominal_acceleration": 2.485574550424921,
+            "rta_safe_acceleration": 2.485574550424921,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.16758704781532288
+          ]
+        },
+        {
+          "step": 10,
+          "pedal_td3": 0.9851343631744385,
+          "pedal_sent": 0.9851343631744385,
+          "steering_sent": -0.01758704148232937,
+          "nominal_accel": 2.955415500304786,
+          "requested_accel": 2.955415500304786,
+          "achieved_accel": 2.964495711509525,
+          "speed_before": 0.9885517603747505,
+          "speed_after": 1.285001331525703,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.11792802810668945,
+              0.9851343631744385
+            ],
+            "rta_nominal_acceleration": 2.955415500304786,
+            "rta_safe_acceleration": 2.955415500304786,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.3175870418548584,
+            -0.017587041854858404
+          ]
+        },
+        {
+          "step": 11,
+          "pedal_td3": 0.05456709861755371,
+          "pedal_sent": 0.05456709861755371,
+          "steering_sent": -0.09478941559791565,
+          "nominal_accel": 0.16370198329222446,
+          "requested_accel": 0.16370198329222446,
+          "achieved_accel": 0.1505202365715652,
+          "speed_before": 1.2851238570213643,
+          "speed_after": 1.3001758806785209,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.78965824842453,
+              0.05456709861755371
+            ],
+            "rta_nominal_acceleration": 0.16370198329222446,
+            "rta_safe_acceleration": 0.16370198329222446,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.16758704148232936,
+            0.13241295851767063
+          ]
+        },
+        {
+          "step": 12,
+          "pedal_td3": 0.4542856216430664,
+          "pedal_sent": 0.4542856216430664,
+          "steering_sent": -0.1205870658159256,
+          "nominal_accel": 1.3628625880465588,
+          "requested_accel": 1.3628625880465588,
+          "achieved_accel": 1.3431050936103017,
+          "speed_before": 1.3002772464975434,
+          "speed_after": 1.4345877558585736,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.5240610837936401,
+              0.4542856216430664
+            ],
+            "rta_nominal_acceleration": 1.3628625880465588,
+            "rta_safe_acceleration": 1.3628625880465588,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.24478941559791564,
+            0.055210584402084345
+          ]
+        },
+        {
+          "step": 13,
+          "pedal_td3": 0.6404320001602173,
+          "pedal_sent": 0.6404320001602173,
+          "steering_sent": -0.14543835818767548,
+          "nominal_accel": 1.9213040686811917,
+          "requested_accel": 1.9213040686811917,
+          "achieved_accel": 1.8904377529405059,
+          "speed_before": 1.4348094023163807,
+          "speed_after": 1.6238531776104312,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.27912449836730957,
+              0.6404320001602173
+            ],
+            "rta_nominal_acceleration": 1.9213040686811917,
+            "rta_safe_acceleration": 1.9213040686811917,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.2705870658159256,
+            0.029412934184074396
+          ]
+        },
+        {
+          "step": 14,
+          "pedal_td3": -0.7100265622138977,
+          "pedal_sent": -0.7100265622138977,
+          "steering_sent": -0.17251412570476532,
+          "nominal_accel": -3.7437867167718357,
+          "requested_accel": -3.7437867167718357,
+          "achieved_accel": -3.760545028418416,
+          "speed_before": 1.624306634381903,
+          "speed_after": 1.2482521315400614,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.8984954357147217,
+              -0.7100265622138977
+            ],
+            "rta_nominal_acceleration": -3.7437867167718357,
+            "rta_safe_acceleration": -3.7437867167718357,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.2954383581876755,
+            0.004561641812324518
+          ]
+        },
+        {
+          "step": 15,
+          "pedal_td3": -0.12586617469787598,
+          "pedal_sent": -0.12586617469787598,
+          "steering_sent": -0.2141135334968567,
+          "nominal_accel": -0.6636598375355373,
+          "requested_accel": -0.6636598375355373,
+          "achieved_accel": -0.6954077459889363,
+          "speed_before": 1.248810990851647,
+          "speed_after": 1.1792702162527533,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.9636421799659729,
+              -0.12586617469787598
+            ],
+            "rta_nominal_acceleration": -0.6636598375355373,
+            "rta_safe_acceleration": -0.6636598375355373,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.32251412570476534,
+            -0.022514125704765325
+          ]
+        },
+        {
+          "step": 16,
+          "pedal_td3": -0.0055356621742248535,
+          "pedal_sent": -0.0055356621742248535,
+          "steering_sent": -0.25603774189949036,
+          "nominal_accel": -0.0291881172047702,
+          "requested_accel": -0.0291881172047702,
+          "achieved_accel": -0.0810607035046873,
+          "speed_before": 1.179908476167752,
+          "speed_after": 1.1718024058172833,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.9624537229537964,
+              -0.0055356621742248535
+            ],
+            "rta_nominal_acceleration": -0.0291881172047702,
+            "rta_safe_acceleration": -0.0291881172047702,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.0641135334968567
+          ]
+        },
+        {
+          "step": 17,
+          "pedal_td3": 0.9640606641769409,
+          "pedal_sent": 0.9640606641769409,
+          "steering_sent": -0.297294557094574,
+          "nominal_accel": 2.8921941378245766,
+          "requested_accel": 2.8921941378245766,
+          "achieved_accel": 2.784260619088792,
+          "speed_before": 1.1726829855361693,
+          "speed_after": 1.4511090474450485,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.8943541049957275,
+              0.9640606641769409
+            ],
+            "rta_nominal_acceleration": 2.8921941378245766,
+            "rta_safe_acceleration": 2.8921941378245766,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.10603774189949036
+          ]
+        },
+        {
+          "step": 18,
+          "pedal_td3": 0.9956729412078857,
+          "pedal_sent": 0.9956729412078857,
+          "steering_sent": -0.33284804224967957,
+          "nominal_accel": 2.9870313671707627,
+          "requested_accel": 2.9870313671707627,
+          "achieved_accel": 2.8336127313415305,
+          "speed_before": 1.4526950984856544,
+          "speed_after": 1.7360563716198074,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.9051333069801331,
+              0.9956729412078857
+            ],
+            "rta_nominal_acceleration": 2.9870313671707627,
+            "rta_safe_acceleration": 2.9870313671707627,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.14729455709457398
+          ]
+        },
+        {
+          "step": 19,
+          "pedal_td3": 0.9997979402542114,
+          "pedal_sent": 0.9997979402542114,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.9994064162767238,
+          "requested_accel": 2.9994064162767238,
+          "achieved_accel": 2.8356947996732917,
+          "speed_before": 1.7390483899730802,
+          "speed_after": 2.0226178699404094,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.5239154100418091,
+              0.9997979402542114
+            ],
+            "rta_nominal_acceleration": 2.9994064162767238,
+            "rta_safe_acceleration": 2.9994064162767238,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.18284804224967957
+          ]
+        },
+        {
+          "step": 20,
+          "pedal_td3": 0.9999275207519531,
+          "pedal_sent": 0.9999275207519531,
+          "steering_sent": -0.3499999940395355,
+          "nominal_accel": 2.9997951594024115,
+          "requested_accel": 2.9997951594024115,
+          "achieved_accel": 2.8441387419439,
+          "speed_before": 2.0274869724378424,
+          "speed_after": 2.3119008466322324,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.7460927963256836,
+              0.9999275207519531
+            ],
+            "rta_nominal_acceleration": 2.9997951594024115,
+            "rta_safe_acceleration": 2.9997951594024115,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 21,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.19999998807907104,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 3.111705510504219,
+          "speed_before": 2.3187471732470835,
+          "speed_after": 2.6299177242975054,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.3357037305831909,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.35,
+            -0.19999999403953553
+          ]
+        },
+        {
+          "step": 22,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.049999989569187164,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 3.05999538147415,
+          "speed_before": 2.635172621440517,
+          "speed_after": 2.941172159587932,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.03331416845321655,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.34999998807907107,
+            -0.04999998807907105
+          ]
+        },
+        {
+          "step": 23,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.19999998807907104,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.78521732088989,
+          "speed_before": 2.9426490756206745,
+          "speed_after": 3.2211708077096635,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.38178277015686035,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.19999998956918716,
+            0.10000001043081283
+          ]
+        },
+        {
+          "step": 24,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.3407272398471832,
+          "steering_sent": -0.049999989569187164,
+          "nominal_accel": 3.0,
+          "requested_accel": 1.0221859968850666,
+          "achieved_accel": 1.0675801027488019,
+          "speed_before": 3.223501101839678,
+          "speed_after": 3.3302591121145584,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.1251325011253357,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 1.0221859968850666,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.34999998807907107,
+            -0.04999998807907105
+          ]
+        },
+        {
+          "step": 25,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9865993857383728,
+          "steering_sent": 0.06297845393419266,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.959810659260112,
+          "achieved_accel": 2.89516763986982,
+          "speed_before": 3.331691936231527,
+          "speed_after": 3.621208700218509,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.4448099136352539,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.959810659260112,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.19999998956918716,
+            0.10000001043081283
+          ]
+        },
+        {
+          "step": 26,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9950889945030212,
+          "steering_sent": 0.024166706949472427,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.9852795435779123,
+          "achieved_accel": 2.985607662239893,
+          "speed_before": 3.620983839056513,
+          "speed_after": 3.9195446052805023,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.38862359523773193,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.9852795435779123,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.08702154606580734,
+            0.21297845393419265
+          ]
+        },
+        {
+          "step": 27,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.1741667091846466,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.712488160572999,
+          "speed_before": 3.9196851739813727,
+          "speed_after": 4.190933990038673,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.20045411586761475,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.12583329305052757,
+            0.17416670694947242
+          ]
+        },
+        {
+          "step": 28,
+          "pedal_td3": 0.9974271059036255,
+          "pedal_sent": 0.9974271059036255,
+          "steering_sent": 0.024166708812117577,
+          "nominal_accel": 2.9922938833570534,
+          "requested_accel": 2.9922938833570534,
+          "achieved_accel": 3.0253026713632813,
+          "speed_before": 4.192746386528145,
+          "speed_after": 4.495276653664473,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.5715057849884033,
+              0.9974271059036255
+            ],
+            "rta_nominal_acceleration": 2.9922938833570534,
+            "rta_safe_acceleration": 2.9922938833570534,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            0.024166709184646612,
+            0.32416670918464663
+          ]
+        },
+        {
+          "step": 29,
+          "pedal_td3": 0.9745610952377319,
+          "pedal_sent": 0.9702022075653076,
+          "steering_sent": 0.04873887449502945,
+          "nominal_accel": 2.9236955632920063,
+          "requested_accel": 2.9106187677005777,
+          "achieved_accel": 2.903555824067796,
+          "speed_before": 4.496686972425046,
+          "speed_after": 4.787042554831825,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.6801273226737976,
+              0.9745610952377319
+            ],
+            "rta_nominal_acceleration": 2.9236955632920063,
+            "rta_safe_acceleration": 2.9106187677005777,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.12583329118788242,
+            0.17416670881211757
+          ]
+        },
+        {
+          "step": 30,
+          "pedal_td3": 0.9872615337371826,
+          "pedal_sent": 0.9838707447052002,
+          "steering_sent": 0.0591629333794117,
+          "nominal_accel": 2.9617970387912402,
+          "requested_accel": 2.9516246006317535,
+          "achieved_accel": 2.9319768216711317,
+          "speed_before": 4.787709606174732,
+          "speed_after": 5.080907288341845,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.6620205640792847,
+              0.9872615337371826
+            ],
+            "rta_nominal_acceleration": 2.9617970387912402,
+            "rta_safe_acceleration": 2.9516246006317535,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -0.10126112550497054,
+            0.19873887449502944
+          ]
+        },
+        {
+          "step": 31,
+          "pedal_td3": 0.924701452255249,
+          "pedal_sent": 0.9106747508049011,
+          "steering_sent": 0.049277499318122864,
+          "nominal_accel": 2.7741160062098014,
+          "requested_accel": 2.7320356434132465,
+          "achieved_accel": 2.7250468176607257,
+          "speed_before": 5.081771743226435,
+          "speed_after": 5.354276424992507,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.682077169418335,
+              0.924701452255249
+            ],
+            "rta_nominal_acceleration": 2.7741160062098014,
+            "rta_safe_acceleration": 2.7320356434132465,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 32,
+          "pedal_td3": 0.7852687835693359,
+          "pedal_sent": 0.7712787985801697,
+          "steering_sent": 0.04331671819090843,
+          "nominal_accel": 2.3558162435709846,
+          "requested_accel": 2.3138460545252677,
+          "achieved_accel": 2.3082971266207952,
+          "speed_before": 5.355217025463081,
+          "speed_after": 5.586046738125161,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.7922233939170837,
+              0.7852687835693359
+            ],
+            "rta_nominal_acceleration": 2.3558162435709846,
+            "rta_safe_acceleration": 2.3138460545252677,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 33,
+          "pedal_td3": 0.9993603229522705,
+          "pedal_sent": 0.9912542104721069,
+          "steering_sent": 0.054339177906513214,
+          "nominal_accel": 2.998093558857772,
+          "requested_accel": 2.9737750360553474,
+          "achieved_accel": 2.95253618538303,
+          "speed_before": 5.5868764178248735,
+          "speed_after": 5.8821300363631766,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.5400063395500183,
+              0.9993603229522705
+            ],
+            "rta_nominal_acceleration": 2.998093558857772,
+            "rta_safe_acceleration": 2.9737750360553474,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 34,
+          "pedal_td3": 0.9677135944366455,
+          "pedal_sent": 0.9649122357368469,
+          "steering_sent": 0.04377422854304314,
+          "nominal_accel": 2.9031529746235236,
+          "requested_accel": 2.8947488218263566,
+          "achieved_accel": 2.887730745098027,
+          "speed_before": 5.883148131516886,
+          "speed_after": 6.171921206026688,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.20895147323608398,
+              0.9677135944366455
+            ],
+            "rta_nominal_acceleration": 2.9031529746235236,
+            "rta_safe_acceleration": 2.8947488218263566,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 35,
+          "pedal_td3": 0.4881023168563843,
+          "pedal_sent": 0.4856685698032379,
+          "steering_sent": 0.026100220158696175,
+          "nominal_accel": 1.464313099711256,
+          "requested_accel": 1.4570117981037927,
+          "achieved_accel": 1.4592147297352653,
+          "speed_before": 6.172980541346389,
+          "speed_after": 6.3189020143199155,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.2345268726348877,
+              0.4881023168563843
+            ],
+            "rta_nominal_acceleration": 1.464313099711256,
+            "rta_safe_acceleration": 1.4570117981037927,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 36,
+          "pedal_td3": 0.9868550300598145,
+          "pedal_sent": 0.9868550300598145,
+          "steering_sent": 0.0583118200302124,
+          "nominal_accel": 2.960577522637978,
+          "requested_accel": 2.960577522637978,
+          "achieved_accel": 2.919121367701605,
+          "speed_before": 6.3195353123794415,
+          "speed_after": 6.611447449149602,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.0583118200302124,
+              0.9868550300598145
+            ],
+            "rta_nominal_acceleration": 2.960577522637978,
+            "rta_safe_acceleration": 2.960577522637978,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 37,
+          "pedal_td3": 0.8823978900909424,
+          "pedal_sent": 0.8833238482475281,
+          "steering_sent": 0.2515679597854614,
+          "nominal_accel": 2.6472047867740818,
+          "requested_accel": 2.6499827009159103,
+          "achieved_accel": 1.4340326382423285,
+          "speed_before": 6.612472424183655,
+          "speed_after": 6.755875688007888,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.37873947620391846,
+              0.8823978900909424
+            ],
+            "rta_nominal_acceleration": 2.6472047867740818,
+            "rta_safe_acceleration": 2.6499827009159103,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 38,
+          "pedal_td3": 0.9940974712371826,
+          "pedal_sent": 0.9947468638420105,
+          "steering_sent": 0.15126624703407288,
+          "nominal_accel": 2.9823049374107886,
+          "requested_accel": 2.9842530881345772,
+          "achieved_accel": 2.883365040389112,
+          "speed_before": 6.764146270856223,
+          "speed_after": 7.052482774895134,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.2674686908721924,
+              0.9940974712371826
+            ],
+            "rta_nominal_acceleration": 2.9823049374107886,
+            "rta_safe_acceleration": 2.9842530881345772,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 39,
+          "pedal_td3": 0.9998817443847656,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.11675839126110077,
+          "nominal_accel": 2.9996578297241556,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9507091537028263,
+          "speed_before": 7.069349944937713,
+          "speed_after": 7.3644208603079955,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.5826863050460815,
+              0.9998817443847656
+            ],
+            "rta_nominal_acceleration": 2.9996578297241556,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 40,
+          "pedal_td3": 0.9742405414581299,
+          "pedal_sent": 0.9748542904853821,
+          "steering_sent": 0.09024640172719955,
+          "nominal_accel": 2.9227338979148447,
+          "requested_accel": 2.9245752122763187,
+          "achieved_accel": 2.8919362560276607,
+          "speed_before": 7.377411347058865,
+          "speed_after": 7.666604972661631,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.6352478265762329,
+              0.9742405414581299
+            ],
+            "rta_nominal_acceleration": 2.9227338979148447,
+            "rta_safe_acceleration": 2.9245752122763187,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 41,
+          "pedal_td3": 0.6358177661895752,
+          "pedal_sent": 0.6355783939361572,
+          "steering_sent": 0.06217928230762482,
+          "nominal_accel": 1.9074613086388708,
+          "requested_accel": 1.9067431785715763,
+          "achieved_accel": 1.8960221624756812,
+          "speed_before": 7.675227724521263,
+          "speed_after": 7.864829940768831,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.574392557144165,
+              0.6358177661895752
+            ],
+            "rta_nominal_acceleration": 1.9074613086388708,
+            "rta_safe_acceleration": 1.9067431785715763,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 42,
+          "pedal_td3": 0.9008822441101074,
+          "pedal_sent": 0.9002723097801208,
+          "steering_sent": 0.036033567041158676,
+          "nominal_accel": 2.7026580816985715,
+          "requested_accel": 2.7008283313786943,
+          "achieved_accel": 2.701613566117782,
+          "speed_before": 7.869880470578698,
+          "speed_after": 8.140041827190476,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.4430428743362427,
+              0.9008822441101074
+            ],
+            "rta_nominal_acceleration": 2.7026580816985715,
+            "rta_safe_acceleration": 2.7008283313786943,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 43,
+          "pedal_td3": 0.989041805267334,
+          "pedal_sent": 0.9880964756011963,
+          "steering_sent": 0.013630855828523636,
+          "nominal_accel": 2.9671378758096614,
+          "requested_accel": 2.9643018874306737,
+          "achieved_accel": 2.9675638986771347,
+          "speed_before": 8.142408662266455,
+          "speed_after": 8.439165052134168,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.44236576557159424,
+              0.989041805267334
+            ],
+            "rta_nominal_acceleration": 2.9671378758096614,
+            "rta_safe_acceleration": 2.9643018874306737,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 44,
+          "pedal_td3": 0.9998757839202881,
+          "pedal_sent": 0.9991033673286438,
+          "steering_sent": 0.0035601307172328234,
+          "nominal_accel": 2.999639948255633,
+          "requested_accel": 2.9973226084369418,
+          "achieved_accel": 2.997871095053366,
+          "speed_before": 8.439877312946491,
+          "speed_after": 8.739664422451828,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.33184754848480225,
+              0.9998757839202881
+            ],
+            "rta_nominal_acceleration": 2.999639948255633,
+            "rta_safe_acceleration": 2.9973226084369418,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 45,
+          "pedal_td3": 0.9999973773956299,
+          "pedal_sent": 0.9988704919815063,
+          "steering_sent": 0.00268733873963356,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.9966240923332044,
+          "achieved_accel": 2.996553479619166,
+          "speed_before": 8.739787712348948,
+          "speed_after": 9.039443060310864,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.49312376976013184,
+              0.9999973773956299
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.9966240923332044,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 46,
+          "pedal_td3": 0.9999997615814209,
+          "pedal_sent": 0.9997165203094482,
+          "steering_sent": -0.004335740581154823,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.9991621573980023,
+          "achieved_accel": 2.998526488919495,
+          "speed_before": 9.03946765910617,
+          "speed_after": 9.33932030799812,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.12100279331207275,
+              0.9999997615814209
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.9991621573980023,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 47,
+          "pedal_td3": 0.9999973773956299,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.1356801986694336,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.280209946203353,
+          "speed_before": 9.339315528899432,
+          "speed_after": 9.567336523519767,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.6567851305007935,
+              0.9999973773956299
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 48,
+          "pedal_td3": 0.9998373985290527,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.08622785657644272,
+          "nominal_accel": 2.999524791598345,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.907115850510529,
+          "speed_before": 9.569937358911131,
+          "speed_after": 9.860648943962184,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.5096588134765625,
+              0.9998373985290527
+            ],
+            "rta_nominal_acceleration": 2.999524791598345,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 49,
+          "pedal_td3": 0.9104236364364624,
+          "pedal_sent": -0.011194402351975441,
+          "steering_sent": -0.06245884299278259,
+          "nominal_accel": 2.7312823788806657,
+          "requested_accel": -0.05902519382481885,
+          "achieved_accel": -0.0994091872557945,
+          "speed_before": 9.870805457628006,
+          "speed_after": 9.860864538902426,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.595978319644928,
+              0.9104236364364624
+            ],
+            "rta_nominal_acceleration": 2.7312823788806657,
+            "rta_safe_acceleration": -0.05902519382481885,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 50,
+          "pedal_td3": 0.9999985694885254,
+          "pedal_sent": -0.0021697301417589188,
+          "steering_sent": -0.05324519798159599,
+          "nominal_accel": 3.0,
+          "requested_accel": -0.011440426577824469,
+          "achieved_accel": -0.04859527784811135,
+          "speed_before": 9.868535776911546,
+          "speed_after": 9.863676249126735,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.2937711477279663,
+              0.9999985694885254
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": -0.011440426577824469,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 51,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999211430549622,
+          "steering_sent": -0.03452901914715767,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.999776023276626,
+          "achieved_accel": 2.987518823684816,
+          "speed_before": 9.868659907235735,
+          "speed_after": 10.167411789604216,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.1705414056777954,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.999776023276626,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 52,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.09331820905208588,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.494513891310728,
+          "speed_before": 10.1703012686127,
+          "speed_after": 10.419752657743773,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.5099706649780273,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 53,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.06031830608844757,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.942372682952392,
+          "speed_before": 10.418722682750207,
+          "speed_after": 10.712959951045447,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.6885491609573364,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 54,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.046582724899053574,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9656780858081966,
+          "speed_before": 10.717822102968297,
+          "speed_after": 11.014389911549117,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.4655188322067261,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 55,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.03449464961886406,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9791379402643337,
+          "speed_before": 11.019015672103555,
+          "speed_after": 11.316929466129988,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.167555570602417,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 56,
+          "pedal_td3": 0.999945878982544,
+          "pedal_sent": 0.999945878982544,
+          "steering_sent": -0.0427413247525692,
+          "nominal_accel": 2.999850234325462,
+          "requested_accel": 2.999850234325462,
+          "achieved_accel": 2.9087826275189244,
+          "speed_before": 11.320025219163195,
+          "speed_after": 11.610903481915088,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.039486825466156006,
+              0.999945878982544
+            ],
+            "rta_nominal_acceleration": 2.999850234325462,
+            "rta_safe_acceleration": 2.999850234325462,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 57,
+          "pedal_td3": 0.9999905824661255,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.05395076796412468,
+          "nominal_accel": 2.9999843453393837,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9214531417268397,
+          "speed_before": 11.61031637542237,
+          "speed_after": 11.902461689595054,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.3322523832321167,
+              0.9999905824661255
+            ],
+            "rta_nominal_acceleration": 2.9999843453393837,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 58,
+          "pedal_td3": 0.9996317625045776,
+          "pedal_sent": 0.9995787143707275,
+          "steering_sent": 0.04741930961608887,
+          "nominal_accel": 2.998907880934305,
+          "requested_accel": 2.9987487133717883,
+          "achieved_accel": 2.8269551412605765,
+          "speed_before": 11.90503933581524,
+          "speed_after": 12.187734849941299,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.3701770305633545,
+              0.9996317625045776
+            ],
+            "rta_nominal_acceleration": 2.998907880934305,
+            "rta_safe_acceleration": 2.9987487133717883,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 59,
+          "pedal_td3": 0.9999969005584717,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.029166633263230324,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9814439722851915,
+          "speed_before": 12.186978514853411,
+          "speed_after": 12.48512291208193,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.03809762001037598,
+              0.9999969005584717
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 60,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999043941497803,
+          "steering_sent": 0.021679962053894997,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.999725829932629,
+          "achieved_accel": 2.9881390098384664,
+          "speed_before": 12.486509868726499,
+          "speed_after": 12.785323769710345,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.71488356590271,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.999725829932629,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 61,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999599456787109,
+          "steering_sent": 0.012451248243451118,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.999892420290907,
+          "achieved_accel": 2.996006235739621,
+          "speed_before": 12.786753840921362,
+          "speed_after": 13.086354464495324,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.12287306785583496,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.999892420290907,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 62,
+          "pedal_td3": 0.9999996423721313,
+          "pedal_sent": 0.9999902844429016,
+          "steering_sent": 0.007242011837661266,
+          "nominal_accel": 3.0,
+          "requested_accel": 2.9999833829803024,
+          "achieved_accel": 2.998187048267411,
+          "speed_before": 13.087133957809261,
+          "speed_after": 13.386952662636002,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.01990509033203125,
+              0.9999996423721313
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 2.9999833829803024,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 63,
+          "pedal_td3": 0.999987006187439,
+          "pedal_sent": 0.999987006187439,
+          "steering_sent": -0.020133674144744873,
+          "nominal_accel": 2.9999736164582704,
+          "requested_accel": 2.9999736164582704,
+          "achieved_accel": 2.9833205886606073,
+          "speed_before": 13.387273832906148,
+          "speed_after": 13.685605891772209,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.020133674144744873,
+              0.999987006187439
+            ],
+            "rta_nominal_acceleration": 2.9999736164582704,
+            "rta_safe_acceleration": 2.9999736164582704,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 64,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": -0.05607255920767784,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.8793860257701276,
+          "speed_before": 13.685554876383895,
+          "speed_after": 13.973493478960908,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.26764917373657227,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "nominal",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 65,
+          "pedal_td3": 0.9999793767929077,
+          "pedal_sent": -0.043230120092630386,
+          "steering_sent": -0.020976267755031586,
+          "nominal_accel": 2.999950728178561,
+          "requested_accel": -0.2279412567788282,
+          "achieved_accel": -0.23718808813290693,
+          "speed_before": 13.97621419698893,
+          "speed_after": 13.95249538817564,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.05940192937850952,
+              0.9999793767929077
+            ],
+            "rta_nominal_acceleration": 2.999950728178561,
+            "rta_safe_acceleration": -0.2279412567788282,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 66,
+          "pedal_td3": 0.9999849796295166,
+          "pedal_sent": -0.0533946193754673,
+          "steering_sent": -0.036859866231679916,
+          "nominal_accel": 2.999967536758972,
+          "requested_accel": -0.2815360424175356,
+          "achieved_accel": -0.33638848298123136,
+          "speed_before": 13.955780654711889,
+          "speed_after": 13.922141806413766,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.8440568447113037,
+              0.9999849796295166
+            ],
+            "rta_nominal_acceleration": 2.999967536758972,
+            "rta_safe_acceleration": -0.2815360424175356,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 67,
+          "pedal_td3": 0.9999499320983887,
+          "pedal_sent": -0.05492602661252022,
+          "steering_sent": -0.025481753051280975,
+          "nominal_accel": 2.9998623937240576,
+          "requested_accel": -0.2896107513264427,
+          "achieved_accel": -0.31158277648643207,
+          "speed_before": 13.924972892137607,
+          "speed_after": 13.893814614488964,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.06822860240936279,
+              0.9999499320983887
+            ],
+            "rta_nominal_acceleration": 2.9998623937240576,
+            "rta_safe_acceleration": -0.2896107513264427,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 68,
+          "pedal_td3": 0.9999537467956543,
+          "pedal_sent": -0.07082726061344147,
+          "steering_sent": 0.003552953712642193,
+          "nominal_accel": 2.9998738378639125,
+          "requested_accel": -0.3734538392468171,
+          "achieved_accel": -0.37465688858663526,
+          "speed_before": 13.896385709784344,
+          "speed_after": 13.85892002092568,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.4882320761680603,
+              0.9999537467956543
+            ],
+            "rta_nominal_acceleration": 2.9998738378639125,
+            "rta_safe_acceleration": -0.3734538392468171,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 69,
+          "pedal_td3": 0.9999983310699463,
+          "pedal_sent": -0.08259083330631256,
+          "steering_sent": -0.018209919333457947,
+          "nominal_accel": 3.0,
+          "requested_accel": -0.4354801567050795,
+          "achieved_accel": -0.4511723695329195,
+          "speed_before": 13.859285329034044,
+          "speed_after": 13.814168092080752,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              -0.6638972163200378,
+              0.9999983310699463
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": -0.4354801567050795,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 70,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.04389023780822754,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9154880305400788,
+          "speed_before": 13.814465904847992,
+          "speed_after": 14.106014707902,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.04389023780822754,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "passed"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 71,
+          "pedal_td3": 0.9999983310699463,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.03889136761426926,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.9476012439680943,
+          "speed_before": 14.106028227028819,
+          "speed_after": 14.400788351425629,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.5450100898742676,
+              0.9999983310699463
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 72,
+          "pedal_td3": 1.0,
+          "pedal_sent": 0.9999958276748657,
+          "steering_sent": 0.02824012190103531,
+          "nominal_accel": 3.0,
+          "requested_accel": 3.0,
+          "achieved_accel": 2.969871899246801,
+          "speed_before": 14.404177738656811,
+          "speed_after": 14.701164928581491,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.5171653032302856,
+              1.0
+            ],
+            "rta_nominal_acceleration": 3.0,
+            "rta_safe_acceleration": 3.0,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 73,
+          "pedal_td3": 0.9996945858001709,
+          "pedal_sent": 0.9997473359107971,
+          "steering_sent": 0.021981321275234222,
+          "nominal_accel": 2.9990963516125366,
+          "requested_accel": 2.999254594826701,
+          "achieved_accel": 2.977756259950457,
+          "speed_before": 14.70450956318026,
+          "speed_after": 15.002285189175305,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.8140120506286621,
+              0.9996945858001709
+            ],
+            "rta_nominal_acceleration": 2.9990963516125366,
+            "rta_safe_acceleration": 2.999254594826701,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 74,
+          "pedal_td3": 0.8349275588989258,
+          "pedal_sent": 0.8348031640052795,
+          "steering_sent": 0.0136207090690732,
+          "nominal_accel": 2.504793195163968,
+          "requested_accel": 2.5044200675654227,
+          "achieved_accel": 2.495058767756042,
+          "speed_before": 15.004537473961147,
+          "speed_after": 15.254043350736751,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.8665221929550171,
+              0.8349275588989258
+            ],
+            "rta_nominal_acceleration": 2.504793195163968,
+            "rta_safe_acceleration": 2.5044200675654227,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 75,
+          "pedal_td3": 0.7885012626647949,
+          "pedal_sent": 0.7882457971572876,
+          "steering_sent": 0.0066543216817080975,
+          "nominal_accel": 2.365513721580326,
+          "requested_accel": 2.3647473258263667,
+          "achieved_accel": 2.3619542766259904,
+          "speed_before": 15.255272022047413,
+          "speed_after": 15.491467449710012,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.8336818218231201,
+              0.7885012626647949
+            ],
+            "rta_nominal_acceleration": 2.365513721580326,
+            "rta_safe_acceleration": 2.3647473258263667,
+            "rta_mode": "brake",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 76,
+          "pedal_td3": -0.11060011386871338,
+          "pedal_sent": -0.11077854037284851,
+          "steering_sent": 0.005258745979517698,
+          "nominal_accel": -0.5831658408441399,
+          "requested_accel": -0.5841066459623079,
+          "achieved_accel": -0.5858284510223832,
+          "speed_before": 15.491940343298936,
+          "speed_after": 15.433357498196697,
+          "bounds": [
+            -5.272741776164718,
+            3.0
+          ],
+          "rta": {
+            "rta_nominal_action": [
+              0.8727980852127075,
+              -0.11060011386871338
+            ],
+            "rta_nominal_acceleration": -0.5831658408441399,
+            "rta_safe_acceleration": -0.5841066459623079,
+            "rta_mode": "recovery",
+            "rta_hard_feasible": true,
+            "rta_action_guard_status": "corrected"
+          },
+          "vehicle_contact": false,
+          "collision": false,
+          "out_of_road": false,
+          "steering_bounds": [
+            -1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "restriction_experiment": {
+    "max_engine_force": 825.0,
+    "max_brake_force": 29.0,
+    "low_speed_mps": 5.0,
+    "steering_cap": 0.35,
+    "steering_delta_cap": 0.15,
+    "evaluator_sha256": "ea1355752cb12425b71497c51d373edea97a927dd8f841d9f1dac35de3351ca0",
+    "not_a_hard_measured_acceleration_guarantee": true
+  }
+}

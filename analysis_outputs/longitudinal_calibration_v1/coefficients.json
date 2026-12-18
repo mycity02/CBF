@@ -1,0 +1,51 @@
+{
+  "model": "two signed gains from vehicle parameters, fitted scale per sign",
+  "scale_order": [
+    "drive",
+    "brake"
+  ],
+  "multipliers": [
+    1.0000041993532167,
+    1.0000027506519293
+  ],
+  "physical_command_limits": [
+    -6.0,
+    3.0
+  ],
+  "per_scene": {
+    "9b11afea26d5b1f0": [
+      0.9999977955707817,
+      0.9999983743762098
+    ],
+    "9fe80e715ca0fde2": [
+      1.0000116987483625,
+      0.9999928849770079
+    ],
+    "e73343d5284ec2fc": [
+      1.0000114148814314,
+      1.0000010636609498
+    ],
+    "6f8b900c7fc7dab": [
+      1.0000048984294658,
+      1.0000051137868453
+    ],
+    "f02ded9df7b61b11": [
+      1.0000035002769678,
+      1.000004437642909
+    ],
+    "93b7b1d23e8d71cf": [
+      0.9999822664693728,
+      1.0000056369243597
+    ]
+  },
+  "train_reports_sha256": {
+    "fit_b01.json": "6fb3c881f36e97791cf4ce92d310a333b2ec3505029daddcf6fbf389afa00542",
+    "fit_b03.json": "2e969220a3d2a5f030a34c883bd6a43094c55fa2416dd1f7f15fabf51db820fd",
+    "fit_b05.json": "92c38c8a4d44248289b4f8a3b6f400f604fd1a37a0375ab0cef17c6e87093c53"
+  },
+  "script_sha256": "f60b61f91d133d1646d3864a424178d7e7db97f4440922f80184358c0512024f",
+  "validation_batches": [
+    2,
+    4
+  ]
+}

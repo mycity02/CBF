@@ -1,0 +1,319 @@
+{
+  "batch": 2,
+  "index": 59,
+  "id": "5b72b3944626f21f",
+  "rows": [
+    {
+      "warmup": "at_reset",
+      "request": 0,
+      "steering": 0.0,
+      "pedal": 0.0,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -0.0066163185983896255,
+        -1.8934344053268433
+      ],
+      "heading_before": -1.5742906604611893,
+      "speed_before": 1.893445965151161,
+      "speed_after": 1.819210896567385,
+      "speed_accel": -0.7423506858377604,
+      "projected_long_accel": -0.7423559291427656,
+      "projected_lateral_accel": 0.01381207975146552,
+      "yaw_rate": 0.0009880327644218312,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "at_reset",
+      "request": -6,
+      "steering": 0.0,
+      "pedal": -0.2719665115380104,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -0.0066163185983896255,
+        -1.8934344053268433
+      ],
+      "heading_before": -1.5742906604611893,
+      "speed_before": 1.893445965151161,
+      "speed_after": 1.2554885235656956,
+      "speed_accel": -6.379574415854654,
+      "projected_long_accel": -6.379581029266912,
+      "projected_lateral_accel": 0.01288647512539422,
+      "yaw_rate": 0.0010998855302002397,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "at_reset",
+      "request": 0,
+      "steering": -0.8,
+      "pedal": 0.0,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -0.0066163185983896255,
+        -1.8934344053268433
+      ],
+      "heading_before": -1.5742906604611893,
+      "speed_before": 1.893445965151161,
+      "speed_after": 1.5462736693288637,
+      "speed_accel": -3.4717229582229736,
+      "projected_long_accel": -4.314813671538197,
+      "projected_lateral_accel": -5.036087514926054,
+      "yaw_rate": -0.09283513243907748,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "at_reset",
+      "request": -6,
+      "steering": -0.8,
+      "pedal": -0.2719665115380104,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -0.0066163185983896255,
+        -1.8934344053268433
+      ],
+      "heading_before": -1.5742906604611893,
+      "speed_before": 1.893445965151161,
+      "speed_after": 1.0316107900029028,
+      "speed_accel": -8.618351751482582,
+      "projected_long_accel": -9.191867695947025,
+      "projected_lateral_accel": -3.391752376997487,
+      "yaw_rate": -0.07697600814765337,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "at_reset",
+      "request": 0,
+      "steering": -0.9937,
+      "pedal": 0.0,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -0.0066163185983896255,
+        -1.8934344053268433
+      ],
+      "heading_before": -1.5742906604611893,
+      "speed_before": 1.893445965151161,
+      "speed_after": 1.4326056855194718,
+      "speed_accel": -4.608402796316892,
+      "projected_long_accel": -5.589662186194621,
+      "projected_lateral_accel": -5.210785508867881,
+      "yaw_rate": -0.09117864624104577,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "at_reset",
+      "request": -6,
+      "steering": -0.9937,
+      "pedal": -0.2719665115380104,
+      "position_before": [
+        0.0,
+        0.0
+      ],
+      "velocity_before": [
+        -0.0066163185983896255,
+        -1.8934344053268433
+      ],
+      "heading_before": -1.5742906604611893,
+      "speed_before": 1.893445965151161,
+      "speed_after": 0.9555200782731804,
+      "speed_accel": -9.379258868779806,
+      "projected_long_accel": -10.101329886200533,
+      "projected_lateral_accel": -3.6438551757089175,
+      "yaw_rate": -0.07551393270920137,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "after_coast",
+      "request": 0,
+      "steering": 0.0,
+      "pedal": 0.0,
+      "position_before": [
+        -0.0016642635455355048,
+        -0.6808862686157227
+      ],
+      "velocity_before": [
+        -0.00629914365708828,
+        -1.8934354782104492
+      ],
+      "heading_before": -1.5741231476286242,
+      "speed_before": 1.8934459562809933,
+      "speed_after": 1.8570820857422108,
+      "speed_accel": -0.3636387053878254,
+      "projected_long_accel": -0.3636392952132862,
+      "projected_lateral_accel": 0.004680498791705152,
+      "yaw_rate": -2.9294771977106393e-05,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "after_coast",
+      "request": -6,
+      "steering": 0.0,
+      "pedal": -0.2719665115380104,
+      "position_before": [
+        -0.0016642635455355048,
+        -0.6808862686157227
+      ],
+      "velocity_before": [
+        -0.00629914365708828,
+        -1.8934354782104492
+      ],
+      "heading_before": -1.5741231476286242,
+      "speed_before": 1.8934459562809933,
+      "speed_after": 1.29344816682167,
+      "speed_accel": -5.999977894593234,
+      "projected_long_accel": -5.99997848413246,
+      "projected_lateral_accel": 0.003905221425999743,
+      "yaw_rate": -9.587379923736705e-05,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "after_coast",
+      "request": 0,
+      "steering": -0.8,
+      "pedal": 0.0,
+      "position_before": [
+        -0.0016642635455355048,
+        -0.6808862686157227
+      ],
+      "velocity_before": [
+        -0.00629914365708828,
+        -1.8934354782104492
+      ],
+      "heading_before": -1.5741231476286242,
+      "speed_before": 1.8934459562809933,
+      "speed_after": 1.6462358059103297,
+      "speed_accel": -2.4721015037066363,
+      "projected_long_accel": -2.9507256986221297,
+      "projected_lateral_accel": -3.94074671083892,
+      "yaw_rate": -0.05652559413692691,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "after_coast",
+      "request": -6,
+      "steering": -0.8,
+      "pedal": -0.2719665115380104,
+      "position_before": [
+        -0.0016642635455355048,
+        -0.6808862686157227
+      ],
+      "velocity_before": [
+        -0.00629914365708828,
+        -1.8934354782104492
+      ],
+      "heading_before": -1.5741231476286242,
+      "speed_before": 1.8934459562809933,
+      "speed_after": 1.199278439958128,
+      "speed_accel": -6.941675163228653,
+      "projected_long_accel": -7.301338708715623,
+      "projected_lateral_accel": -2.915026047785518,
+      "yaw_rate": -0.049574743691813694,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "after_coast",
+      "request": 0,
+      "steering": -0.9937,
+      "pedal": 0.0,
+      "position_before": [
+        -0.0016642635455355048,
+        -0.6808862686157227
+      ],
+      "velocity_before": [
+        -0.00629914365708828,
+        -1.8934354782104492
+      ],
+      "heading_before": -1.5741231476286242,
+      "speed_before": 1.8934459562809933,
+      "speed_after": 1.5796545846509773,
+      "speed_accel": -3.1379137163001602,
+      "projected_long_accel": -3.576133215759996,
+      "projected_lateral_accel": -3.6949523016636,
+      "yaw_rate": -0.05116997718477734,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "warmup": "after_coast",
+      "request": -6,
+      "steering": -0.9937,
+      "pedal": -0.2719665115380104,
+      "position_before": [
+        -0.0016642635455355048,
+        -0.6808862686157227
+      ],
+      "velocity_before": [
+        -0.00629914365708828,
+        -1.8934354782104492
+      ],
+      "heading_before": -1.5741231476286242,
+      "speed_before": 1.8934459562809933,
+      "speed_after": 1.1737414469655993,
+      "speed_accel": -7.19704509315394,
+      "projected_long_accel": -7.539686184124307,
+      "projected_lateral_accel": -2.815322022597705,
+      "yaw_rate": -0.04442419014360155,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    }
+  ]
+}

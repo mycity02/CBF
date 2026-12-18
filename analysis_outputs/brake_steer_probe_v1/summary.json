@@ -1,0 +1,2505 @@
+{
+  "kind": "simulation-only brake/steer four-way experiment",
+  "blocks": [
+    {
+      "batch": 2,
+      "stage": "replay",
+      "role": "exact replay",
+      "source_sha256": "612d3be1c9998577ca24d0fd938df268cf34f8ab76e82192f8fda8f47bcab89c",
+      "excluded": 0,
+      "contrasts": [
+        {
+          "id": "ad15753f36908882",
+          "step": 1,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.8870404865759651,
+            "brake_only": -6.558856126700006,
+            "steer_only": -4.68259819376118,
+            "combined": -9.485787258108662,
+            "steering_change_without_brake": -3.795557707185215,
+            "steering_change_with_brake": -2.926931131408656,
+            "interaction": 0.8686265757765588
+          },
+          "projected_long_accel": {
+            "coast": -0.8869733513906821,
+            "brake_only": -6.558792227985294,
+            "steer_only": -5.676167547519964,
+            "combined": -10.209575822636106,
+            "steering_change_without_brake": -4.789194196129282,
+            "steering_change_with_brake": -3.650783594650812,
+            "interaction": 1.13841060147847
+          }
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "stage": "replay",
+      "role": "exact replay",
+      "source_sha256": "5eee82ad2380f181191412155656bd0daa7873158b7a326fd55c16c8283f323f",
+      "excluded": 0,
+      "contrasts": [
+        {
+          "id": "404f452037b04114",
+          "step": 10,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.40591069551637826,
+            "brake_only": -6.042295549190961,
+            "steer_only": -2.336205518783574,
+            "combined": -6.737649293637111,
+            "steering_change_without_brake": -1.9302948232671957,
+            "steering_change_with_brake": -0.69535374444615,
+            "interaction": 1.2349410788210458
+          },
+          "projected_long_accel": {
+            "coast": -0.35206961308043727,
+            "brake_only": -5.987730921244174,
+            "steer_only": -2.967086326458269,
+            "combined": -7.335682246066182,
+            "steering_change_without_brake": -2.6150167133778317,
+            "steering_change_with_brake": -1.3479513248220076,
+            "interaction": 1.267065388555824
+          }
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "stage": "grid",
+      "role": "development",
+      "source_sha256": "e69513f7ee3303df522e86eb3e3a4627fd729b6ee01c75b3f1cac403920df104",
+      "excluded": 0,
+      "contrasts": [
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -2.9999887939020353,
+            "steer_only": -0.7573854396093083,
+            "combined": -3.364082343140349,
+            "steering_change_without_brake": -0.3937514998817404,
+            "steering_change_with_brake": -0.3640935492383135,
+            "interaction": 0.02965795064342691
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -2.9999894218765686,
+            "steer_only": -0.8831102337100954,
+            "combined": -3.464666156635252,
+            "steering_change_without_brake": -0.519475679362293,
+            "steering_change_with_brake": -0.46467673475868354,
+            "interaction": 0.05479894460360951
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -5.9999817603824805,
+            "steer_only": -0.7573854396093083,
+            "combined": -6.330353409440025,
+            "steering_change_without_brake": -0.3937514998817404,
+            "steering_change_with_brake": -0.3303716490575441,
+            "interaction": 0.06337985082419628
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -5.999982428520348,
+            "steer_only": -0.8831102337100954,
+            "combined": -6.40279607164009,
+            "steering_change_without_brake": -0.519475679362293,
+            "steering_change_with_brake": -0.40281364311974155,
+            "interaction": 0.1166620362425515
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -2.9999887939020353,
+            "steer_only": -0.7580212615371162,
+            "combined": -3.3650015183087256,
+            "steering_change_without_brake": -0.3943873218095484,
+            "steering_change_with_brake": -0.3650127244066903,
+            "interaction": 0.029374597402858083
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -2.9999894218765686,
+            "steer_only": -0.8849172293664521,
+            "combined": -3.466640404100713,
+            "steering_change_without_brake": -0.5212826750186497,
+            "steering_change_with_brake": -0.46665098222414425,
+            "interaction": 0.05463169279450547
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -5.9999817603824805,
+            "steer_only": -0.7580212615371162,
+            "combined": -6.331102514735754,
+            "steering_change_without_brake": -0.3943873218095484,
+            "steering_change_with_brake": -0.3311207543532735,
+            "interaction": 0.0632665674562749
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -5.999982428520348,
+            "steer_only": -0.8849172293664521,
+            "combined": -6.404460188333395,
+            "steering_change_without_brake": -0.5212826750186497,
+            "steering_change_with_brake": -0.4044777598130471,
+            "interaction": 0.1168049152056026
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -2.9999887939020353,
+            "steer_only": -2.2379429350851887,
+            "combined": -4.457857057539518,
+            "steering_change_without_brake": -1.8743089953576209,
+            "steering_change_with_brake": -1.4578682636374825,
+            "interaction": 0.4164407317201384
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -2.9999894218765686,
+            "steer_only": -2.7398675596923474,
+            "combined": -4.8679360352022485,
+            "steering_change_without_brake": -2.376233005344545,
+            "steering_change_with_brake": -1.86794661332568,
+            "interaction": 0.5082863920188652
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -5.9999817603824805,
+            "steer_only": -2.2379429350851887,
+            "combined": -7.014612493642137,
+            "steering_change_without_brake": -1.8743089953576209,
+            "steering_change_with_brake": -1.014630733259656,
+            "interaction": 0.8596782620979648
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -5.999982428520348,
+            "steer_only": -2.7398675596923474,
+            "combined": -7.313590197304348,
+            "steering_change_without_brake": -2.376233005344545,
+            "steering_change_with_brake": -1.3136077687839993,
+            "interaction": 1.0626252365605457
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -2.9999887939020353,
+            "steer_only": -2.238004227513497,
+            "combined": -4.457005186765564,
+            "steering_change_without_brake": -1.8743702877859292,
+            "steering_change_with_brake": -1.4570163928635282,
+            "interaction": 0.41735389492240094
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -2.9999894218765686,
+            "steer_only": -2.74164817142034,
+            "combined": -4.868667272656495,
+            "steering_change_without_brake": -2.3780136170725372,
+            "steering_change_with_brake": -1.8686778507799264,
+            "interaction": 0.509335766292611
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36363393972756786,
+            "brake_only": -5.9999817603824805,
+            "steer_only": -2.238004227513497,
+            "combined": -7.012535640545955,
+            "steering_change_without_brake": -1.8743702877859292,
+            "steering_change_with_brake": -1.0125538801634741,
+            "interaction": 0.861816407622455
+          },
+          "projected_long_accel": {
+            "coast": -0.3636345543478024,
+            "brake_only": -5.999982428520348,
+            "steer_only": -2.74164817142034,
+            "combined": -7.31296416447381,
+            "steering_change_without_brake": -2.3780136170725372,
+            "steering_change_with_brake": -1.3129817359534615,
+            "interaction": 1.065031881119076
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -2.9999918162742523,
+            "steer_only": -1.102054366658245,
+            "combined": -3.5351806053844292,
+            "steering_change_without_brake": -0.7384441389113849,
+            "steering_change_with_brake": -0.535188789110177,
+            "interaction": 0.20325534980120796
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -2.999992390116341,
+            "steer_only": -1.3453321394038655,
+            "combined": -3.7557101334679324,
+            "steering_change_without_brake": -0.9817213183452546,
+            "steering_change_with_brake": -0.7557177433515916,
+            "interaction": 0.22600357499366297
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -5.999977185117729,
+            "steer_only": -1.102054366658245,
+            "combined": -6.300683237957867,
+            "steering_change_without_brake": -0.7384441389113849,
+            "steering_change_with_brake": -0.3007060528401384,
+            "interaction": 0.43773808607124653
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -5.999977740382663,
+            "steer_only": -1.3453321394038655,
+            "combined": -6.494327212158922,
+            "steering_change_without_brake": -0.9817213183452546,
+            "steering_change_with_brake": -0.49434947177625865,
+            "interaction": 0.4873718465689959
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -2.9999918162742523,
+            "steer_only": -1.1026535848819252,
+            "combined": -3.534691232583622,
+            "steering_change_without_brake": -0.7390433571350652,
+            "steering_change_with_brake": -0.5346994163093699,
+            "interaction": 0.2043439408256953
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -2.999992390116341,
+            "steer_only": -1.3472614257082942,
+            "combined": -3.7564817962426202,
+            "steering_change_without_brake": -0.9836506046496832,
+            "steering_change_with_brake": -0.7564894061262795,
+            "interaction": 0.22716119852340377
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -5.999977185117729,
+            "steer_only": -1.1026535848819252,
+            "combined": -6.298950495939963,
+            "steering_change_without_brake": -0.7390433571350652,
+            "steering_change_with_brake": -0.2989733108222348,
+            "interaction": 0.4400700463128304
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -5.999977740382663,
+            "steer_only": -1.3472614257082942,
+            "combined": -6.493770806443082,
+            "steering_change_without_brake": -0.9836506046496832,
+            "steering_change_with_brake": -0.4937930660604186,
+            "interaction": 0.4898575385892646
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -2.9999918162742523,
+            "steer_only": -2.676401109529354,
+            "combined": -4.423826106892466,
+            "steering_change_without_brake": -2.312790881782494,
+            "steering_change_with_brake": -1.4238342906182133,
+            "interaction": 0.8889565911642805
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -2.999992390116341,
+            "steer_only": -2.9892418059053316,
+            "combined": -4.730089234918463,
+            "steering_change_without_brake": -2.6256309848467208,
+            "steering_change_with_brake": -1.7300968448021221,
+            "interaction": 0.8955341400445985
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -5.999977185117729,
+            "steer_only": -2.676401109529354,
+            "combined": -6.449333818392349,
+            "steering_change_without_brake": -2.312790881782494,
+            "steering_change_with_brake": -0.44935663327462017,
+            "interaction": 1.8634342485078736
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -5.999977740382663,
+            "steer_only": -2.9892418059053316,
+            "combined": -6.7431460021868554,
+            "steering_change_without_brake": -2.6256309848467208,
+            "steering_change_with_brake": -0.7431682618041924,
+            "interaction": 1.8824627230425284
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -2.9999918162742523,
+            "steer_only": -2.676114514158736,
+            "combined": -4.423195385640195,
+            "steering_change_without_brake": -2.312504286411876,
+            "steering_change_with_brake": -1.4232035693659428,
+            "interaction": 0.8893007170459333
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -2.999992390116341,
+            "steer_only": -2.989714558865606,
+            "combined": -4.730109581674066,
+            "steering_change_without_brake": -2.626103737806995,
+            "steering_change_with_brake": -1.7301171915577251,
+            "interaction": 0.8959865462492699
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36361022774686,
+            "brake_only": -5.999977185117729,
+            "steer_only": -2.676114514158736,
+            "combined": -6.44815891823614,
+            "steering_change_without_brake": -2.312504286411876,
+            "steering_change_with_brake": -0.44818173311841125,
+            "interaction": 1.8643225532934649
+          },
+          "projected_long_accel": {
+            "coast": -0.363610821058611,
+            "brake_only": -5.999977740382663,
+            "steer_only": -2.989714558865606,
+            "combined": -6.742507670285997,
+            "steering_change_without_brake": -2.626103737806995,
+            "steering_change_with_brake": -0.7425299299033341,
+            "interaction": 1.883573807903661
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -3.0000038534225393,
+            "steer_only": -1.300040251220933,
+            "combined": -3.309252981597126,
+            "steering_change_without_brake": -0.9363708596648923,
+            "steering_change_with_brake": -0.30924912817458683,
+            "interaction": 0.6271217314903055
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -3.0000045029310876,
+            "steer_only": -1.5342713627615692,
+            "combined": -3.5428509191183806,
+            "steering_change_without_brake": -1.1706012980669414,
+            "steering_change_with_brake": -0.542846416187293,
+            "interaction": 0.6277548818796483
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -5.999997290174264,
+            "steer_only": -1.300040251220933,
+            "combined": -5.64019067462513,
+            "steering_change_without_brake": -0.9363708596648923,
+            "steering_change_with_brake": 0.3598066155491342,
+            "interaction": 1.2961774752140265
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -5.99999791651773,
+            "steer_only": -1.5342713627615692,
+            "combined": -5.869029387858039,
+            "steering_change_without_brake": -1.1706012980669414,
+            "steering_change_with_brake": 0.13096852865969044,
+            "interaction": 1.3015698267266318
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -3.0000038534225393,
+            "steer_only": -1.300145800170709,
+            "combined": -3.307917722165561,
+            "steering_change_without_brake": -0.9364764086146682,
+            "steering_change_with_brake": -0.3079138687430216,
+            "interaction": 0.6285625398716466
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -3.0000045029310876,
+            "steer_only": -1.535061105834012,
+            "combined": -3.5421356093213197,
+            "steering_change_without_brake": -1.1713910411393842,
+            "steering_change_with_brake": -0.5421311063902321,
+            "interaction": 0.6292599347491521
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -5.999997290174264,
+            "steer_only": -1.300145800170709,
+            "combined": -5.636909692942913,
+            "steering_change_without_brake": -0.9364764086146682,
+            "steering_change_with_brake": 0.36308759723135076,
+            "interaction": 1.299564005846019
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -5.99999791651773,
+            "steer_only": -1.535061105834012,
+            "combined": -5.8663090722221245,
+            "steering_change_without_brake": -1.1713910411393842,
+            "steering_change_with_brake": 0.13368884429560524,
+            "interaction": 1.3050798854349894
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -3.0000038534225393,
+            "steer_only": -2.779604031660874,
+            "combined": -4.335542092141109,
+            "steering_change_without_brake": -2.415934640104833,
+            "steering_change_with_brake": -1.33553823871857,
+            "interaction": 1.0803964013862632
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -3.0000045029310876,
+            "steer_only": -2.965339475769213,
+            "combined": -4.520985495283628,
+            "steering_change_without_brake": -2.6016694110745853,
+            "steering_change_with_brake": -1.5209809923525404,
+            "interaction": 1.080688418722045
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -5.999997290174264,
+            "steer_only": -2.779604031660874,
+            "combined": -6.11856558542482,
+            "steering_change_without_brake": -2.415934640104833,
+            "steering_change_with_brake": -0.11856829525055623,
+            "interaction": 2.297366344854277
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -5.99999791651773,
+            "steer_only": -2.965339475769213,
+            "combined": -6.302841252621372,
+            "steering_change_without_brake": -2.6016694110745853,
+            "steering_change_with_brake": -0.302843336103642,
+            "interaction": 2.2988260749709433
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -3.0000038534225393,
+            "steer_only": -2.779527791216525,
+            "combined": -4.335339647133791,
+            "steering_change_without_brake": -2.4158583996604843,
+            "steering_change_with_brake": -1.335335793711252,
+            "interaction": 1.0805226059492323
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -3.0000045029310876,
+            "steer_only": -2.965882461605834,
+            "combined": -4.521332881666271,
+            "steering_change_without_brake": -2.6022123969112063,
+            "steering_change_with_brake": -1.5213283787351832,
+            "interaction": 1.080884018176023
+          }
+        },
+        {
+          "id": "ac8bebcbb284fc33",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636693915560407,
+            "brake_only": -5.999997290174264,
+            "steer_only": -2.779527791216525,
+            "combined": -6.118210586201851,
+            "steering_change_without_brake": -2.4158583996604843,
+            "steering_change_with_brake": -0.11821329602758723,
+            "interaction": 2.297645103632897
+          },
+          "projected_long_accel": {
+            "coast": -0.36367006469462787,
+            "brake_only": -5.99999791651773,
+            "steer_only": -2.965882461605834,
+            "combined": -6.30295537393078,
+            "steering_change_without_brake": -2.6022123969112063,
+            "steering_change_with_brake": -0.3029574574130507,
+            "interaction": 2.2992549394981556
+          }
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "stage": "grid",
+      "role": "held-out",
+      "source_sha256": "1c68b4349d0152714c112a7c181f60c66eb27123f8c571ce4d8c1e365d7fb70d",
+      "excluded": 0,
+      "contrasts": [
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -2.9999863095681123,
+            "steer_only": -0.7573905783046486,
+            "combined": -3.3640911559375364,
+            "steering_change_without_brake": -0.3937515988003093,
+            "steering_change_with_brake": -0.3641048463694241,
+            "interaction": 0.029646752430885215
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -2.9999869351384536,
+            "steer_only": -0.8831161074700477,
+            "combined": -3.464675519824599,
+            "steering_change_without_brake": -0.5194765143987331,
+            "steering_change_with_brake": -0.4646885846861455,
+            "interaction": 0.05478792971258761
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -5.99997730555975,
+            "steer_only": -0.7573905783046486,
+            "combined": -6.3303626015921965,
+            "steering_change_without_brake": -0.3937515988003093,
+            "steering_change_with_brake": -0.33038529603244626,
+            "interaction": 0.06336630276786304
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -5.99997797116914,
+            "steer_only": -0.8831161074700477,
+            "combined": -6.402805699061636,
+            "steering_change_without_brake": -0.5194765143987331,
+            "steering_change_with_brake": -0.4028277278924959,
+            "interaction": 0.11664878650623722
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -2.9999863095681123,
+            "steer_only": -0.7580172781764061,
+            "combined": -3.3649889784765485,
+            "steering_change_without_brake": -0.39437829867206675,
+            "steering_change_with_brake": -0.36500266890843625,
+            "interaction": 0.029375629763630506
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -2.9999869351384536,
+            "steer_only": -0.8849127103005096,
+            "combined": -3.466627357247157,
+            "steering_change_without_brake": -0.521273117229195,
+            "steering_change_with_brake": -0.4666404221087035,
+            "interaction": 0.054632695120491515
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -5.99997730555975,
+            "steer_only": -0.7580172781764061,
+            "combined": -6.331097661882181,
+            "steering_change_without_brake": -0.39437829867206675,
+            "steering_change_with_brake": -0.33112035632243053,
+            "interaction": 0.06325794234963622
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -5.99997797116914,
+            "steer_only": -0.8849127103005096,
+            "combined": -6.4044547269281376,
+            "steering_change_without_brake": -0.521273117229195,
+            "steering_change_with_brake": -0.40447675575899744,
+            "interaction": 0.11679636147019756
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -2.9999863095681123,
+            "steer_only": -2.2379525297167313,
+            "combined": -4.4578605368866775,
+            "steering_change_without_brake": -1.874313550212392,
+            "steering_change_with_brake": -1.4578742273185652,
+            "interaction": 0.4164393228938268
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -2.9999869351384536,
+            "steer_only": -2.7398779957482238,
+            "combined": -4.867938447572636,
+            "steering_change_without_brake": -2.3762384026769094,
+            "steering_change_with_brake": -1.8679515124341828,
+            "interaction": 0.5082868902427264
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -5.99997730555975,
+            "steer_only": -2.2379525297167313,
+            "combined": -7.014610700126993,
+            "steering_change_without_brake": -1.874313550212392,
+            "steering_change_with_brake": -1.0146333945672428,
+            "interaction": 0.8596801556451492
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -5.99997797116914,
+            "steer_only": -2.7398779957482238,
+            "combined": -7.313587507495617,
+            "steering_change_without_brake": -2.3762384026769094,
+            "steering_change_with_brake": -1.313609536326477,
+            "interaction": 1.0626288663504322
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -2.9999863095681123,
+            "steer_only": -2.238000078145199,
+            "combined": -4.457000560903017,
+            "steering_change_without_brake": -1.8743610986408599,
+            "steering_change_with_brake": -1.457014251334905,
+            "interaction": 0.41734684730595495
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -2.9999869351384536,
+            "steer_only": -2.7416449778327356,
+            "combined": -4.868663086656179,
+            "steering_change_without_brake": -2.378005384761421,
+            "steering_change_with_brake": -1.8686761515177253,
+            "interaction": 0.5093292332436958
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636389795043393,
+            "brake_only": -5.99997730555975,
+            "steer_only": -2.238000078145199,
+            "combined": -7.012535576154273,
+            "steering_change_without_brake": -1.8743610986408599,
+            "steering_change_with_brake": -1.012558270594523,
+            "interaction": 0.8618028280463368
+          },
+          "projected_long_accel": {
+            "coast": -0.36363959307131455,
+            "brake_only": -5.99997797116914,
+            "steer_only": -2.7416449778327356,
+            "combined": -7.312964374690462,
+            "steering_change_without_brake": -2.378005384761421,
+            "steering_change_with_brake": -1.3129864035213217,
+            "interaction": 1.0650189812400994
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -2.9999915066141947,
+            "steer_only": -1.1020448348077627,
+            "combined": -3.5351858593925645,
+            "steering_change_without_brake": -0.7384007360483302,
+            "steering_change_with_brake": -0.5351943527783698,
+            "interaction": 0.20320638326996043
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -2.99999208098438,
+            "steer_only": -1.3453207290137714,
+            "combined": -3.7557161180987158,
+            "steering_change_without_brake": -0.9816760368362695,
+            "steering_change_with_brake": -0.7557240371143359,
+            "interaction": 0.22595199972193358
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -5.999972215843137,
+            "steer_only": -1.1020448348077627,
+            "combined": -6.3006855009597285,
+            "steering_change_without_brake": -0.7384007360483302,
+            "steering_change_with_brake": -0.3007132851165917,
+            "interaction": 0.43768745093173855
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -5.999972770060644,
+            "steer_only": -1.3453207290137714,
+            "combined": -6.4943291800510154,
+            "steering_change_without_brake": -0.9816760368362695,
+            "steering_change_with_brake": -0.4943564099903712,
+            "interaction": 0.48731962684589825
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -2.9999915066141947,
+            "steer_only": -1.1026581397175672,
+            "combined": -3.534674507543456,
+            "steering_change_without_brake": -0.7390140409581347,
+            "steering_change_with_brake": -0.5346830009292614,
+            "interaction": 0.20433104002887337
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -2.99999208098438,
+            "steer_only": -1.3472661910072716,
+            "combined": -3.7564635972865545,
+            "steering_change_without_brake": -0.9836214988297697,
+            "steering_change_with_brake": -0.7564715163021747,
+            "interaction": 0.227149982527595
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -5.999972215843137,
+            "steer_only": -1.1026581397175672,
+            "combined": -6.2989415262306725,
+            "steering_change_without_brake": -0.7390140409581347,
+            "steering_change_with_brake": -0.2989693103875357,
+            "interaction": 0.440044730570599
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -5.999972770060644,
+            "steer_only": -1.3472661910072716,
+            "combined": -6.4937611385516965,
+            "steering_change_without_brake": -0.9836214988297697,
+            "steering_change_with_brake": -0.49378836849105223,
+            "interaction": 0.48983313033871745
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -2.9999915066141947,
+            "steer_only": -2.6763996390763722,
+            "combined": -4.423806192487678,
+            "steering_change_without_brake": -2.3127555403169398,
+            "steering_change_with_brake": -1.4238146858734835,
+            "interaction": 0.8889408544434563
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -2.99999208098438,
+            "steer_only": -2.9892405189824593,
+            "combined": -4.730069987927724,
+            "steering_change_without_brake": -2.6255958268049575,
+            "steering_change_with_brake": -1.730077906943344,
+            "interaction": 0.8955179198616133
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -5.999972215843137,
+            "steer_only": -2.6763996390763722,
+            "combined": -6.449336662388636,
+            "steering_change_without_brake": -2.3127555403169398,
+            "steering_change_with_brake": -0.44936444654549934,
+            "interaction": 1.8633910937714404
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -5.999972770060644,
+            "steer_only": -2.9892405189824593,
+            "combined": -6.743150297224012,
+            "steering_change_without_brake": -2.6255958268049575,
+            "steering_change_with_brake": -0.7431775271633674,
+            "interaction": 1.8824182996415901
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -2.9999915066141947,
+            "steer_only": -2.676111690104359,
+            "combined": -4.423195576847898,
+            "steering_change_without_brake": -2.3124675913449266,
+            "steering_change_with_brake": -1.4232040702337034,
+            "interaction": 0.8892635211112232
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -2.99999208098438,
+            "steer_only": -2.9897101412527816,
+            "combined": -4.730108536711027,
+            "steering_change_without_brake": -2.6260654490752797,
+            "steering_change_with_brake": -1.7301164557266473,
+            "interaction": 0.8959489933486323
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636440987594325,
+            "brake_only": -5.999972215843137,
+            "steer_only": -2.676111690104359,
+            "combined": -6.448159886202145,
+            "steering_change_without_brake": -2.3124675913449266,
+            "steering_change_with_brake": -0.4481876703590082,
+            "interaction": 1.8642799209859184
+          },
+          "projected_long_accel": {
+            "coast": -0.36364469217750195,
+            "brake_only": -5.999972770060644,
+            "steer_only": -2.9897101412527816,
+            "combined": -6.742507106112856,
+            "steering_change_without_brake": -2.6260654490752797,
+            "steering_change_with_brake": -0.7425343360522119,
+            "interaction": 1.8835311130230679
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -3.000007622516261,
+            "steer_only": -1.3000465621227075,
+            "combined": -3.309240926614354,
+            "steering_change_without_brake": -0.9363905116150217,
+            "steering_change_with_brake": -0.30923330409809324,
+            "interaction": 0.6271572075169285
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -3.000008275361023,
+            "steer_only": -1.5342777516574986,
+            "combined": -3.5428385046189175,
+            "steering_change_without_brake": -1.1706210246504694,
+            "steering_change_with_brake": -0.5428302292578944,
+            "interaction": 0.627790795392575
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -5.9999971831885635,
+            "steer_only": -1.3000465621227075,
+            "combined": -5.6401992488617925,
+            "steering_change_without_brake": -0.9363905116150217,
+            "steering_change_with_brake": 0.359797934326771,
+            "interaction": 1.2961884459417927
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -5.999997809311416,
+            "steer_only": -1.5342777516574986,
+            "combined": -5.869037599708908,
+            "steering_change_without_brake": -1.1706210246504694,
+            "steering_change_with_brake": 0.13096020960250776,
+            "interaction": 1.3015812342529771
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -3.000007622516261,
+            "steer_only": -1.3001478222953367,
+            "combined": -3.307919592118047,
+            "steering_change_without_brake": -0.9364917717876509,
+            "steering_change_with_brake": -0.30791196960178624,
+            "interaction": 0.6285798021858646
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -3.000008275361023,
+            "steer_only": -1.5350648158248539,
+            "combined": -3.542137838161878,
+            "steering_change_without_brake": -1.1714080888178247,
+            "steering_change_with_brake": -0.5421295628008549,
+            "interaction": 0.6292785260169698
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -5.9999971831885635,
+            "steer_only": -1.3001478222953367,
+            "combined": -5.6368981940639795,
+            "steering_change_without_brake": -0.9364917717876509,
+            "steering_change_with_brake": 0.36309898912458394,
+            "interaction": 1.2995907609122348
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -5.999997809311416,
+            "steer_only": -1.5350648158248539,
+            "combined": -5.866299494162678,
+            "steering_change_without_brake": -1.1714080888178247,
+            "steering_change_with_brake": 0.1336983151487381,
+            "interaction": 1.3051064039665627
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -3.000007622516261,
+            "steer_only": -2.7796242383767567,
+            "combined": -4.335547005949287,
+            "steering_change_without_brake": -2.415968187869071,
+            "steering_change_with_brake": -1.3355393834330265,
+            "interaction": 1.0804288044360444
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -3.000008275361023,
+            "steer_only": -2.965359970102886,
+            "combined": -4.520990379901372,
+            "steering_change_without_brake": -2.6017032430958564,
+            "steering_change_with_brake": -1.5209821045403489,
+            "interaction": 1.0807211385555078
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -5.9999971831885635,
+            "steer_only": -2.7796242383767567,
+            "combined": -6.118572270408729,
+            "steering_change_without_brake": -2.415968187869071,
+            "steering_change_with_brake": -0.11857508722016519,
+            "interaction": 2.2973931006489057
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -5.999997809311416,
+            "steer_only": -2.965359970102886,
+            "combined": -6.302848551381807,
+            "steering_change_without_brake": -2.6017032430958564,
+            "steering_change_with_brake": -0.3028507420703912,
+            "interaction": 2.2988525010254652
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -3.000007622516261,
+            "steer_only": -2.779531151297281,
+            "combined": -4.335330143701315,
+            "steering_change_without_brake": -2.415875100789595,
+            "steering_change_with_brake": -1.335322521185054,
+            "interaction": 1.0805525796045412
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -3.000008275361023,
+            "steer_only": -2.965885437353194,
+            "combined": -4.521322857856192,
+            "steering_change_without_brake": -2.6022287103461648,
+            "steering_change_with_brake": -1.5213145824951688,
+            "interaction": 1.0809141278509962
+          }
+        },
+        {
+          "id": "5b72b3944626f21f",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636560505076858,
+            "brake_only": -5.9999971831885635,
+            "steer_only": -2.779531151297281,
+            "combined": -6.118193656893212,
+            "steering_change_without_brake": -2.415875100789595,
+            "steering_change_with_brake": -0.11819647370464814,
+            "interaction": 2.297678627084947
+          },
+          "projected_long_accel": {
+            "coast": -0.3636567270070293,
+            "brake_only": -5.999997809311416,
+            "steer_only": -2.965885437353194,
+            "combined": -6.302938864041568,
+            "steering_change_without_brake": -2.6022287103461648,
+            "steering_change_with_brake": -0.30294105473015254,
+            "interaction": 2.2992876556160122
+          }
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "stage": "grid",
+      "role": "development",
+      "source_sha256": "893d3478e41a0062a8afa8c17693a7d995faf70e9e370409ca5c120b086466b3",
+      "excluded": 0,
+      "contrasts": [
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -2.9999951677570746,
+            "steer_only": -0.7573711842282305,
+            "combined": -3.3640738512328983,
+            "steering_change_without_brake": -0.3937396827686124,
+            "steering_change_with_brake": -0.3640786834758236,
+            "interaction": 0.02966099929278876
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -2.9999957801424757,
+            "steer_only": -0.8831026088896576,
+            "combined": -3.464663211063919,
+            "steering_change_without_brake": -0.5194705075311798,
+            "steering_change_with_brake": -0.46466743092144336,
+            "interaction": 0.054803076609736434
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -5.999981448554236,
+            "steer_only": -0.7573711842282305,
+            "combined": -6.3303444694753885,
+            "steering_change_without_brake": -0.3937396827686124,
+            "steering_change_with_brake": -0.3303630209211521,
+            "interaction": 0.06337666184746027
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -5.999982101090018,
+            "steer_only": -0.8831026088896576,
+            "combined": -6.402791842654884,
+            "steering_change_without_brake": -0.5194705075311798,
+            "steering_change_with_brake": -0.40280974156486593,
+            "interaction": 0.11666076596631386
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -2.9999951677570746,
+            "steer_only": -0.7580324631391444,
+            "combined": -3.365011565573792,
+            "steering_change_without_brake": -0.3944009616795263,
+            "steering_change_with_brake": -0.3650163978167176,
+            "interaction": 0.029384563862808744
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -2.9999957801424757,
+            "steer_only": -0.8849203806637101,
+            "combined": -3.4666437642775914,
+            "steering_change_without_brake": -0.5212882793052322,
+            "steering_change_with_brake": -0.46664798413511566,
+            "interaction": 0.05464029517011665
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -5.999981448554236,
+            "steer_only": -0.7580324631391444,
+            "combined": -6.331115014621143,
+            "steering_change_without_brake": -0.3944009616795263,
+            "steering_change_with_brake": -0.3311335660669066,
+            "interaction": 0.06326739561261974
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -5.999982101090018,
+            "steer_only": -0.8849203806637101,
+            "combined": -6.404466907290607,
+            "steering_change_without_brake": -0.5212882793052322,
+            "steering_change_with_brake": -0.404484806200589,
+            "interaction": 0.11680347310464329
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -2.9999951677570746,
+            "steer_only": -2.2379164068224133,
+            "combined": -4.45783762507079,
+            "steering_change_without_brake": -1.8742849053627952,
+            "steering_change_with_brake": -1.4578424573137156,
+            "interaction": 0.4164424480490796
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -2.9999957801424757,
+            "steer_only": -2.7398601522078696,
+            "combined": -4.867931747777094,
+            "steering_change_without_brake": -2.3762280508493916,
+            "steering_change_with_brake": -1.8679359676346183,
+            "interaction": 0.5082920832147735
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -5.999981448554236,
+            "steer_only": -2.2379164068224133,
+            "combined": -7.014592703186822,
+            "steering_change_without_brake": -1.8742849053627952,
+            "steering_change_with_brake": -1.0146112546325856,
+            "interaction": 0.8596736507302096
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -5.999982101090018,
+            "steer_only": -2.7398601522078696,
+            "combined": -7.3135828491362505,
+            "steering_change_without_brake": -2.3762280508493916,
+            "steering_change_with_brake": -1.3136007480462322,
+            "interaction": 1.0626273028031596
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -2.9999951677570746,
+            "steer_only": -2.2380287152414446,
+            "combined": -4.457029517600457,
+            "steering_change_without_brake": -1.8743972137818266,
+            "steering_change_with_brake": -1.4570343498433824,
+            "interaction": 0.41736286393844413
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -2.9999957801424757,
+            "steer_only": -2.7416517656999995,
+            "combined": -4.868672636674402,
+            "steering_change_without_brake": -2.3780196643415215,
+            "steering_change_with_brake": -1.8686768565319265,
+            "interaction": 0.5093428078095952
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636315014596181,
+            "brake_only": -5.999981448554236,
+            "steer_only": -2.2380287152414446,
+            "combined": -7.012559487006117,
+            "steering_change_without_brake": -1.8743972137818266,
+            "steering_change_with_brake": -1.0125780384518803,
+            "interaction": 0.8618191753299462
+          },
+          "projected_long_accel": {
+            "coast": -0.36363210135847784,
+            "brake_only": -5.999982101090018,
+            "steer_only": -2.7416517656999995,
+            "combined": -7.312971395678772,
+            "steering_change_without_brake": -2.3780196643415215,
+            "steering_change_with_brake": -1.3129892945887534,
+            "interaction": 1.0650303697527683
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -2.999976128715187,
+            "steer_only": -1.102045981103692,
+            "combined": -3.535188659168287,
+            "steering_change_without_brake": -0.7383960273547174,
+            "steering_change_with_brake": -0.5352125304530997,
+            "interaction": 0.20318349690161774
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -2.999976696154665,
+            "steer_only": -1.3453265139126014,
+            "combined": -3.7557238098144805,
+            "steering_change_without_brake": -0.9816759756640754,
+            "steering_change_with_brake": -0.7557471136598157,
+            "interaction": 0.22592886200425966
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -5.999992039281152,
+            "steer_only": -1.102045981103692,
+            "combined": -6.300681219770219,
+            "steering_change_without_brake": -0.7383960273547174,
+            "steering_change_with_brake": -0.30068918048906657,
+            "interaction": 0.43770684686565087
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -5.999992586341337,
+            "steer_only": -1.3453265139126014,
+            "combined": -6.494328570388466,
+            "steering_change_without_brake": -0.9816759756640754,
+            "steering_change_with_brake": -0.49433598404712864,
+            "interaction": 0.48733999161694674
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -2.999976128715187,
+            "steer_only": -1.1026543204162653,
+            "combined": -3.5346885417974994,
+            "steering_change_without_brake": -0.7390043666672907,
+            "steering_change_with_brake": -0.5347124130823122,
+            "interaction": 0.20429195358497854
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -2.999976696154665,
+            "steer_only": -1.3472554352426118,
+            "combined": -3.7564716940980225,
+            "steering_change_without_brake": -0.9836048969940858,
+            "steering_change_with_brake": -0.7564949979433577,
+            "interaction": 0.2271098990507281
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -5.999992039281152,
+            "steer_only": -1.1026543204162653,
+            "combined": -6.2989466183203024,
+            "steering_change_without_brake": -0.7390043666672907,
+            "steering_change_with_brake": -0.2989545790391501,
+            "interaction": 0.4400497876281406
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -5.999992586341337,
+            "steer_only": -1.3472554352426118,
+            "combined": -6.493761258161819,
+            "steering_change_without_brake": -0.9836048969940858,
+            "steering_change_with_brake": -0.4937686718204821,
+            "interaction": 0.4898362251736037
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -2.999976128715187,
+            "steer_only": -2.676394270107605,
+            "combined": -4.423820184346234,
+            "steering_change_without_brake": -2.3127443163586303,
+            "steering_change_with_brake": -1.4238440556310472,
+            "interaction": 0.8889002607275831
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -2.999976696154665,
+            "steer_only": -2.9892411692585235,
+            "combined": -4.730089863180096,
+            "steering_change_without_brake": -2.6255906310099975,
+            "steering_change_with_brake": -1.730113167025431,
+            "interaction": 0.8954774639845664
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -5.999992039281152,
+            "steer_only": -2.676394270107605,
+            "combined": -6.4493277256136095,
+            "steering_change_without_brake": -2.3127443163586303,
+            "steering_change_with_brake": -0.44933568633245713,
+            "interaction": 1.8634086300261732
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -5.999992586341337,
+            "steer_only": -2.9892411692585235,
+            "combined": -6.7431462239280355,
+            "steering_change_without_brake": -2.6255906310099975,
+            "steering_change_with_brake": -0.7431536375866985,
+            "interaction": 1.882436993423299
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -2.999976128715187,
+            "steer_only": -2.6761179410590996,
+            "combined": -4.423196942340009,
+            "steering_change_without_brake": -2.312467987310125,
+            "steering_change_with_brake": -1.4232208136248214,
+            "interaction": 0.8892471736853036
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -2.999976696154665,
+            "steer_only": -2.9897095143202197,
+            "combined": -4.730103129734093,
+            "steering_change_without_brake": -2.6260589760716937,
+            "steering_change_with_brake": -1.7301264335794286,
+            "interaction": 0.8959325424922651
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636499537489746,
+            "brake_only": -5.999992039281152,
+            "steer_only": -2.6761179410590996,
+            "combined": -6.44817004373377,
+            "steering_change_without_brake": -2.312467987310125,
+            "steering_change_with_brake": -0.44817800445261735,
+            "interaction": 1.8642899828575077
+          },
+          "projected_long_accel": {
+            "coast": -0.363650538248526,
+            "brake_only": -5.999992586341337,
+            "steer_only": -2.9897095143202197,
+            "combined": -6.742510855266514,
+            "steering_change_without_brake": -2.6260589760716937,
+            "steering_change_with_brake": -0.7425182689251768,
+            "interaction": 1.883540707146517
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -3.000038287483191,
+            "steer_only": -1.3000476780015902,
+            "combined": -3.309238677515607,
+            "steering_change_without_brake": -0.9364376398001895,
+            "steering_change_with_brake": -0.30920039003241584,
+            "interaction": 0.6272372497677736
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -3.000038935609877,
+            "steer_only": -1.534282040611279,
+            "combined": -3.5428400063372907,
+            "steering_change_without_brake": -1.1706713317650155,
+            "steering_change_with_brake": -0.5428010707274136,
+            "interaction": 0.6278702610376019
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -5.999963166037743,
+            "steer_only": -1.3000476780015902,
+            "combined": -5.64018532061735,
+            "steering_change_without_brake": -0.9364376398001895,
+            "steering_change_with_brake": 0.3597778454203926,
+            "interaction": 1.296215485220582
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -5.9999637879952825,
+            "steer_only": -1.534282040611279,
+            "combined": -5.869027043845868,
+            "steering_change_without_brake": -1.1706713317650155,
+            "steering_change_with_brake": 0.13093674414941425,
+            "interaction": 1.3016080759144297
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -3.000038287483191,
+            "steer_only": -1.3001561783579252,
+            "combined": -3.3079217499675106,
+            "steering_change_without_brake": -0.9365461401565245,
+            "steering_change_with_brake": -0.30788346248431964,
+            "interaction": 0.6286626776722049
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -3.000038935609877,
+            "steer_only": -1.5350697406863487,
+            "combined": -3.5421361823199597,
+            "steering_change_without_brake": -1.1714590318400853,
+            "steering_change_with_brake": -0.5420972467100826,
+            "interaction": 0.6293617851300026
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -5.999963166037743,
+            "steer_only": -1.3001561783579252,
+            "combined": -5.636894628131666,
+            "steering_change_without_brake": -0.9365461401565245,
+            "steering_change_with_brake": 0.3630685379060772,
+            "interaction": 1.2996146780626017
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -5.9999637879952825,
+            "steer_only": -1.5350697406863487,
+            "combined": -5.866291966911022,
+            "steering_change_without_brake": -1.1714590318400853,
+            "steering_change_with_brake": 0.13367182108426068,
+            "interaction": 1.305130852924346
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -3.000038287483191,
+            "steer_only": -2.779604936690765,
+            "combined": -4.335529527792357,
+            "steering_change_without_brake": -2.415994898489364,
+            "steering_change_with_brake": -1.3354912403091657,
+            "interaction": 1.0805036581801986
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -3.000038935609877,
+            "steer_only": -2.9653435630124547,
+            "combined": -4.520975503787881,
+            "steering_change_without_brake": -2.6017328541661913,
+            "steering_change_with_brake": -1.5209365681780036,
+            "interaction": 1.0807962859881877
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -5.999963166037743,
+            "steer_only": -2.779604936690765,
+            "combined": -6.118564369274155,
+            "steering_change_without_brake": -2.415994898489364,
+            "steering_change_with_brake": -0.11860120323641254,
+            "interaction": 2.2973936952529517
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -5.9999637879952825,
+            "steer_only": -2.9653435630124547,
+            "combined": -6.302843563630921,
+            "steering_change_without_brake": -2.6017328541661913,
+            "steering_change_with_brake": -0.3028797756356383,
+            "interaction": 2.298853078530553
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -3.000038287483191,
+            "steer_only": -2.779506589089049,
+            "combined": -4.335336975278734,
+            "steering_change_without_brake": -2.4158965508876484,
+            "steering_change_with_brake": -1.335298687795543,
+            "interaction": 1.0805978630921054
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -3.000038935609877,
+            "steer_only": -2.9658564752558867,
+            "combined": -4.521326581522071,
+            "steering_change_without_brake": -2.6022457664096232,
+            "steering_change_with_brake": -1.5212876459121936,
+            "interaction": 1.0809581204974297
+          }
+        },
+        {
+          "id": "a8433f18963d48b",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636100382014007,
+            "brake_only": -5.999963166037743,
+            "steer_only": -2.779506589089049,
+            "combined": -6.118185981392319,
+            "steering_change_without_brake": -2.4158965508876484,
+            "steering_change_with_brake": -0.11822281535457613,
+            "interaction": 2.2976737355330723
+          },
+          "projected_long_accel": {
+            "coast": -0.36361070884626345,
+            "brake_only": -5.9999637879952825,
+            "steer_only": -2.9658564752558867,
+            "combined": -6.302928084988113,
+            "steering_change_without_brake": -2.6022457664096232,
+            "steering_change_with_brake": -0.30296429699283056,
+            "interaction": 2.2992814694167927
+          }
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "stage": "grid",
+      "role": "held-out",
+      "source_sha256": "149f0c568dcbbb1b9af83eb3e3e2e936bc6be5c9575a55106000baabe6980c67",
+      "excluded": 0,
+      "contrasts": [
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -2.999998226091656,
+            "steer_only": -0.7574039246103981,
+            "combined": -3.3641052997003906,
+            "steering_change_without_brake": -0.3937603019241953,
+            "steering_change_with_brake": -0.36410707360873484,
+            "interaction": 0.029653228315460467
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -2.99999884880955,
+            "steer_only": -0.8831305917382768,
+            "combined": -3.46469080500515,
+            "steering_change_without_brake": -0.5194863580102421,
+            "steering_change_with_brake": -0.4646919561956002,
+            "interaction": 0.0547944018146419
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -5.9999805226254175,
+            "steer_only": -0.7574039246103981,
+            "combined": -6.330377593627641,
+            "steering_change_without_brake": -0.3937603019241953,
+            "steering_change_with_brake": -0.33039707100222326,
+            "interaction": 0.06336323092197205
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -5.999981184739312,
+            "steer_only": -0.8831305917382768,
+            "combined": -6.402821728167146,
+            "steering_change_without_brake": -0.5194863580102421,
+            "steering_change_with_brake": -0.4028405434278337,
+            "interaction": 0.11664581458240841
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -2.999998226091656,
+            "steer_only": -0.7580057236111903,
+            "combined": -3.36498115351747,
+            "steering_change_without_brake": -0.3943621009249876,
+            "steering_change_with_brake": -0.3649829274258143,
+            "interaction": 0.029379173499173294
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -2.99999884880955,
+            "steer_only": -0.884899989424265,
+            "combined": -3.4666183396635155,
+            "steering_change_without_brake": -0.5212557556962303,
+            "steering_change_with_brake": -0.4666194908539656,
+            "interaction": 0.05463626484226469
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -5.9999805226254175,
+            "steer_only": -0.7580057236111903,
+            "combined": -6.331094938935463,
+            "steering_change_without_brake": -0.3943621009249876,
+            "steering_change_with_brake": -0.33111441631004546,
+            "interaction": 0.06324768461494212
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -5.999981184739312,
+            "steer_only": -0.884899989424265,
+            "combined": -6.404450978699223,
+            "steering_change_without_brake": -0.5212557556962303,
+            "steering_change_with_brake": -0.4044697939599109,
+            "interaction": 0.11678596173631939
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -2.999998226091656,
+            "steer_only": -2.2379733030188764,
+            "combined": -4.457874052026178,
+            "steering_change_without_brake": -1.8743296803326737,
+            "steering_change_with_brake": -1.4578758259345226,
+            "interaction": 0.4164538543981511
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -2.99999884880955,
+            "steer_only": -2.739895431520248,
+            "combined": -4.867949009202094,
+            "steering_change_without_brake": -2.3762511977922136,
+            "steering_change_with_brake": -1.8679501603925437,
+            "interaction": 0.5083010373996698
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -5.9999805226254175,
+            "steer_only": -2.2379733030188764,
+            "combined": -7.014612178760607,
+            "steering_change_without_brake": -1.8743296803326737,
+            "steering_change_with_brake": -1.0146316561351894,
+            "interaction": 0.8596980241974843
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -5.999981184739312,
+            "steer_only": -2.739895431520248,
+            "combined": -7.313587148260523,
+            "steering_change_without_brake": -2.3762511977922136,
+            "steering_change_with_brake": -1.3136059635212112,
+            "interaction": 1.0626452342710024
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -2.999998226091656,
+            "steer_only": -2.237979049002259,
+            "combined": -4.456990266543683,
+            "steering_change_without_brake": -1.874335426316056,
+            "steering_change_with_brake": -1.4569920404520276,
+            "interaction": 0.4173433858640285
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -2.99999884880955,
+            "steer_only": -2.7416270565331025,
+            "combined": -4.868655705172437,
+            "steering_change_without_brake": -2.377982822805068,
+            "steering_change_with_brake": -1.8686568563628874,
+            "interaction": 0.5093259664421804
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 1.5,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36364362268620276,
+            "brake_only": -5.9999805226254175,
+            "steer_only": -2.237979049002259,
+            "combined": -7.012536520761444,
+            "steering_change_without_brake": -1.874335426316056,
+            "steering_change_with_brake": -1.0125559981360261,
+            "interaction": 0.86177942818003
+          },
+          "projected_long_accel": {
+            "coast": -0.36364423372803467,
+            "brake_only": -5.999981184739312,
+            "steer_only": -2.7416270565331025,
+            "combined": -7.312967201616164,
+            "steering_change_without_brake": -2.377982822805068,
+            "steering_change_with_brake": -1.3129860168768523,
+            "interaction": 1.0649968059282156
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -2.99997110920184,
+            "steer_only": -1.102051907971049,
+            "combined": -3.5351824981711832,
+            "steering_change_without_brake": -0.7384141656677512,
+            "steering_change_with_brake": -0.5352113889693433,
+            "interaction": 0.20320277669840792
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -2.9999716818504347,
+            "steer_only": -1.3453270566988116,
+            "combined": -3.7557123883095134,
+            "steering_change_without_brake": -0.9816887226046673,
+            "steering_change_with_brake": -0.7557407064590786,
+            "interaction": 0.22594801614558863
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -5.999984018602844,
+            "steer_only": -1.102051907971049,
+            "combined": -6.300672696503309,
+            "steering_change_without_brake": -0.7384141656677512,
+            "steering_change_with_brake": -0.3006886779004647,
+            "interaction": 0.4377254877672865
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -5.999984570988394,
+            "steer_only": -1.3453270566988116,
+            "combined": -6.494316149436244,
+            "steering_change_without_brake": -0.9816887226046673,
+            "steering_change_with_brake": -0.49433157844785036,
+            "interaction": 0.4873571441568169
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -2.99997110920184,
+            "steer_only": -1.1026454182792156,
+            "combined": -3.5346854605477196,
+            "steering_change_without_brake": -0.7390076759759179,
+            "steering_change_with_brake": -0.5347143513458796,
+            "interaction": 0.20429332463003824
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -2.9999716818504347,
+            "steer_only": -1.3472538498286621,
+            "combined": -3.756474841570609,
+            "steering_change_without_brake": -0.9836155157345179,
+            "steering_change_with_brake": -0.7565031597201743,
+            "interaction": 0.22711235601434349
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -5.999984018602844,
+            "steer_only": -1.1026454182792156,
+            "combined": -6.29895231494503,
+            "steering_change_without_brake": -0.7390076759759179,
+            "steering_change_with_brake": -0.2989682963421858,
+            "interaction": 0.4400393796337321
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -5.999984570988394,
+            "steer_only": -1.3472538498286621,
+            "combined": -6.493772063217033,
+            "steering_change_without_brake": -0.9836155157345179,
+            "steering_change_with_brake": -0.4937874922286394,
+            "interaction": 0.48982802350587845
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -2.99997110920184,
+            "steer_only": -2.676402305991039,
+            "combined": -4.423814861250057,
+            "steering_change_without_brake": -2.3127645636877414,
+            "steering_change_with_brake": -1.4238437520482172,
+            "interaction": 0.8889208116395242
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -2.9999716818504347,
+            "steer_only": -2.9892377519569315,
+            "combined": -4.730073181623859,
+            "steering_change_without_brake": -2.6255994178627873,
+            "steering_change_with_brake": -1.7301014997734243,
+            "interaction": 0.895497918089363
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -5.999984018602844,
+            "steer_only": -2.676402305991039,
+            "combined": -6.449321996413002,
+            "steering_change_without_brake": -2.3127645636877414,
+            "steering_change_with_brake": -0.44933797781015805,
+            "interaction": 1.8634265858775834
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -5.999984570988394,
+            "steer_only": -2.9892377519569315,
+            "combined": -6.743129856165011,
+            "steering_change_without_brake": -2.6255994178627873,
+            "steering_change_with_brake": -0.7431452851766167,
+            "interaction": 1.8824541326861706
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -2.99997110920184,
+            "steer_only": -2.676121576008774,
+            "combined": -4.423200666585867,
+            "steering_change_without_brake": -2.3124838337054765,
+            "steering_change_with_brake": -1.423229557384027,
+            "interaction": 0.8892542763214495
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -2.9999716818504347,
+            "steer_only": -2.9897256626241973,
+            "combined": -4.7301192150985685,
+            "steering_change_without_brake": -2.626087328530053,
+            "steering_change_with_brake": -1.7301475332481338,
+            "interaction": 0.8959397952819192
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 3.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.3636377423032977,
+            "brake_only": -5.999984018602844,
+            "steer_only": -2.676121576008774,
+            "combined": -6.448162809173894,
+            "steering_change_without_brake": -2.3124838337054765,
+            "steering_change_with_brake": -0.4481787905710499,
+            "interaction": 1.8643050431344266
+          },
+          "projected_long_accel": {
+            "coast": -0.3636383340941443,
+            "brake_only": -5.999984570988394,
+            "steer_only": -2.9897256626241973,
+            "combined": -6.742515722732571,
+            "steering_change_without_brake": -2.626087328530053,
+            "steering_change_with_brake": -0.7425311517441768,
+            "interaction": 1.8835561767858762
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -2.999998744230421,
+            "steer_only": -1.3000459789830643,
+            "combined": -3.309231153677157,
+            "steering_change_without_brake": -0.9364175197859481,
+            "steering_change_with_brake": -0.3092324094467358,
+            "interaction": 0.6271851103392123
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -2.9999993943274803,
+            "steer_only": -1.5342779595093878,
+            "combined": -3.5428295401115646,
+            "steering_change_without_brake": -1.1706488267137438,
+            "steering_change_with_brake": -0.5428301457840843,
+            "interaction": 0.6278186809296595
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": -0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -6.000019135415213,
+            "steer_only": -1.3000459789830643,
+            "combined": -5.640186511751946,
+            "steering_change_without_brake": -0.9364175197859481,
+            "steering_change_with_brake": 0.3598326236632676,
+            "interaction": 1.2962501434492157
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -6.000019758921631,
+            "steer_only": -1.5342779595093878,
+            "combined": -5.8690257616621935,
+            "steering_change_without_brake": -1.1706488267137438,
+            "steering_change_with_brake": 0.13099399725943783,
+            "interaction": 1.3016428239731817
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -2.999998744230421,
+            "steer_only": -1.300152048786476,
+            "combined": -3.307905602913639,
+            "steering_change_without_brake": -0.9365235895893598,
+            "steering_change_with_brake": -0.3079068586832179,
+            "interaction": 0.6286167309061419
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -2.9999993943274803,
+            "steer_only": -1.5350681850964363,
+            "combined": -3.5421230199633635,
+            "steering_change_without_brake": -1.1714390523007923,
+            "steering_change_with_brake": -0.5421236256358832,
+            "interaction": 0.629315426664909
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": 0.35,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -6.000019135415213,
+            "steer_only": -1.300152048786476,
+            "combined": -5.636900305460104,
+            "steering_change_without_brake": -0.9365235895893598,
+            "steering_change_with_brake": 0.36311882995510913,
+            "interaction": 1.299642419544469
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -6.000019758921631,
+            "steer_only": -1.5350681850964363,
+            "combined": -5.866300842537932,
+            "steering_change_without_brake": -1.1714390523007923,
+            "steering_change_with_brake": 0.1337189163836996,
+            "interaction": 1.3051579686844919
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -2.999998744230421,
+            "steer_only": -2.779605235822933,
+            "combined": -4.3355570883265315,
+            "steering_change_without_brake": -2.4159767766258167,
+            "steering_change_with_brake": -1.3355583440961105,
+            "interaction": 1.0804184325297062
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -2.9999993943274803,
+            "steer_only": -2.9653416496518816,
+            "combined": -4.521001280991678,
+            "steering_change_without_brake": -2.601712516856238,
+            "steering_change_with_brake": -1.5210018866641977,
+            "interaction": 1.08071063019204
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": -0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -6.000019135415213,
+            "steer_only": -2.779605235822933,
+            "combined": -6.118567466782805,
+            "steering_change_without_brake": -2.4159767766258167,
+            "steering_change_with_brake": -0.11854833136759169,
+            "interaction": 2.297428445258225
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -6.000019758921631,
+            "steer_only": -2.9653416496518816,
+            "combined": -6.302844343548698,
+            "steering_change_without_brake": -2.601712516856238,
+            "steering_change_with_brake": -0.30282458462706696,
+            "interaction": 2.298887932229171
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -3.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -2.999998744230421,
+            "steer_only": -2.7795232756842836,
+            "combined": -4.335332915670671,
+            "steering_change_without_brake": -2.4158948164871674,
+            "steering_change_with_brake": -1.33533417144025,
+            "interaction": 1.0805606450469174
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -2.9999993943274803,
+            "steer_only": -2.965876761844184,
+            "combined": -4.521325019834496,
+            "steering_change_without_brake": -2.6022476290485397,
+            "steering_change_with_brake": -1.5213256255070156,
+            "interaction": 1.0809220035415243
+          }
+        },
+        {
+          "id": "5cf08fc5e8599bdb",
+          "speed": 5.0,
+          "steering": 0.8,
+          "brake_request": -6.0,
+          "valid": true,
+          "speed_accel": {
+            "coast": -0.36362845919711617,
+            "brake_only": -6.000019135415213,
+            "steer_only": -2.7795232756842836,
+            "combined": -6.118202750403023,
+            "steering_change_without_brake": -2.4158948164871674,
+            "steering_change_with_brake": -0.11818361498781016,
+            "interaction": 2.2977112014993573
+          },
+          "projected_long_accel": {
+            "coast": -0.363629132795644,
+            "brake_only": -6.000019758921631,
+            "steer_only": -2.965876761844184,
+            "combined": -6.302947268406143,
+            "steering_change_without_brake": -2.6022476290485397,
+            "steering_change_with_brake": -0.30292750948451186,
+            "interaction": 2.299320119564028
+          }
+        }
+      ]
+    }
+  ]
+}

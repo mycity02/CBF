@@ -1,0 +1,73 @@
+{
+  "scope": "same pedal, same state, first 0.1s only",
+  "cases": [
+    {
+      "batch": 2,
+      "index": 29,
+      "arm": "calibrated_td3",
+      "step": 1,
+      "condition": "actual",
+      "action": [
+        -0.9936967492103577,
+        -0.3057134449481964
+      ],
+      "requested_accel": -6.0,
+      "v0": 1.8934459638518992,
+      "projected_accel": -10.209576322442366,
+      "speed_delta_accel": -9.485787594964622,
+      "contact": false,
+      "out": false
+    },
+    {
+      "batch": 2,
+      "index": 29,
+      "arm": "calibrated_td3",
+      "step": 1,
+      "condition": "zero",
+      "action": [
+        0.0,
+        -0.3057134449481964
+      ],
+      "requested_accel": -6.0,
+      "v0": 1.8934459638518992,
+      "projected_accel": -6.558790578865052,
+      "speed_delta_accel": -6.55885447784895,
+      "contact": false,
+      "out": false
+    },
+    {
+      "batch": 5,
+      "index": 13,
+      "arm": "calibrated_rta",
+      "step": 10,
+      "condition": "actual",
+      "action": [
+        -0.7961664795875549,
+        -0.29404789209365845
+      ],
+      "requested_accel": -6.0,
+      "v0": 2.947862567854746,
+      "projected_accel": -7.335682201691142,
+      "speed_delta_accel": -6.737648985589364,
+      "contact": false,
+      "out": false
+    },
+    {
+      "batch": 5,
+      "index": 13,
+      "arm": "calibrated_rta",
+      "step": 10,
+      "condition": "zero",
+      "action": [
+        0.0,
+        -0.29404789209365845
+      ],
+      "requested_accel": -6.0,
+      "v0": 2.9478628081142966,
+      "projected_accel": -5.987730943431694,
+      "speed_delta_accel": -6.042295596753662,
+      "contact": false,
+      "out": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "step": 30,
+  "id": "5bc7f7be79b54770",
+  "anchor": "replay previous restricted TD3 controls up to step 29; hold pedal fixed",
+  "rows": [
+    {
+      "early": false,
+      "previous_steering": -0.10183042287826538,
+      "steering": -0.9690026044845581,
+      "pedal": -0.9961162209510803,
+      "position_before": [
+        1.1227614879608154,
+        5.760013103485107
+      ],
+      "velocity_before": [
+        1.4126837253570557,
+        5.096033096313477
+      ],
+      "heading_before": 1.3279273871038164,
+      "speed_before": 5.288216015501921,
+      "speed_after": 4.687666378050838,
+      "speed_accel": -6.00549637451083,
+      "projected_long_accel": -6.27373225087093,
+      "projected_lateral_accel": -3.734143520415633,
+      "yaw_rate": -0.14650781525825884,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "early": true,
+      "previous_steering": -0.10183042287826538,
+      "steering": -0.2518304228782654,
+      "pedal": -0.9961162209510803,
+      "position_before": [
+        1.1227614879608154,
+        5.760012626647949
+      ],
+      "velocity_before": [
+        1.4126837253570557,
+        5.096033096313477
+      ],
+      "heading_before": 1.3279273871038164,
+      "speed_before": 5.288216015501921,
+      "speed_after": 4.733738247461538,
+      "speed_accel": -5.544777680403827,
+      "projected_long_accel": -5.758074349126842,
+      "projected_lateral_accel": -3.237764156213212,
+      "yaw_rate": -0.15452909001400172,
+      "vehicle_contacts": [],
+      "invalid": false,
+      "out_of_road": false,
+      "terminated": false,
+      "truncated": false
+    }
+  ]
+}

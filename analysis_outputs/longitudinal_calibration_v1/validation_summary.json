@@ -1,0 +1,274 @@
+{
+  "calibration_sha256": "f8dd8a8bf1f46540039741ae7d15526ae3ca5617bac8cb3ba4fc919c13df83de",
+  "validation_scene_count": 6,
+  "threshold_is_diagnostic_not_physical_bound": true,
+  "limits": [
+    -6.0,
+    3.0
+  ],
+  "required_steady_count": 192,
+  "steady_gate": {
+    "mae": 0.25,
+    "p95_abs_error": 0.5,
+    "max_abs_error": 1.0
+  },
+  "steady_gate_passed": true,
+  "old_linear_model_on_same_heldout_pedals": {
+    "n": 192,
+    "bias": -1.3388220617622058,
+    "mae": 1.3599331248837891,
+    "p95_abs_error": 4.851269561914598,
+    "max_abs_error": 4.888905359624952
+  },
+  "calibrated_tracking": {
+    "steady": {
+      "n": 192,
+      "bias": -0.045459025816935776,
+      "mae": 0.045482913414508296,
+      "p95_abs_error": 0.3636405730579151,
+      "max_abs_error": 0.3637354895963796
+    },
+    "near_stop": {
+      "n": 48,
+      "bias": -0.0909067514707132,
+      "mae": 0.09091458874749812,
+      "p95_abs_error": 0.3636377925961772,
+      "max_abs_error": 0.36363960021407293
+    },
+    "command_sequence": {
+      "n": 116,
+      "bias": -0.0031504709121184834,
+      "mae": 0.23989453597227822,
+      "p95_abs_error": 0.623557064703876,
+      "max_abs_error": 0.6308148330100973
+    }
+  },
+  "by_request": {
+    "-6.0": {
+      "n": 24,
+      "bias": 1.3610313224628653e-05,
+      "mae": 2.3825393838309655e-05,
+      "p95_abs_error": 4.8705489308353826e-05,
+      "max_abs_error": 5.0696338082190096e-05,
+      "achieved_range": [
+        -6.000044334384018,
+        -5.999949303661918
+      ],
+      "clipped_cases": 0
+    },
+    "-4.8": {
+      "n": 24,
+      "bias": 3.662685835144804e-06,
+      "mae": 3.241526066618169e-05,
+      "p95_abs_error": 7.494544673347645e-05,
+      "max_abs_error": 9.768371163065837e-05,
+      "achieved_range": [
+        -4.8000976837116305,
+        -4.799938180344441
+      ],
+      "clipped_cases": 0
+    },
+    "-2.2": {
+      "n": 24,
+      "bias": 3.25355644313167e-06,
+      "mae": 2.8303379096224674e-05,
+      "p95_abs_error": 6.79408256072378e-05,
+      "max_abs_error": 8.88049926812684e-05,
+      "achieved_range": [
+        -2.2000888049926814,
+        -2.1999386452677427
+      ],
+      "clipped_cases": 0
+    },
+    "-0.6": {
+      "n": 24,
+      "bias": -7.888986111130128e-06,
+      "mae": 3.1296434247300255e-05,
+      "p95_abs_error": 7.874310542282936e-05,
+      "max_abs_error": 9.75239794925864e-05,
+      "achieved_range": [
+        -0.6000975239794926,
+        -0.5999210540496058
+      ],
+      "clipped_cases": 0
+    },
+    "0.0": {
+      "n": 24,
+      "bias": -0.36364217257056736,
+      "mae": 0.36364217257056736,
+      "p95_abs_error": 0.36372839412626057,
+      "max_abs_error": 0.3637354895963796,
+      "achieved_range": [
+        -0.3637354895963796,
+        -0.3635570673197641
+      ],
+      "clipped_cases": 0
+    },
+    "1.2": {
+      "n": 24,
+      "bias": -1.5198994478364073e-05,
+      "mae": 3.5966779410867566e-05,
+      "p95_abs_error": 0.00010292110690734987,
+      "max_abs_error": 0.00012470340261638846,
+      "achieved_range": [
+        1.1998752965973836,
+        1.2000912340278092
+      ],
+      "clipped_cases": 0
+    },
+    "2.6": {
+      "n": 24,
+      "bias": -2.487772714776515e-05,
+      "mae": 3.871837222594691e-05,
+      "p95_abs_error": 0.00010391125067910066,
+      "max_abs_error": 0.00012465046699938753,
+      "achieved_range": [
+        2.5998753495330007,
+        2.6000636324624082
+      ],
+      "clipped_cases": 0
+    },
+    "3.0": {
+      "n": 24,
+      "bias": -2.5948126844976827e-06,
+      "mae": 3.060912601426935e-05,
+      "p95_abs_error": 7.521891125783498e-05,
+      "max_abs_error": 9.065448147094202e-05,
+      "achieved_range": [
+        2.7729421280987987,
+        3.0000658895283294
+      ],
+      "clipped_cases": 12
+    }
+  },
+  "by_scene": {
+    "27bfff9e8b02a6eb": {
+      "n": 32,
+      "bias": -0.045460262150047115,
+      "mae": 0.04548056526476767,
+      "p95_abs_error": 0.3636321474714783,
+      "max_abs_error": 0.3636507456436
+    },
+    "44bfc686a91f5fbe": {
+      "n": 32,
+      "bias": -0.04544690376493955,
+      "mae": 0.04547433299594304,
+      "p95_abs_error": 0.3636244626662455,
+      "max_abs_error": 0.3636386667359104
+    },
+    "5b72b3944626f21f": {
+      "n": 32,
+      "bias": -0.045473533592715776,
+      "mae": 0.045485259833845125,
+      "p95_abs_error": 0.36360970674854387,
+      "max_abs_error": 0.36365501821605584
+    },
+    "5ce8759c580c6e55": {
+      "n": 32,
+      "bias": -0.04546044095708199,
+      "mae": 0.045477021134759245,
+      "p95_abs_error": 0.3636331278312098,
+      "max_abs_error": 0.36365151157942144
+    },
+    "681149cbfdbbf010": {
+      "n": 32,
+      "bias": -0.04546713834845022,
+      "mae": 0.045497483630199335,
+      "p95_abs_error": 0.36368097463011795,
+      "max_abs_error": 0.3637354895963796
+    },
+    "ecc94d4699af46b9": {
+      "n": 32,
+      "bias": -0.04544587608837998,
+      "mae": 0.0454828176275354,
+      "p95_abs_error": 0.36368111465225716,
+      "max_abs_error": 0.3636958694982617
+    }
+  },
+  "excluded_records": [
+    {
+      "batch": 2,
+      "index": 59,
+      "scenario_id": "5b72b3944626f21f",
+      "kind": "command_sequence",
+      "initial_speed": 7.5,
+      "requested_accel": 0.0,
+      "effective_target": 0.0,
+      "clipping": null,
+      "pedal": 0.0,
+      "steering": -0.12,
+      "before_speed": 6.643326494789693,
+      "after_speed": 6.5976268618331995,
+      "measured_accel": -0.45699632956493375,
+      "reason": "measurement contact/termination"
+    },
+    {
+      "batch": 2,
+      "index": 64,
+      "scenario_id": "44bfc686a91f5fbe",
+      "kind": "command_sequence",
+      "initial_speed": 7.5,
+      "requested_accel": -2.2,
+      "effective_target": -2.2,
+      "clipping": null,
+      "pedal": -0.067900403590168,
+      "steering": -0.12,
+      "before_speed": 6.864868366691953,
+      "after_speed": 6.634455055534456,
+      "measured_accel": -2.3041331115749664,
+      "reason": "measurement contact/termination"
+    },
+    {
+      "batch": 2,
+      "index": 64,
+      "scenario_id": "44bfc686a91f5fbe",
+      "kind": "command_sequence",
+      "initial_speed": 7.5,
+      "requested_accel": 0.0,
+      "effective_target": 0.0,
+      "clipping": null,
+      "pedal": 0.0,
+      "steering": 0.12,
+      "before_speed": 6.636604024564692,
+      "after_speed": 6.590589138053443,
+      "measured_accel": -0.46014886511248854,
+      "reason": "measurement contact/termination"
+    },
+    {
+      "batch": 4,
+      "index": 60,
+      "scenario_id": "ecc94d4699af46b9",
+      "kind": "command_sequence",
+      "initial_speed": 7.5,
+      "requested_accel": 1.2,
+      "effective_target": 1.2,
+      "clipping": null,
+      "pedal": 0.4327516401475712,
+      "steering": -0.12,
+      "before_speed": 6.606195364023448,
+      "after_speed": 6.716556727065886,
+      "measured_accel": 1.1036136304243804,
+      "reason": "measurement contact/termination"
+    },
+    {
+      "batch": 4,
+      "index": 60,
+      "scenario_id": "ecc94d4699af46b9",
+      "kind": "command_sequence",
+      "initial_speed": 7.5,
+      "requested_accel": 0.0,
+      "effective_target": 0.0,
+      "clipping": null,
+      "pedal": 0.0,
+      "steering": 0.12,
+      "before_speed": 6.636602473703358,
+      "after_speed": 6.5905871605474315,
+      "measured_accel": -0.4601531315592666,
+      "reason": "measurement contact/termination"
+    }
+  ],
+  "verification_reports_sha256": {
+    "verify_b02.json": "e0f7913e16925e5cb692337725b374cc3bcdebc1161c4be14b0af2a20941a605",
+    "verify_b04.json": "f545f2bd87b60a5af7539d89cb2173070cb52dec44cfd461c7de131a89a60c90"
+  }
+}

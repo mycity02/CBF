@@ -1,0 +1,5338 @@
+{
+  "n": 100,
+  "timing_comparison_valid": false,
+  "metrics": {
+    "hocbf_qp_longitudinal_rear_no_fsm": {
+      "count": 100,
+      "reward": 60.329308982496286,
+      "completion": 0.8760559437856944,
+      "collisions": 4,
+      "collision_rate": 0.04,
+      "final_frame_collisions": 1,
+      "final_frame_collision_rate": 0.01,
+      "road_events": 12,
+      "road_event_rate": 0.12,
+      "arrivals": 83,
+      "arrival_rate": 0.83,
+      "clean_arrivals": 81,
+      "clean_arrival_rate": 0.81,
+      "average_episode_steps": 55.88,
+      "average_speed_mps": 11.215695703858568,
+      "termination_counts": {
+        "road_violation": 12,
+        "success": 83,
+        "timeout_or_other": 5
+      },
+      "rear": 3,
+      "front": 1,
+      "side": 0,
+      "front_or_side": 1,
+      "collision": 4,
+      "out": 12,
+      "arrive": 83,
+      "clean": 81,
+      "steps": 5588,
+      "infeasible_steps": 656,
+      "transitions": 0,
+      "rta_mode_counts": {
+        "nominal": 5588
+      },
+      "rta_action_guard_counts": {
+        "passed": 4014,
+        "corrected": 960,
+        "primary_infeasible": 614
+      },
+      "rta_fallback_counts": {
+        "inactive": 573,
+        "none": 3271,
+        "action_guard": 955,
+        "action_guard_primary_infeasible+relaxed_vehicle": 299,
+        "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+        "action_guard_primary_infeasible+mandatory_infeasible": 38,
+        "relaxed_vehicle": 20,
+        "action_guard+relaxed_rear": 5,
+        "directed_road_recovery": 133,
+        "action_guard_primary_infeasible+low_speed_road_recovery": 48,
+        "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 17,
+        "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 21,
+        "directed_road_recovery+relaxed_vehicle": 17,
+        "action_guard_primary_infeasible": 22,
+        "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24
+      }
+    },
+    "hocbf_qp_no_fsm": {
+      "count": 100,
+      "reward": 60.4227639520162,
+      "completion": 0.8766146027299668,
+      "collisions": 5,
+      "collision_rate": 0.05,
+      "final_frame_collisions": 1,
+      "final_frame_collision_rate": 0.01,
+      "road_events": 12,
+      "road_event_rate": 0.12,
+      "arrivals": 83,
+      "arrival_rate": 0.83,
+      "clean_arrivals": 81,
+      "clean_arrival_rate": 0.81,
+      "average_episode_steps": 56.04,
+      "average_speed_mps": 11.185756644160081,
+      "termination_counts": {
+        "road_violation": 12,
+        "success": 83,
+        "timeout_or_other": 4,
+        "collision": 1
+      },
+      "rear": 4,
+      "front": 1,
+      "side": 0,
+      "front_or_side": 1,
+      "collision": 5,
+      "out": 12,
+      "arrive": 83,
+      "clean": 81,
+      "steps": 5604,
+      "infeasible_steps": 676,
+      "transitions": 0,
+      "rta_mode_counts": {
+        "nominal": 5604
+      },
+      "rta_action_guard_counts": {
+        "passed": 4033,
+        "corrected": 954,
+        "primary_infeasible": 617
+      },
+      "rta_fallback_counts": {
+        "inactive": 582,
+        "none": 3267,
+        "action_guard": 948,
+        "action_guard_primary_infeasible+relaxed_vehicle": 309,
+        "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+        "action_guard_primary_infeasible+mandatory_infeasible": 38,
+        "relaxed_vehicle": 31,
+        "directed_road_recovery": 131,
+        "action_guard_primary_infeasible+low_speed_road_recovery": 48,
+        "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 11,
+        "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 21,
+        "directed_road_recovery+relaxed_vehicle": 22,
+        "action_guard_primary_infeasible": 21,
+        "action_guard+relaxed_rear": 6,
+        "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24
+      }
+    },
+    "fsm_hocbf_qp_no_escape_reference": {
+      "count": 100,
+      "reward": 60.30603521360435,
+      "completion": 0.8762841078438995,
+      "collisions": 4,
+      "collision_rate": 0.04,
+      "final_frame_collisions": 0,
+      "final_frame_collision_rate": 0.0,
+      "road_events": 12,
+      "road_event_rate": 0.12,
+      "arrivals": 82,
+      "arrival_rate": 0.82,
+      "clean_arrivals": 82,
+      "clean_arrival_rate": 0.82,
+      "average_episode_steps": 56.53,
+      "average_speed_mps": 11.081819107044845,
+      "termination_counts": {
+        "road_violation": 12,
+        "success": 82,
+        "timeout_or_other": 4,
+        "collision": 2
+      },
+      "rear": 3,
+      "front": 1,
+      "side": 0,
+      "front_or_side": 1,
+      "collision": 4,
+      "out": 12,
+      "arrive": 82,
+      "clean": 82,
+      "steps": 5653,
+      "infeasible_steps": 656,
+      "transitions": 252,
+      "rta_mode_counts": {
+        "nominal": 3253,
+        "brake": 1664,
+        "escape_right": 205,
+        "recovery": 313,
+        "escape_left": 218
+      },
+      "rta_action_guard_counts": {
+        "passed": 4053,
+        "corrected": 1018,
+        "primary_infeasible": 582
+      },
+      "rta_fallback_counts": {
+        "inactive": 514,
+        "none": 3348,
+        "action_guard": 1004,
+        "action_guard_primary_infeasible+relaxed_vehicle": 272,
+        "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+        "action_guard_primary_infeasible+mandatory_infeasible": 38,
+        "relaxed_vehicle": 38,
+        "action_guard+relaxed_rear": 14,
+        "directed_road_recovery": 131,
+        "action_guard_primary_infeasible+low_speed_road_recovery": 48,
+        "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 11,
+        "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 21,
+        "directed_road_recovery+relaxed_vehicle": 22,
+        "action_guard_primary_infeasible": 23,
+        "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24
+      }
+    },
+    "fsm_hocbf_qp": {
+      "count": 100,
+      "reward": 60.892776632920466,
+      "completion": 0.8789392865214455,
+      "collisions": 4,
+      "collision_rate": 0.04,
+      "final_frame_collisions": 0,
+      "final_frame_collision_rate": 0.0,
+      "road_events": 11,
+      "road_event_rate": 0.11,
+      "arrivals": 83,
+      "arrival_rate": 0.83,
+      "clean_arrivals": 82,
+      "clean_arrival_rate": 0.82,
+      "average_episode_steps": 56.71,
+      "average_speed_mps": 11.125033343822908,
+      "termination_counts": {
+        "road_violation": 11,
+        "success": 83,
+        "timeout_or_other": 4,
+        "collision": 2
+      },
+      "rear": 3,
+      "front": 1,
+      "side": 0,
+      "front_or_side": 1,
+      "collision": 4,
+      "out": 11,
+      "arrive": 83,
+      "clean": 82,
+      "steps": 5671,
+      "infeasible_steps": 638,
+      "transitions": 250,
+      "rta_mode_counts": {
+        "nominal": 3286,
+        "brake": 1594,
+        "escape_right": 193,
+        "recovery": 343,
+        "escape_left": 255
+      },
+      "rta_action_guard_counts": {
+        "passed": 4117,
+        "corrected": 990,
+        "primary_infeasible": 564
+      },
+      "rta_fallback_counts": {
+        "inactive": 521,
+        "none": 3410,
+        "action_guard": 976,
+        "action_guard_primary_infeasible+relaxed_vehicle": 283,
+        "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+        "action_guard_primary_infeasible+mandatory_infeasible": 37,
+        "relaxed_vehicle": 38,
+        "action_guard+relaxed_rear": 14,
+        "action_guard_primary_infeasible": 26,
+        "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 4,
+        "directed_road_recovery": 126,
+        "directed_road_recovery+relaxed_vehicle": 22,
+        "action_guard_primary_infeasible+low_speed_road_recovery": 27,
+        "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24,
+        "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 18
+      }
+    }
+  },
+  "applied": {
+    "hocbf_qp_longitudinal_rear_no_fsm": {
+      "steps": 131,
+      "scenes": 12
+    },
+    "fsm_hocbf_qp_no_escape_reference": {
+      "steps": 423,
+      "scenes": 33
+    }
+  },
+  "pairs": [
+    {
+      "left": "hocbf_qp_longitudinal_rear_no_fsm",
+      "right": "hocbf_qp_no_fsm",
+      "outcomes": {
+        "rear": {
+          "left_only": 0,
+          "right_only": 1,
+          "both": 3,
+          "neither": 96,
+          "exact_mcnemar_p": 1.0
+        },
+        "front": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 1,
+          "neither": 99,
+          "exact_mcnemar_p": 1.0
+        },
+        "side": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 0,
+          "neither": 100,
+          "exact_mcnemar_p": 1.0
+        },
+        "front_or_side": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 1,
+          "neither": 99,
+          "exact_mcnemar_p": 1.0
+        },
+        "collision": {
+          "left_only": 0,
+          "right_only": 1,
+          "both": 4,
+          "neither": 95,
+          "exact_mcnemar_p": 1.0
+        },
+        "out": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 12,
+          "neither": 88,
+          "exact_mcnemar_p": 1.0
+        },
+        "arrive": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 83,
+          "neither": 17,
+          "exact_mcnemar_p": 1.0
+        },
+        "clean": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 81,
+          "neither": 19,
+          "exact_mcnemar_p": 1.0
+        }
+      },
+      "changed_rear": [
+        {
+          "batch": 1,
+          "index": 66,
+          "scenario_id": "9b11afea26d5b1f0",
+          "left": {
+            "rear": false,
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "collision": false,
+            "out": false,
+            "arrive": false,
+            "clean": false
+          },
+          "right": {
+            "rear": true,
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "collision": true,
+            "out": false,
+            "arrive": false,
+            "clean": false
+          }
+        }
+      ],
+      "avoided_rear_by_right": 0,
+      "avoided_rear_and_clean_by_right": 0,
+      "avoided_rear_with_other_collision_by_right": 0
+    },
+    {
+      "left": "fsm_hocbf_qp_no_escape_reference",
+      "right": "fsm_hocbf_qp",
+      "outcomes": {
+        "rear": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 3,
+          "neither": 97,
+          "exact_mcnemar_p": 1.0
+        },
+        "front": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 1,
+          "neither": 99,
+          "exact_mcnemar_p": 1.0
+        },
+        "side": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 0,
+          "neither": 100,
+          "exact_mcnemar_p": 1.0
+        },
+        "front_or_side": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 1,
+          "neither": 99,
+          "exact_mcnemar_p": 1.0
+        },
+        "collision": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 4,
+          "neither": 96,
+          "exact_mcnemar_p": 1.0
+        },
+        "out": {
+          "left_only": 1,
+          "right_only": 0,
+          "both": 11,
+          "neither": 88,
+          "exact_mcnemar_p": 1.0
+        },
+        "arrive": {
+          "left_only": 0,
+          "right_only": 1,
+          "both": 82,
+          "neither": 17,
+          "exact_mcnemar_p": 1.0
+        },
+        "clean": {
+          "left_only": 0,
+          "right_only": 0,
+          "both": 82,
+          "neither": 18,
+          "exact_mcnemar_p": 1.0
+        }
+      },
+      "changed_rear": [],
+      "avoided_rear_by_right": 0,
+      "avoided_rear_and_clean_by_right": 0,
+      "avoided_rear_with_other_collision_by_right": 0
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "sha256": {
+        "fsm_hocbf_qp": "98792b49a81bccc1be6b3e3efc43df30cb46f98e240eecfcd4e14e723b0f1f9b",
+        "hocbf_qp_no_fsm": "b12e48941352aa46d6cd7082b858fca4b2168ead212362e3660ecc73bf2ba7c9",
+        "hocbf_qp_longitudinal_rear_no_fsm": "218eb3836eb051bc63f94f5a3dad2c8139bea00a04caaa09c4f9fc72a255b2cd",
+        "fsm_hocbf_qp_no_escape_reference": "d11fa89b2c97674a2ff91dd7a6307e40a1362f8a6b4ae61b8b9c6496f7ddd18d"
+      },
+      "manifest_sha256": "74e86252642bb1dce1ce46710c076a8583bd1efe1206b53bfcb52a4a1142d4e6",
+      "metrics": {
+        "fsm_hocbf_qp": {
+          "count": 100,
+          "reward": 60.892776632920466,
+          "completion": 0.8789392865214455,
+          "collisions": 4,
+          "collision_rate": 0.04,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0.0,
+          "road_events": 11,
+          "road_event_rate": 0.11,
+          "arrivals": 83,
+          "arrival_rate": 0.83,
+          "clean_arrivals": 82,
+          "clean_arrival_rate": 0.82,
+          "average_episode_steps": 56.71,
+          "average_speed_mps": 11.125033343822908,
+          "termination_counts": {
+            "road_violation": 11,
+            "success": 83,
+            "timeout_or_other": 4,
+            "collision": 2
+          },
+          "rear": 3,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "collision": 4,
+          "out": 11,
+          "arrive": 83,
+          "clean": 82,
+          "steps": 5671,
+          "infeasible_steps": 638,
+          "transitions": 250,
+          "rta_mode_counts": {
+            "nominal": 3286,
+            "brake": 1594,
+            "escape_right": 193,
+            "recovery": 343,
+            "escape_left": 255
+          },
+          "rta_action_guard_counts": {
+            "passed": 4117,
+            "corrected": 990,
+            "primary_infeasible": 564
+          },
+          "rta_fallback_counts": {
+            "inactive": 521,
+            "none": 3410,
+            "action_guard": 976,
+            "action_guard_primary_infeasible+relaxed_vehicle": 283,
+            "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+            "action_guard_primary_infeasible+mandatory_infeasible": 37,
+            "relaxed_vehicle": 38,
+            "action_guard+relaxed_rear": 14,
+            "action_guard_primary_infeasible": 26,
+            "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 4,
+            "directed_road_recovery": 126,
+            "directed_road_recovery+relaxed_vehicle": 22,
+            "action_guard_primary_infeasible+low_speed_road_recovery": 27,
+            "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24,
+            "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 18
+          }
+        },
+        "hocbf_qp_no_fsm": {
+          "count": 100,
+          "reward": 60.4227639520162,
+          "completion": 0.8766146027299668,
+          "collisions": 5,
+          "collision_rate": 0.05,
+          "final_frame_collisions": 1,
+          "final_frame_collision_rate": 0.01,
+          "road_events": 12,
+          "road_event_rate": 0.12,
+          "arrivals": 83,
+          "arrival_rate": 0.83,
+          "clean_arrivals": 81,
+          "clean_arrival_rate": 0.81,
+          "average_episode_steps": 56.04,
+          "average_speed_mps": 11.185756644160081,
+          "termination_counts": {
+            "road_violation": 12,
+            "success": 83,
+            "timeout_or_other": 4,
+            "collision": 1
+          },
+          "rear": 4,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "collision": 5,
+          "out": 12,
+          "arrive": 83,
+          "clean": 81,
+          "steps": 5604,
+          "infeasible_steps": 676,
+          "transitions": 0,
+          "rta_mode_counts": {
+            "nominal": 5604
+          },
+          "rta_action_guard_counts": {
+            "passed": 4033,
+            "corrected": 954,
+            "primary_infeasible": 617
+          },
+          "rta_fallback_counts": {
+            "inactive": 582,
+            "none": 3267,
+            "action_guard": 948,
+            "action_guard_primary_infeasible+relaxed_vehicle": 309,
+            "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+            "action_guard_primary_infeasible+mandatory_infeasible": 38,
+            "relaxed_vehicle": 31,
+            "directed_road_recovery": 131,
+            "action_guard_primary_infeasible+low_speed_road_recovery": 48,
+            "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 11,
+            "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 21,
+            "directed_road_recovery+relaxed_vehicle": 22,
+            "action_guard_primary_infeasible": 21,
+            "action_guard+relaxed_rear": 6,
+            "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24
+          }
+        },
+        "hocbf_qp_longitudinal_rear_no_fsm": {
+          "count": 100,
+          "reward": 60.329308982496286,
+          "completion": 0.8760559437856944,
+          "collisions": 4,
+          "collision_rate": 0.04,
+          "final_frame_collisions": 1,
+          "final_frame_collision_rate": 0.01,
+          "road_events": 12,
+          "road_event_rate": 0.12,
+          "arrivals": 83,
+          "arrival_rate": 0.83,
+          "clean_arrivals": 81,
+          "clean_arrival_rate": 0.81,
+          "average_episode_steps": 55.88,
+          "average_speed_mps": 11.215695703858568,
+          "termination_counts": {
+            "road_violation": 12,
+            "success": 83,
+            "timeout_or_other": 5
+          },
+          "rear": 3,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "collision": 4,
+          "out": 12,
+          "arrive": 83,
+          "clean": 81,
+          "steps": 5588,
+          "infeasible_steps": 656,
+          "transitions": 0,
+          "rta_mode_counts": {
+            "nominal": 5588
+          },
+          "rta_action_guard_counts": {
+            "passed": 4014,
+            "corrected": 960,
+            "primary_infeasible": 614
+          },
+          "rta_fallback_counts": {
+            "inactive": 573,
+            "none": 3271,
+            "action_guard": 955,
+            "action_guard_primary_infeasible+relaxed_vehicle": 299,
+            "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+            "action_guard_primary_infeasible+mandatory_infeasible": 38,
+            "relaxed_vehicle": 20,
+            "action_guard+relaxed_rear": 5,
+            "directed_road_recovery": 133,
+            "action_guard_primary_infeasible+low_speed_road_recovery": 48,
+            "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 17,
+            "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 21,
+            "directed_road_recovery+relaxed_vehicle": 17,
+            "action_guard_primary_infeasible": 22,
+            "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24
+          }
+        },
+        "fsm_hocbf_qp_no_escape_reference": {
+          "count": 100,
+          "reward": 60.30603521360435,
+          "completion": 0.8762841078438995,
+          "collisions": 4,
+          "collision_rate": 0.04,
+          "final_frame_collisions": 0,
+          "final_frame_collision_rate": 0.0,
+          "road_events": 12,
+          "road_event_rate": 0.12,
+          "arrivals": 82,
+          "arrival_rate": 0.82,
+          "clean_arrivals": 82,
+          "clean_arrival_rate": 0.82,
+          "average_episode_steps": 56.53,
+          "average_speed_mps": 11.081819107044845,
+          "termination_counts": {
+            "road_violation": 12,
+            "success": 82,
+            "timeout_or_other": 4,
+            "collision": 2
+          },
+          "rear": 3,
+          "front": 1,
+          "side": 0,
+          "front_or_side": 1,
+          "collision": 4,
+          "out": 12,
+          "arrive": 82,
+          "clean": 82,
+          "steps": 5653,
+          "infeasible_steps": 656,
+          "transitions": 252,
+          "rta_mode_counts": {
+            "nominal": 3253,
+            "brake": 1664,
+            "escape_right": 205,
+            "recovery": 313,
+            "escape_left": 218
+          },
+          "rta_action_guard_counts": {
+            "passed": 4053,
+            "corrected": 1018,
+            "primary_infeasible": 582
+          },
+          "rta_fallback_counts": {
+            "inactive": 514,
+            "none": 3348,
+            "action_guard": 1004,
+            "action_guard_primary_infeasible+relaxed_vehicle": 272,
+            "action_guard_primary_infeasible+road_recovery_fail_stop": 145,
+            "action_guard_primary_infeasible+mandatory_infeasible": 38,
+            "relaxed_vehicle": 38,
+            "action_guard+relaxed_rear": 14,
+            "directed_road_recovery": 131,
+            "action_guard_primary_infeasible+low_speed_road_recovery": 48,
+            "action_guard_primary_infeasible+directed_road_recovery+relaxed_vehicle": 11,
+            "action_guard_primary_infeasible+road_recovery_conflict+vehicle_mandatory_infeasible": 21,
+            "directed_road_recovery+relaxed_vehicle": 22,
+            "action_guard_primary_infeasible": 23,
+            "action_guard_primary_infeasible+road_recovery_conflict+relaxed_road": 24
+          }
+        }
+      },
+      "pairs": [
+        {
+          "left": "hocbf_qp_longitudinal_rear_no_fsm",
+          "right": "hocbf_qp_no_fsm",
+          "outcomes": {
+            "rear": {
+              "left_only": 0,
+              "right_only": 1,
+              "both": 3,
+              "neither": 96,
+              "exact_mcnemar_p": 1.0
+            },
+            "front": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 1,
+              "neither": 99,
+              "exact_mcnemar_p": 1.0
+            },
+            "side": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 0,
+              "neither": 100,
+              "exact_mcnemar_p": 1.0
+            },
+            "front_or_side": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 1,
+              "neither": 99,
+              "exact_mcnemar_p": 1.0
+            },
+            "collision": {
+              "left_only": 0,
+              "right_only": 1,
+              "both": 4,
+              "neither": 95,
+              "exact_mcnemar_p": 1.0
+            },
+            "out": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 12,
+              "neither": 88,
+              "exact_mcnemar_p": 1.0
+            },
+            "arrive": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 83,
+              "neither": 17,
+              "exact_mcnemar_p": 1.0
+            },
+            "clean": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 81,
+              "neither": 19,
+              "exact_mcnemar_p": 1.0
+            }
+          },
+          "changed_rear": [
+            {
+              "batch": 1,
+              "index": 66,
+              "scenario_id": "9b11afea26d5b1f0",
+              "left": {
+                "rear": false,
+                "front": false,
+                "side": false,
+                "front_or_side": false,
+                "collision": false,
+                "out": false,
+                "arrive": false,
+                "clean": false
+              },
+              "right": {
+                "rear": true,
+                "front": false,
+                "side": false,
+                "front_or_side": false,
+                "collision": true,
+                "out": false,
+                "arrive": false,
+                "clean": false
+              }
+            }
+          ],
+          "avoided_rear_by_right": 0,
+          "avoided_rear_and_clean_by_right": 0,
+          "avoided_rear_with_other_collision_by_right": 0
+        },
+        {
+          "left": "fsm_hocbf_qp_no_escape_reference",
+          "right": "fsm_hocbf_qp",
+          "outcomes": {
+            "rear": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 3,
+              "neither": 97,
+              "exact_mcnemar_p": 1.0
+            },
+            "front": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 1,
+              "neither": 99,
+              "exact_mcnemar_p": 1.0
+            },
+            "side": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 0,
+              "neither": 100,
+              "exact_mcnemar_p": 1.0
+            },
+            "front_or_side": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 1,
+              "neither": 99,
+              "exact_mcnemar_p": 1.0
+            },
+            "collision": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 4,
+              "neither": 96,
+              "exact_mcnemar_p": 1.0
+            },
+            "out": {
+              "left_only": 1,
+              "right_only": 0,
+              "both": 11,
+              "neither": 88,
+              "exact_mcnemar_p": 1.0
+            },
+            "arrive": {
+              "left_only": 0,
+              "right_only": 1,
+              "both": 82,
+              "neither": 17,
+              "exact_mcnemar_p": 1.0
+            },
+            "clean": {
+              "left_only": 0,
+              "right_only": 0,
+              "both": 82,
+              "neither": 18,
+              "exact_mcnemar_p": 1.0
+            }
+          },
+          "changed_rear": [],
+          "avoided_rear_by_right": 0,
+          "avoided_rear_and_clean_by_right": 0,
+          "avoided_rear_with_other_collision_by_right": 0
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "batch": 1,
+      "index": 0,
+      "scenario_id": "82458fc871885c26",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 1,
+      "scenario_id": "7da94fe48de52983",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 2,
+      "scenario_id": "cb45620d675cbc41",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 3,
+      "scenario_id": "1e270bb468365c68",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 4,
+      "scenario_id": "a407ed9371841522",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 5,
+      "scenario_id": "f05d834dff14b738",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 6,
+      "scenario_id": "96f07865ab232e9",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 7,
+      "scenario_id": "ab460ff9ff693bb7",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 8,
+      "scenario_id": "c89e910da49b40cc",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 9,
+      "scenario_id": "264572f9622c9cbe",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 10,
+      "scenario_id": "f9cc2d864dc6334a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 11,
+      "scenario_id": "ee77c0ffbb03fc1a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 12,
+      "scenario_id": "4242b07d95172bcb",
+      "fsm_hocbf_qp": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": true,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": true,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 13,
+      "scenario_id": "cf13631d5dd788ba",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 14,
+      "scenario_id": "2f95dba0e767f54a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 15,
+      "scenario_id": "c71d2c82ad2b7b02",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 16,
+      "scenario_id": "9d3c20e76ad5e9df",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 17,
+      "scenario_id": "f6014a5132f56fb4",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 18,
+      "scenario_id": "eb8dc96e92471166",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 19,
+      "scenario_id": "7d7c23395475a52b",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 20,
+      "scenario_id": "6cdfa1c30913f8e2",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 21,
+      "scenario_id": "481a48a3e86438bd",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 22,
+      "scenario_id": "a8462b37ed4b835c",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 23,
+      "scenario_id": "7bccd6431b9b63ef",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 24,
+      "scenario_id": "5bc7f7be79b54770",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": true,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": true,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 25,
+      "scenario_id": "afae9783684147da",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 26,
+      "scenario_id": "fd4d782ee5fbdd03",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": true,
+        "side": false,
+        "front_or_side": true,
+        "collision": true,
+        "out": false,
+        "arrive": true,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": true,
+        "side": false,
+        "front_or_side": true,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": true,
+        "side": false,
+        "front_or_side": true,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": true,
+        "side": false,
+        "front_or_side": true,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 27,
+      "scenario_id": "b760bb6a5244ce87",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 28,
+      "scenario_id": "ac0ff67a266fd40a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 29,
+      "scenario_id": "7f89b71cb24ea010",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 30,
+      "scenario_id": "b8a0095923799961",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 31,
+      "scenario_id": "1c8b13a8ef08a70d",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 32,
+      "scenario_id": "405c0ac63ebe301",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 33,
+      "scenario_id": "cda7384a9a03970e",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 34,
+      "scenario_id": "ce8c4fae246d25c0",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 35,
+      "scenario_id": "49ff1b3e73e8cf3b",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 36,
+      "scenario_id": "47763a29ac039954",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 37,
+      "scenario_id": "21b4ebedf0bc790a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 38,
+      "scenario_id": "ddec57ca63194043",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 39,
+      "scenario_id": "7090869f55db6f8b",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 40,
+      "scenario_id": "7af36acf5e6f74ab",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 41,
+      "scenario_id": "6503f6904ff04b3a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 42,
+      "scenario_id": "c4f5468269e82ea6",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 43,
+      "scenario_id": "6124545f41e86586",
+      "fsm_hocbf_qp": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 44,
+      "scenario_id": "2ebe7dc027716234",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 45,
+      "scenario_id": "40c54cc2e617d0b0",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 46,
+      "scenario_id": "1132830a185b0139",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 47,
+      "scenario_id": "a5a1bc337b59d45e",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 48,
+      "scenario_id": "40c9a67f94d9d381",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 49,
+      "scenario_id": "c7260a5044e2f044",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 50,
+      "scenario_id": "6f7c8085d2349995",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 51,
+      "scenario_id": "3bba22c6e511b539",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 52,
+      "scenario_id": "62f416405e5b3686",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 53,
+      "scenario_id": "fee47a70c7b35dfe",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 54,
+      "scenario_id": "d0d36542baef4c6e",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 55,
+      "scenario_id": "6dee516910b4ba00",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 56,
+      "scenario_id": "247d671c538196de",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 57,
+      "scenario_id": "d8dfe45111c030a0",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 58,
+      "scenario_id": "76828fb16725828f",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 59,
+      "scenario_id": "ac8bebcbb284fc33",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 60,
+      "scenario_id": "96d8dcd64d279ea4",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 61,
+      "scenario_id": "976357a186d0e070",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 62,
+      "scenario_id": "b25fa6694d8d955a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 63,
+      "scenario_id": "92dd33e1a25cff95",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 64,
+      "scenario_id": "76da8f0ee699b5d",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 65,
+      "scenario_id": "50c41409d717cb0c",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 66,
+      "scenario_id": "9b11afea26d5b1f0",
+      "fsm_hocbf_qp": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": true,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": true,
+        "out": false,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 67,
+      "scenario_id": "51467c7a61876eaa",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 68,
+      "scenario_id": "a703b569fb5e11bd",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 69,
+      "scenario_id": "4bcdc319265db635",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 70,
+      "scenario_id": "43bff84b2babac13",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 71,
+      "scenario_id": "45ce34ddfaddb9c2",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 72,
+      "scenario_id": "24adb7ceb89e1bf2",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 73,
+      "scenario_id": "9fe80e715ca0fde2",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 74,
+      "scenario_id": "4599ddfb73e2ef4c",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 75,
+      "scenario_id": "b28ad08f69e5fdb6",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 76,
+      "scenario_id": "f341005dd20abeda",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 77,
+      "scenario_id": "92f6932bc38edccb",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 78,
+      "scenario_id": "f898baf73c41edd5",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 79,
+      "scenario_id": "a411d8b2fe54c734",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 80,
+      "scenario_id": "23c27efd39f2e356",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 81,
+      "scenario_id": "eeb5e64cea94776a",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 82,
+      "scenario_id": "79ac9c78580b83e0",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 83,
+      "scenario_id": "77b6ad3c157cbafe",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 84,
+      "scenario_id": "91537c790e4269a3",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 85,
+      "scenario_id": "eb8c0422a20006fc",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 86,
+      "scenario_id": "7fe0c25673a503d5",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 87,
+      "scenario_id": "9b17d3fd0007ff95",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 88,
+      "scenario_id": "51f10c3af1c14eda",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": true,
+        "arrive": false,
+        "clean": false
+      }
+    },
+    {
+      "batch": 1,
+      "index": 89,
+      "scenario_id": "25b330872fe87f1d",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 90,
+      "scenario_id": "a5e200e4d6095857",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 91,
+      "scenario_id": "3ebc607a453e1c3",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 92,
+      "scenario_id": "fe27707b5f6b9014",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 93,
+      "scenario_id": "ec82d244d0158bfb",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 94,
+      "scenario_id": "9cc175f5a071ba57",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 95,
+      "scenario_id": "1d15411be307fc1c",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 96,
+      "scenario_id": "d5a3c225f86d326f",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 97,
+      "scenario_id": "f84a2f5b8cadd8ee",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 98,
+      "scenario_id": "c37ccdcf4eca8dd",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    },
+    {
+      "batch": 1,
+      "index": 99,
+      "scenario_id": "8d6051a8c95484d4",
+      "fsm_hocbf_qp": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "hocbf_qp_longitudinal_rear_no_fsm": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      },
+      "fsm_hocbf_qp_no_escape_reference": {
+        "rear": false,
+        "front": false,
+        "side": false,
+        "front_or_side": false,
+        "collision": false,
+        "out": false,
+        "arrive": true,
+        "clean": true
+      }
+    }
+  ]
+}

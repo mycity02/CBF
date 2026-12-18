@@ -1,0 +1,143 @@
+{
+  "scope": "nine diagnostic scenarios, not representative",
+  "stats": {
+    "calibrated_td3": {
+      "n": 9,
+      "rear": 4,
+      "frontside": 3,
+      "out": 6,
+      "safe": 1,
+      "mean_speed": 6.506319730501583,
+      "precollision_steps": 399,
+      "worst_before_contact": {
+        "batch": 2,
+        "index": 29,
+        "arm": "calibrated_td3",
+        "step": 1,
+        "achieved": -5.9000791155026295,
+        "measured_before": 1.8934392094857684,
+        "measured_after": 1.3034312979355054,
+        "bounds": [
+          -0.15,
+          0.15
+        ]
+      },
+      "below_minus_6": 0
+    },
+    "calibrated_rta": {
+      "n": 9,
+      "rear": 1,
+      "frontside": 0,
+      "out": 0,
+      "safe": 7,
+      "mean_speed": 8.596010767699783,
+      "precollision_steps": 730,
+      "worst_before_contact": {
+        "batch": 5,
+        "index": 13,
+        "arm": "calibrated_rta",
+        "step": 9,
+        "achieved": -5.838061012202633,
+        "measured_before": 3.7682476943994785,
+        "measured_after": 3.184441593179215,
+        "bounds": [
+          -0.33732461333274844,
+          -0.03732461333274842
+        ]
+      },
+      "below_minus_6": 0
+    }
+  },
+  "prior_restricted29": {
+    "calibrated_td3": {
+      "n": 9,
+      "rear": 4,
+      "frontal_or_side": 4,
+      "collision": 6,
+      "out_of_road": 6,
+      "safe_arrived": 1,
+      "mean_speed": 6.3857000411652205,
+      "worst_longitudinal_before_contact": {
+        "batch": 1,
+        "index": 24,
+        "step": 30,
+        "a": -6.273732250870934
+      },
+      "below_minus_6_precollision_steps": 1,
+      "precollision_steps": 371
+    },
+    "calibrated_rta": {
+      "n": 9,
+      "rear": 1,
+      "frontal_or_side": 0,
+      "collision": 1,
+      "out_of_road": 0,
+      "safe_arrived": 7,
+      "mean_speed": 8.628089144563667,
+      "worst_longitudinal_before_contact": {
+        "batch": 5,
+        "index": 13,
+        "step": 9,
+        "a": -5.838061012202633
+      },
+      "below_minus_6_precollision_steps": 0,
+      "precollision_steps": 728
+    }
+  },
+  "changed": [
+    {
+      "batch": 5,
+      "index": 13,
+      "arm": "calibrated_td3",
+      "before": {
+        "rear": false,
+        "frontside": true,
+        "collision": true,
+        "out": true,
+        "safe": false
+      },
+      "after": {
+        "rear": false,
+        "frontside": false,
+        "collision": false,
+        "out": true,
+        "safe": false
+      }
+    }
+  ],
+  "precontact_crossings": [
+    {
+      "batch": 4,
+      "index": 22,
+      "arm": "calibrated_rta",
+      "step": 59,
+      "achieved": -0.8963633807774585,
+      "measured_before": 5.042090621294358,
+      "measured_after": 4.952454283216612,
+      "bounds": [
+        -0.07763664573431014,
+        0.22236335426568984
+      ]
+    },
+    {
+      "batch": 5,
+      "index": 35,
+      "arm": "calibrated_rta",
+      "step": 36,
+      "achieved": -1.5141042843031993,
+      "measured_before": 5.014410101484776,
+      "measured_after": 4.862999673054456,
+      "bounds": [
+        -0.18398514911532401,
+        0.11601485088467597
+      ]
+    }
+  ],
+  "raw_report_hashes": {
+    "transition_b01.json": "2b759d732dc13542612c2247191b915c176ff2be46a05634a7c22608e4b8a1d6",
+    "transition_b02.json": "eb726d8c98eeb9898e6c4037493c5946c9862963c022595b214ec9e82f355ad2",
+    "transition_b04.json": "b44e0de405403232677a613b5de63386b48e052ee712a7f6ba508d8ab4f23880",
+    "transition_b05.json": "d3942744d40a75e41219ec7e329fe1eeca3430d43afb9947b6b6639f7ad73b76"
+  },
+  "prior_report_sha256": "02322dbae5c1ebb5c21b90dcd2aa0c4f61ac83e24f6b00c35f60cb0db9738111"
+}

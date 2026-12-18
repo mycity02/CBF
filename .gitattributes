@@ -13,3 +13,24 @@ analysis_outputs/waymo_native_holdout500/**/*.json -text whitespace=cr-at-eol
 analysis_outputs/waymo_native_holdout500_no_fsm/**/*.json -text whitespace=cr-at-eol
 bmt/runtime_assurance/fsm_ablation.py text eol=lf
 scripts/evaluate_waymo_native_holdout_batch.py text eol=lf
+
+# v2.0: preserve report and evaluation-script hashes on Windows checkouts.
+analysis_outputs/actuation_sensitivity_b01_v1/**/*.json -text whitespace=cr-at-eol
+analysis_outputs/brake_steer_probe_v1/**/*.json -text whitespace=cr-at-eol
+analysis_outputs/calibrated_pair_probe_v1/**/*.json -text whitespace=cr-at-eol
+analysis_outputs/longitudinal_calibration_v1/**/*.json -text whitespace=cr-at-eol
+analysis_outputs/restricted_execution_probe_v1/**/*.json -text whitespace=cr-at-eol
+analysis_outputs/waymo_native_holdout500_action_guard_ablation_v1/**/*.json -text whitespace=cr-at-eol
+analysis_outputs/waymo_native_holdout500_lateral_ablation_v1/**/*.json -text whitespace=cr-at-eol
+bmt/runtime_assurance/lateral_ablation.py text eol=lf
+scripts/calibrate_metadrive_longitudinal.py text eol=lf
+scripts/check_waymo_actuation.py text eol=lf
+scripts/evaluate_metadrive_calibrated_pair.py text eol=lf
+scripts/evaluate_metadrive_restricted_pair.py text eol=lf
+scripts/evaluate_metadrive_restricted_transition.py text eol=lf
+scripts/evaluate_waymo_guard_ablation.py text eol=lf
+scripts/evaluate_waymo_lateral_ablation.py text eol=lf
+scripts/probe_metadrive_brake_steer.py text eol=lf
+scripts/summarize_waymo_actuation.py text eol=lf
+scripts/summarize_waymo_lateral_ablation.py text eol=lf
+tests/test_runtime_assurance_lateral_ablation.py text eol=lf

@@ -1,0 +1,993 @@
+{
+  "cohort_kind": "9 prior FSM-ablation disagreement cases, not a population estimate",
+  "cases": [
+    {
+      "batch": 1,
+      "index": 24,
+      "scenario_id": "5bc7f7be79b54770",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 62,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 46,
+          "first_contact": 46,
+          "mean_speed": 2.4059098715511977,
+          "completion": 0.20842292077806596,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 45,
+          "tracking_mae": 1.553504849560515,
+          "tracking_p95": 5.65928688630033,
+          "strongest_brake_before_contact": -5.953827943921726
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 77,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 7.353584344067684,
+          "completion": 0.9749006072993935,
+          "rta_infeasible_steps": 3,
+          "tracking_scored": 77,
+          "tracking_mae": 0.41235939233254604,
+          "tracking_p95": 2.517121904696557,
+          "strongest_brake_before_contact": -9.73985999646004
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": true,
+          "steps": 76,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 3.368360846952731,
+          "completion": 0.3025767602742203,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 76,
+          "tracking_mae": 1.1927499886986979,
+          "tracking_p95": 4.2011723541230275,
+          "strongest_brake_before_contact": -6.969934691226163
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 90,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 6.208959424096987,
+          "completion": 0.9626267848888042,
+          "rta_infeasible_steps": 20,
+          "tracking_scored": 90,
+          "tracking_mae": 0.34822134664801346,
+          "tracking_p95": 2.1430555304712713,
+          "strongest_brake_before_contact": -5.318993589046359
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "index": 23,
+      "scenario_id": "898421e8d57f557f",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 80,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 6.203814324584009,
+          "completion": 0.9709266700644563,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 80,
+          "tracking_mae": 1.411251499291678,
+          "tracking_p95": 3.306946074486698,
+          "strongest_brake_before_contact": -6.571435779882613
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 81,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 5.988841033191926,
+          "completion": 0.9516340437407576,
+          "rta_infeasible_steps": 7,
+          "tracking_scored": 81,
+          "tracking_mae": 0.5419573179745097,
+          "tracking_p95": 1.5229392090352882,
+          "strongest_brake_before_contact": -3.530204741214984
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 79,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 6.175944856459055,
+          "completion": 0.9535461095444735,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 79,
+          "tracking_mae": 1.1251394806379527,
+          "tracking_p95": 2.9673581966081946,
+          "strongest_brake_before_contact": -5.23415522291705
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 80,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 6.153825053179144,
+          "completion": 0.965303215829968,
+          "rta_infeasible_steps": 7,
+          "tracking_scored": 80,
+          "tracking_mae": 0.04662943458444739,
+          "tracking_p95": 0.21111594872854558,
+          "strongest_brake_before_contact": -4.220935385773008
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "index": 29,
+      "scenario_id": "ad15753f36908882",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 45,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 30,
+          "first_contact": 30,
+          "mean_speed": 2.1694340400814145,
+          "completion": 0.09399183827256082,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 29,
+          "tracking_mae": 4.417719230517795,
+          "tracking_p95": 6.410557334081729,
+          "strongest_brake_before_contact": -20.797063261932166
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 99,
+          "arrived": true,
+          "safe_arrived": false,
+          "first_rear_step": 44,
+          "first_contact": 44,
+          "mean_speed": 7.516540991884198,
+          "completion": 0.9522338873280006,
+          "rta_infeasible_steps": 33,
+          "tracking_scored": 43,
+          "tracking_mae": 1.7716525392623534,
+          "tracking_p95": 5.53414661261147,
+          "strongest_brake_before_contact": -20.16529332873205
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 47,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 30,
+          "first_contact": 29,
+          "mean_speed": 2.253422613977973,
+          "completion": 0.10574363460601112,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 28,
+          "tracking_mae": 0.3648770969243157,
+          "tracking_p95": 0.745472083968345,
+          "strongest_brake_before_contact": -10.209576322442366
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 100,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 7.260323984093423,
+          "completion": 0.9303389063390536,
+          "rta_infeasible_steps": 38,
+          "tracking_scored": 100,
+          "tracking_mae": 0.3810658215361032,
+          "tracking_p95": 2.296657239548327,
+          "strongest_brake_before_contact": -6.563652305540308
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "index": 33,
+      "scenario_id": "6ef6a690099ca6ed",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": true,
+          "steps": 29,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 9.507946929409893,
+          "completion": 0.22432230853548815,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 29,
+          "tracking_mae": 1.2507974570469964,
+          "tracking_p95": 3.5552076847307164,
+          "strongest_brake_before_contact": -0.7556572006973106
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 98,
+          "arrived": true,
+          "safe_arrived": false,
+          "first_rear_step": 45,
+          "first_contact": 45,
+          "mean_speed": 11.835822140777193,
+          "completion": 0.953501707323718,
+          "rta_infeasible_steps": 24,
+          "tracking_scored": 44,
+          "tracking_mae": 1.8263058732436022,
+          "tracking_p95": 10.030636377088957,
+          "strongest_brake_before_contact": -16.45289899561685
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": true,
+          "steps": 30,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 8.811666516002987,
+          "completion": 0.21672235381837185,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 30,
+          "tracking_mae": 1.5095506512259007,
+          "tracking_p95": 3.3796832175066065,
+          "strongest_brake_before_contact": -6.253649065866913
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 82,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 14.248032508561035,
+          "completion": 0.9584154112445682,
+          "rta_infeasible_steps": 12,
+          "tracking_scored": 82,
+          "tracking_mae": 0.038080234647840515,
+          "tracking_p95": 0.04107443226101292,
+          "strongest_brake_before_contact": -6.035191927469512
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "index": 22,
+      "scenario_id": "d3ffc724389deef3",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": true,
+            "side": false,
+            "front_or_side": true,
+            "rear": true,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 100,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 72,
+          "first_contact": 33,
+          "mean_speed": 5.026434668979379,
+          "completion": 0.931748692197507,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 32,
+          "tracking_mae": 2.0483230571876945,
+          "tracking_p95": 4.4570348146578045,
+          "strongest_brake_before_contact": -1.5602288828372224
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 74,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 6.812423159822745,
+          "completion": 0.9549284594134653,
+          "rta_infeasible_steps": 8,
+          "tracking_scored": 74,
+          "tracking_mae": 1.7246937150135133,
+          "tracking_p95": 5.69433943973267,
+          "strongest_brake_before_contact": -11.478027706400535
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": true,
+            "side": true,
+            "front_or_side": true,
+            "rear": true,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 86,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 67,
+          "first_contact": 33,
+          "mean_speed": 5.863970799447341,
+          "completion": 0.9370790767077392,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 32,
+          "tracking_mae": 2.0357766716101926,
+          "tracking_p95": 4.444461841476809,
+          "strongest_brake_before_contact": -1.5602288828372224
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 70,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 7.196475343046942,
+          "completion": 0.9557430130099825,
+          "rta_infeasible_steps": 8,
+          "tracking_scored": 70,
+          "tracking_mae": 0.3519207090001548,
+          "tracking_p95": 1.124273365803857,
+          "strongest_brake_before_contact": -5.32113799579502
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "index": 26,
+      "scenario_id": "b04545e4a5b4947d",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 63,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 44,
+          "first_contact": 44,
+          "mean_speed": 1.5375472631379035,
+          "completion": 0.10782728053348521,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 43,
+          "tracking_mae": 5.975100508707365,
+          "tracking_p95": 6.370765485304765,
+          "strongest_brake_before_contact": -3.179368537568125
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 100,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 66,
+          "first_contact": 66,
+          "mean_speed": 5.3878641262898705,
+          "completion": 0.8274543010233192,
+          "rta_infeasible_steps": 59,
+          "tracking_scored": 65,
+          "tracking_mae": 0.8466016185085853,
+          "tracking_p95": 2.9225476908796786,
+          "strongest_brake_before_contact": -5.72878119318086
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 62,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 45,
+          "first_contact": 45,
+          "mean_speed": 1.4901630906079246,
+          "completion": 0.10095843192019284,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 44,
+          "tracking_mae": 0.08622103969188409,
+          "tracking_p95": 0.2608949713259402,
+          "strongest_brake_before_contact": -0.8527667270678211
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 100,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": 57,
+          "first_contact": 57,
+          "mean_speed": 5.766274858236455,
+          "completion": 0.8935455150680177,
+          "rta_infeasible_steps": 42,
+          "tracking_scored": 56,
+          "tracking_mae": 0.5040198586169047,
+          "tracking_p95": 2.6510342040185177,
+          "strongest_brake_before_contact": -5.894922992848503
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "index": 78,
+      "scenario_id": "ac60e025d6d59011",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": true,
+            "side": true,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 53,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 27,
+          "mean_speed": 10.275510574925951,
+          "completion": 0.0,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 26,
+          "tracking_mae": 3.617519811950302,
+          "tracking_p95": 6.078944217077445,
+          "strongest_brake_before_contact": -11.206019437588237
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 74,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 17.95328814654066,
+          "completion": 0.9590196601671519,
+          "rta_infeasible_steps": 7,
+          "tracking_scored": 74,
+          "tracking_mae": 0.773302022725596,
+          "tracking_p95": 4.518605750124973,
+          "strongest_brake_before_contact": -11.179717024498892
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": true,
+            "side": true,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 53,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 25,
+          "mean_speed": 10.674512464574466,
+          "completion": 0.0,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 24,
+          "tracking_mae": 3.394098200089514,
+          "tracking_p95": 4.812036282386751,
+          "strongest_brake_before_contact": -2.0826006120706886
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 74,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 18.00821145236404,
+          "completion": 0.9616538642670043,
+          "rta_infeasible_steps": 8,
+          "tracking_scored": 74,
+          "tracking_mae": 0.17020185231861862,
+          "tracking_p95": 1.191437726907602,
+          "strongest_brake_before_contact": -6.002275589767869
+        }
+      }
+    },
+    {
+      "batch": 5,
+      "index": 13,
+      "scenario_id": "404f452037b04114",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": true,
+            "side": false,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 88,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 30,
+          "mean_speed": 4.231732636183727,
+          "completion": 0.2838866108033507,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 29,
+          "tracking_mae": 1.8576212628784377,
+          "tracking_p95": 5.239638111637719,
+          "strongest_brake_before_contact": -10.466287766885056
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": true,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 79,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 77,
+          "mean_speed": 3.932095482937051,
+          "completion": 0.4998288103432705,
+          "rta_infeasible_steps": 52,
+          "tracking_scored": 76,
+          "tracking_mae": 1.3638896038122592,
+          "tracking_p95": 4.820476526179059,
+          "strongest_brake_before_contact": -13.999463861323404
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": true,
+            "side": false,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": true,
+          "steps": 86,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 30,
+          "mean_speed": 4.288237847975685,
+          "completion": 0.3042037381842636,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 29,
+          "tracking_mae": 1.461305705763302,
+          "tracking_p95": 4.177127705868209,
+          "strongest_brake_before_contact": -7.119633162219836
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 100,
+          "arrived": false,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 4.148100664250436,
+          "completion": 0.6937489497969095,
+          "rta_infeasible_steps": 30,
+          "tracking_scored": 100,
+          "tracking_mae": 0.80663146951422,
+          "tracking_p95": 3.8904657406474175,
+          "strongest_brake_before_contact": -7.3356822016911405
+        }
+      }
+    },
+    {
+      "batch": 5,
+      "index": 35,
+      "scenario_id": "aeaaa6011c76db2c",
+      "arms": {
+        "legacy_td3": {
+          "events": {
+            "front": false,
+            "side": true,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 68,
+          "arrived": true,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 40,
+          "mean_speed": 8.153715155469765,
+          "completion": 0.955289282231663,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 39,
+          "tracking_mae": 0.6899667906088239,
+          "tracking_p95": 2.2973903689440767,
+          "strongest_brake_before_contact": 0.3352475417096734
+        },
+        "legacy_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": true,
+            "first_contact_rear": true,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 64,
+          "arrived": true,
+          "safe_arrived": false,
+          "first_rear_step": 45,
+          "first_contact": 44,
+          "mean_speed": 8.770665386028053,
+          "completion": 0.9610835642688572,
+          "rta_infeasible_steps": 25,
+          "tracking_scored": 43,
+          "tracking_mae": 0.2859575362029983,
+          "tracking_p95": 1.2652098771066664,
+          "strongest_brake_before_contact": -0.6158719804340507
+        },
+        "calibrated_td3": {
+          "events": {
+            "front": false,
+            "side": true,
+            "front_or_side": true,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": true,
+          "out_of_road": false,
+          "steps": 68,
+          "arrived": true,
+          "safe_arrived": false,
+          "first_rear_step": null,
+          "first_contact": 40,
+          "mean_speed": 8.153715155469765,
+          "completion": 0.955289282231663,
+          "rta_infeasible_steps": null,
+          "tracking_scored": 39,
+          "tracking_mae": 0.6299714645474263,
+          "tracking_p95": 2.2254226302571074,
+          "strongest_brake_before_contact": 0.3352475417096734
+        },
+        "calibrated_rta": {
+          "events": {
+            "front": false,
+            "side": false,
+            "front_or_side": false,
+            "rear": false,
+            "first_contact_rear": false,
+            "no_located_vehicle_contact": false
+          },
+          "collision": false,
+          "out_of_road": false,
+          "steps": 63,
+          "arrived": true,
+          "safe_arrived": true,
+          "first_rear_step": null,
+          "first_contact": null,
+          "mean_speed": 8.857240784936288,
+          "completion": 0.953651346055259,
+          "rta_infeasible_steps": 26,
+          "tracking_scored": 63,
+          "tracking_mae": 0.19610632208328674,
+          "tracking_p95": 1.0604822846587154,
+          "strongest_brake_before_contact": -6.10954225548312
+        }
+      }
+    }
+  ],
+  "arms": {
+    "legacy_td3": {
+      "n": 9,
+      "counts": {
+        "rear": 4,
+        "front_or_side": 4,
+        "collision": 7,
+        "out_of_road": 6,
+        "arrived": 2,
+        "safe_arrival": 1
+      },
+      "per_episode_mean_speed": 5.501338384924804,
+      "worst_precontact_braking": -20.797063261932166
+    },
+    "legacy_rta": {
+      "n": 9,
+      "counts": {
+        "rear": 4,
+        "front_or_side": 1,
+        "collision": 5,
+        "out_of_road": 1,
+        "arrived": 7,
+        "safe_arrival": 4
+      },
+      "per_episode_mean_speed": 8.394569423504377,
+      "worst_precontact_braking": -20.16529332873205
+    },
+    "calibrated_td3": {
+      "n": 9,
+      "counts": {
+        "rear": 3,
+        "front_or_side": 4,
+        "collision": 6,
+        "out_of_road": 7,
+        "arrived": 2,
+        "safe_arrival": 1
+      },
+      "per_episode_mean_speed": 5.675554910163104,
+      "worst_precontact_braking": -10.209576322442366
+    },
+    "calibrated_rta": {
+      "n": 9,
+      "counts": {
+        "rear": 1,
+        "front_or_side": 0,
+        "collision": 1,
+        "out_of_road": 0,
+        "arrived": 6,
+        "safe_arrival": 6
+      },
+      "per_episode_mean_speed": 8.649716008084972,
+      "worst_precontact_braking": -7.3356822016911405
+    }
+  },
+  "input_sha256": {
+    "smoke_b02_i33.json": "448ddea621cc3bb5ab002ab7322788862dea11dbbc85358f8af7de8f61968ae3",
+    "target_b01.json": "79deac3312470de08f5683d725855f030d05d84208092541efddf10ae4b784d4",
+    "target_b02.json": "a7bee360771d6d937fd4c136e8e84e2fb63a6b1640e8ffeaece96e62b6a03d8f",
+    "target_b04.json": "aee1ef004470fe1a4507315d5087f3c5e12bf3c831162ff63253ee28e1f1ed27",
+    "target_b05.json": "302cf3abf747f7dff51a9d35fbe92beadcc11e41b43a8b614fbc639a4ab657fb"
+  }
+}
